@@ -1,0 +1,24 @@
+# requirements_kaggle.txt
+# Pinned package versions from local venv (.\venv\Scripts\python.exe) for RTA TMLR submission.
+#
+# Kaggle execution policy:
+# - K1 (GPU): Default to Kaggle preinstalled libraries (torch, transformers, bitsandbytes, accelerate).
+#   Optional pip install toggle (INSTALL_PACKAGES = False) is provided if pinned versions are desired.
+# - K2a, K2b, K3 (CPU): Run purely offline (Internet: OFF) using Kaggle's preinstalled numpy,
+#   scipy, scikit-learn, joblib, and torch (CPU). Zero pip installation required.
+#
+# PICKLE COMPATIBILITY:
+# All trajectories in all_trajectories.pkl are stored using standard Python primitives
+# (protocol 4, lists of floats/ints, strings) inside LayerTrajectory dataclass objects.
+# There are no numpy C-arrays serialized inside the pickle, ensuring 100% binary compatibility
+# across both NumPy 1.x (Kaggle default ~1.26) and NumPy 2.x.
+
+torch==2.2.0
+transformers==4.40.0
+huggingface_hub==0.36.2
+bitsandbytes==0.43.0
+accelerate==0.29.0
+numpy==1.26.4
+scikit-learn==1.4.2
+scipy==1.13.0
+joblib==1.5.3

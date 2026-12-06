@@ -1,0 +1,554 @@
+{
+  "metadata": {
+    "description": "Part 4 Answer-Side Confound Analysis (Truncation and Lenient Matching Flags) - Protocol V3",
+    "n_dev": 4815,
+    "token_cap": 12,
+    "n_bootstraps": 2000,
+    "truncation_summary": {
+      "total_dataset_n": 6000,
+      "total_truncated": 2151,
+      "dev_truncated": 1728,
+      "dev_nontruncated": 3087,
+      "truncated_confab_rate": 0.8263888888888888,
+      "nontruncated_confab_rate": 0.7084548104956269
+    },
+    "lenient_flags_summary": {
+      "total_flagged": 113,
+      "dev_flagged": 93,
+      "dev_nonflagged": 4722,
+      "note": "Recomputed lenient flags based on regex token containment in source reference."
+    }
+  },
+  "models": {
+    "rta_128feat": {
+      "model_id": "rta_128feat",
+      "model_description": "M2: 128-Feature RTA Trajectory MLP (K6 Union Grid)",
+      "score_normalization": "per_fold_rank_normalized",
+      "all_dev_baseline": {
+        "n": 4815,
+        "auroc": 0.7857893038266482,
+        "ci_95": [
+          0.7701270105632293,
+          0.8010850696084719
+        ],
+        "display": "0.7858 [0.7701, 0.8011]"
+      },
+      "non_truncated_subset": {
+        "n": 3087,
+        "n_excluded": 1728,
+        "auroc": 0.8044223441548545,
+        "ci_95": [
+          0.7860527891207746,
+          0.8221369057765255
+        ],
+        "delta_from_baseline": 0.01863304032820623,
+        "delta_ci_95": [
+          0.009096335528203946,
+          0.0276311431998579
+        ],
+        "display": "0.8044 [0.7861, 0.8221] (Delta: +0.0186 [+0.0091, +0.0276])"
+      },
+      "truncated_subset_alone": {
+        "n": 1728,
+        "auroc": 0.7237826797385621,
+        "ci_95": [
+          0.6920057899733508,
+          0.7554204926721385
+        ],
+        "display": "0.7238 [0.6920, 0.7554]"
+      },
+      "drop_recomputed_lenient_flags": {
+        "n": 4722,
+        "n_dropped": 93,
+        "auroc": 0.7896971417755063,
+        "ci_95": [
+          0.7740534285684455,
+          0.805217736663755
+        ],
+        "delta_from_baseline": 0.003907837948858073,
+        "delta_ci_95": [
+          0.0022639582749822335,
+          0.005617138103534582
+        ],
+        "display": "0.7897 [0.7741, 0.8052] (Delta: +0.0039 [+0.0023, +0.0056])"
+      }
+    },
+    "rta_6feat": {
+      "model_id": "rta_6feat",
+      "model_description": "M1: 6-Feature RTA Trajectory MLP (K6 Union Grid)",
+      "score_normalization": "per_fold_rank_normalized",
+      "all_dev_baseline": {
+        "n": 4815,
+        "auroc": 0.7164065237436607,
+        "ci_95": [
+          0.6986314826957476,
+          0.7339706563009476
+        ],
+        "display": "0.7164 [0.6986, 0.7340]"
+      },
+      "non_truncated_subset": {
+        "n": 3087,
+        "n_excluded": 1728,
+        "auroc": 0.7387075140984606,
+        "ci_95": [
+          0.7177017004161937,
+          0.7593032896854481
+        ],
+        "delta_from_baseline": 0.022300990354799932,
+        "delta_ci_95": [
+          0.011474177557738541,
+          0.032847132993237424
+        ],
+        "display": "0.7387 [0.7177, 0.7593] (Delta: +0.0223 [+0.0115, +0.0328])"
+      },
+      "truncated_subset_alone": {
+        "n": 1728,
+        "auroc": 0.6884815592903828,
+        "ci_95": [
+          0.6556028398368565,
+          0.7214381838825836
+        ],
+        "display": "0.6885 [0.6556, 0.7214]"
+      },
+      "drop_recomputed_lenient_flags": {
+        "n": 4722,
+        "n_dropped": 93,
+        "auroc": 0.7186124124550445,
+        "ci_95": [
+          0.700759208427389,
+          0.7361157131283476
+        ],
+        "delta_from_baseline": 0.00220588871138383,
+        "delta_ci_95": [
+          0.0006907835855209016,
+          0.0038194610146010904
+        ],
+        "display": "0.7186 [0.7008, 0.7361] (Delta: +0.0022 [+0.0007, +0.0038])"
+      }
+    },
+    "final_layer_only": {
+      "model_id": "final_layer_only",
+      "model_description": "M7: Final-Layer Trajectory MLP (K6 Union Grid)",
+      "score_normalization": "per_fold_rank_normalized",
+      "all_dev_baseline": {
+        "n": 4815,
+        "auroc": 0.6770104887044721,
+        "ci_95": [
+          0.6578844014230733,
+          0.6957181338573456
+        ],
+        "display": "0.6770 [0.6579, 0.6957]"
+      },
+      "non_truncated_subset": {
+        "n": 3087,
+        "n_excluded": 1728,
+        "auroc": 0.7081890463852055,
+        "ci_95": [
+          0.6856840010324351,
+          0.7285674444121252
+        ],
+        "delta_from_baseline": 0.03117855768073341,
+        "delta_ci_95": [
+          0.020189960706253767,
+          0.041654571873663976
+        ],
+        "display": "0.7082 [0.6857, 0.7286] (Delta: +0.0312 [+0.0202, +0.0417])"
+      },
+      "truncated_subset_alone": {
+        "n": 1728,
+        "auroc": 0.6571136788048553,
+        "ci_95": [
+          0.6237785025513677,
+          0.6928991846951399
+        ],
+        "display": "0.6571 [0.6238, 0.6929]"
+      },
+      "drop_recomputed_lenient_flags": {
+        "n": 4722,
+        "n_dropped": 93,
+        "auroc": 0.6795497349990536,
+        "ci_95": [
+          0.660108730031777,
+          0.6978154777162191
+        ],
+        "delta_from_baseline": 0.0025392462945814653,
+        "delta_ci_95": [
+          0.0008668081302647512,
+          0.004202016322775403
+        ],
+        "display": "0.6795 [0.6601, 0.6978] (Delta: +0.0025 [+0.0009, +0.0042])"
+      }
+    },
+    "confounds_plus_rta6": {
+      "model_id": "confounds_plus_rta6",
+      "model_description": "M11: Confounds + RTA 6-feat MLP (K6 Union Grid)",
+      "score_normalization": "per_fold_rank_normalized",
+      "all_dev_baseline": {
+        "n": 4815,
+        "auroc": 0.7701635546334716,
+        "ci_95": [
+          0.7535269196477775,
+          0.786038114041807
+        ],
+        "display": "0.7702 [0.7535, 0.7860]"
+      },
+      "non_truncated_subset": {
+        "n": 3087,
+        "n_excluded": 1728,
+        "auroc": 0.7962238987959153,
+        "ci_95": [
+          0.7776135728867688,
+          0.8147213570622909
+        ],
+        "delta_from_baseline": 0.026060344162443627,
+        "delta_ci_95": [
+          0.01634891640689824,
+          0.036058861265447606
+        ],
+        "display": "0.7962 [0.7776, 0.8147] (Delta: +0.0261 [+0.0163, +0.0361])"
+      },
+      "truncated_subset_alone": {
+        "n": 1728,
+        "auroc": 0.6835644257703081,
+        "ci_95": [
+          0.6502174894583771,
+          0.7157167182422285
+        ],
+        "display": "0.6836 [0.6502, 0.7157]"
+      },
+      "drop_recomputed_lenient_flags": {
+        "n": 4722,
+        "n_dropped": 93,
+        "auroc": 0.7734278582244937,
+        "ci_95": [
+          0.7563213470917705,
+          0.789145101641848
+        ],
+        "delta_from_baseline": 0.003264303591022033,
+        "delta_ci_95": [
+          0.0018692371225977223,
+          0.004770747144048094
+        ],
+        "display": "0.7734 [0.7563, 0.7891] (Delta: +0.0033 [+0.0019, +0.0048])"
+      }
+    },
+    "confounds_plus_rta128": {
+      "model_id": "confounds_plus_rta128",
+      "model_description": "M12: Confounds + RTA 128-feat MLP (K6 Union Grid)",
+      "score_normalization": "per_fold_rank_normalized",
+      "all_dev_baseline": {
+        "n": 4815,
+        "auroc": 0.787315928999539,
+        "ci_95": [
+          0.7721021177615827,
+          0.8024327066250302
+        ],
+        "display": "0.7873 [0.7721, 0.8024]"
+      },
+      "non_truncated_subset": {
+        "n": 3087,
+        "n_excluded": 1728,
+        "auroc": 0.8054983996342021,
+        "ci_95": [
+          0.7878443049878328,
+          0.8230991435329583
+        ],
+        "delta_from_baseline": 0.01818247063466316,
+        "delta_ci_95": [
+          0.008877371808329709,
+          0.027626137936927583
+        ],
+        "display": "0.8055 [0.7878, 0.8231] (Delta: +0.0182 [+0.0089, +0.0276])"
+      },
+      "truncated_subset_alone": {
+        "n": 1728,
+        "auroc": 0.7209885620915033,
+        "ci_95": [
+          0.6898923177079578,
+          0.7523361417547664
+        ],
+        "display": "0.7210 [0.6899, 0.7523]"
+      },
+      "drop_recomputed_lenient_flags": {
+        "n": 4722,
+        "n_dropped": 93,
+        "auroc": 0.7916147312133258,
+        "ci_95": [
+          0.7765894986782701,
+          0.8067997920468668
+        ],
+        "delta_from_baseline": 0.0042988022137868676,
+        "delta_ci_95": [
+          0.0026704342593911828,
+          0.0060222577922019165
+        ],
+        "display": "0.7916 [0.7766, 0.8068] (Delta: +0.0043 [+0.0027, +0.0060])"
+      }
+    },
+    "m14_full_40k": {
+      "model_id": "m14_full_40k",
+      "model_description": "M14 Full-40k Concatenated Hidden Probe (K5b Extended-C)",
+      "score_normalization": "per_fold_rank_normalized",
+      "all_dev_baseline": {
+        "n": 4815,
+        "auroc": 0.8101537574919317,
+        "ci_95": [
+          0.7962553940701337,
+          0.8239430988437628
+        ],
+        "display": "0.8102 [0.7963, 0.8239]"
+      },
+      "non_truncated_subset": {
+        "n": 3087,
+        "n_excluded": 1728,
+        "auroc": 0.8239506172839506,
+        "ci_95": [
+          0.8071851145942517,
+          0.8401390930983567
+        ],
+        "delta_from_baseline": 0.013796859792018834,
+        "delta_ci_95": [
+          0.003959383389679191,
+          0.02325045667233543
+        ],
+        "display": "0.8240 [0.8072, 0.8401] (Delta: +0.0138 [+0.0040, +0.0233])"
+      },
+      "truncated_subset_alone": {
+        "n": 1728,
+        "auroc": 0.7535014005602241,
+        "ci_95": [
+          0.7234768688501054,
+          0.7838630964568564
+        ],
+        "display": "0.7535 [0.7235, 0.7839]"
+      },
+      "drop_recomputed_lenient_flags": {
+        "n": 4722,
+        "n_dropped": 93,
+        "auroc": 0.8134221796327844,
+        "ci_95": [
+          0.7995827913191214,
+          0.8269308259721567
+        ],
+        "delta_from_baseline": 0.003268422140852656,
+        "delta_ci_95": [
+          0.0017574957186647035,
+          0.004801983031124222
+        ],
+        "display": "0.8134 [0.7996, 0.8269] (Delta: +0.0033 [+0.0018, +0.0048])"
+      }
+    },
+    "m14_fold_strict_pca": {
+      "model_id": "m14_fold_strict_pca",
+      "model_description": "M14 Fold-Strict PCA(256) Hidden Probe (K5 Extended-C)",
+      "score_normalization": "per_fold_rank_normalized",
+      "all_dev_baseline": {
+        "n": 4815,
+        "auroc": 0.8073535039188566,
+        "ci_95": [
+          0.7928276052732028,
+          0.8206408284272132
+        ],
+        "display": "0.8074 [0.7928, 0.8206]"
+      },
+      "non_truncated_subset": {
+        "n": 3087,
+        "n_excluded": 1728,
+        "auroc": 0.8253848498704466,
+        "ci_95": [
+          0.8085918262137793,
+          0.8406057705325961
+        ],
+        "delta_from_baseline": 0.01803134595158995,
+        "delta_ci_95": [
+          0.00852508782839741,
+          0.027097503724558197
+        ],
+        "display": "0.8254 [0.8086, 0.8406] (Delta: +0.0180 [+0.0085, +0.0271])"
+      },
+      "truncated_subset_alone": {
+        "n": 1728,
+        "auroc": 0.7415978057889823,
+        "ci_95": [
+          0.7109779906093796,
+          0.7716390299535244
+        ],
+        "display": "0.7416 [0.7110, 0.7716]"
+      },
+      "drop_recomputed_lenient_flags": {
+        "n": 4722,
+        "n_dropped": 93,
+        "auroc": 0.8106722032935831,
+        "ci_95": [
+          0.7957333095768364,
+          0.8240706484650908
+        ],
+        "delta_from_baseline": 0.003318699374726508,
+        "delta_ci_95": [
+          0.0017969637923703375,
+          0.00496317031392955
+        ],
+        "display": "0.8107 [0.7957, 0.8241] (Delta: +0.0033 [+0.0018, +0.0050])"
+      }
+    },
+    "m13_layer31": {
+      "model_id": "m13_layer31",
+      "model_description": "M13 Layer-31 Hidden Probe (K5 Extended-C)",
+      "score_normalization": "per_fold_rank_normalized",
+      "all_dev_baseline": {
+        "n": 4815,
+        "auroc": 0.796285846011987,
+        "ci_95": [
+          0.7812113045297004,
+          0.8103327631335013
+        ],
+        "display": "0.7963 [0.7812, 0.8103]"
+      },
+      "non_truncated_subset": {
+        "n": 3087,
+        "n_excluded": 1728,
+        "auroc": 0.8103378550017781,
+        "ci_95": [
+          0.7925245912474308,
+          0.8272062939359359
+        ],
+        "delta_from_baseline": 0.014052008989791087,
+        "delta_ci_95": [
+          0.004659547566215691,
+          0.023527054845775233
+        ],
+        "display": "0.8103 [0.7925, 0.8272] (Delta: +0.0141 [+0.0047, +0.0235])"
+      },
+      "truncated_subset_alone": {
+        "n": 1728,
+        "auroc": 0.740889355742297,
+        "ci_95": [
+          0.710208011199086,
+          0.7710533595910591
+        ],
+        "display": "0.7409 [0.7102, 0.7711]"
+      },
+      "drop_recomputed_lenient_flags": {
+        "n": 4722,
+        "n_dropped": 93,
+        "auroc": 0.8000286295665342,
+        "ci_95": [
+          0.7848124213874806,
+          0.8143753203730568
+        ],
+        "delta_from_baseline": 0.0037427835545471577,
+        "delta_ci_95": [
+          0.0020865897799650173,
+          0.005409938602797851
+        ],
+        "display": "0.8000 [0.7848, 0.8144] (Delta: +0.0037 [+0.0021, +0.0054])"
+      }
+    },
+    "all_confounds": {
+      "model_id": "all_confounds",
+      "model_description": "M10: All Surface Confounds Baseline (Extended-C)",
+      "score_normalization": "per_fold_rank_normalized",
+      "all_dev_baseline": {
+        "n": 4815,
+        "auroc": 0.6980821807284463,
+        "ci_95": [
+          0.6805644825568247,
+          0.7147253637048645
+        ],
+        "display": "0.6981 [0.6806, 0.7147]"
+      },
+      "non_truncated_subset": {
+        "n": 3087,
+        "n_excluded": 1728,
+        "auroc": 0.722860590357161,
+        "ci_95": [
+          0.7021271165123246,
+          0.7423829381490945
+        ],
+        "delta_from_baseline": 0.024778409628714693,
+        "delta_ci_95": [
+          0.011934721867873971,
+          0.03829897660206889
+        ],
+        "display": "0.7229 [0.7021, 0.7424] (Delta: +0.0248 [+0.0119, +0.0383])"
+      },
+      "truncated_subset_alone": {
+        "n": 1728,
+        "auroc": 0.5764250700280112,
+        "ci_95": [
+          0.5411185155261681,
+          0.6121137716837562
+        ],
+        "display": "0.5764 [0.5411, 0.6121]"
+      },
+      "drop_recomputed_lenient_flags": {
+        "n": 4722,
+        "n_dropped": 93,
+        "auroc": 0.701390545144804,
+        "ci_95": [
+          0.6837102587648642,
+          0.7181912296175071
+        ],
+        "delta_from_baseline": 0.003308364416357734,
+        "delta_ci_95": [
+          0.001878776983733535,
+          0.004814895825946205
+        ],
+        "display": "0.7014 [0.6837, 0.7182] (Delta: +0.0033 [+0.0019, +0.0048])"
+      }
+    },
+    "m14_k3_baseline": {
+      "model_id": "m14_k3_baseline",
+      "model_description": "M14 K3 Baseline (Global PCA-256)",
+      "score_normalization": "per_fold_rank_normalized",
+      "all_dev_baseline": {
+        "n": 4815,
+        "auroc": 0.7993001383125864,
+        "ci_95": [
+          0.7840290957117693,
+          0.8133023640277353
+        ],
+        "display": "0.7993 [0.7840, 0.8133]"
+      },
+      "non_truncated_subset": {
+        "n": 3087,
+        "n_excluded": 1728,
+        "auroc": 0.8191297058375248,
+        "ci_95": [
+          0.8019393264887655,
+          0.8349120122556428
+        ],
+        "delta_from_baseline": 0.019829567524938363,
+        "delta_ci_95": [
+          0.010002627777634238,
+          0.029643071796622542
+        ],
+        "display": "0.8191 [0.8019, 0.8349] (Delta: +0.0198 [+0.0100, +0.0296])"
+      },
+      "truncated_subset_alone": {
+        "n": 1728,
+        "auroc": 0.7273797852474323,
+        "ci_95": [
+          0.6950382001957776,
+          0.7574422415122862
+        ],
+        "display": "0.7274 [0.6950, 0.7574]"
+      },
+      "drop_recomputed_lenient_flags": {
+        "n": 4722,
+        "n_dropped": 93,
+        "auroc": 0.8027175610448609,
+        "ci_95": [
+          0.7877069060743889,
+          0.8168848849531858
+        ],
+        "delta_from_baseline": 0.003417422732274522,
+        "delta_ci_95": [
+          0.001780821839606031,
+          0.00512638557591937
+        ],
+        "display": "0.8027 [0.7877, 0.8169] (Delta: +0.0034 [+0.0018, +0.0051])"
+      }
+    }
+  }
+}

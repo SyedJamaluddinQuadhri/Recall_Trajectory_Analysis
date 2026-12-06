@@ -1,0 +1,17 @@
+{
+  "n": 1185,
+  "k_samples": 5,
+  "temperature": 0.8,
+  "primary_score": "cluster_entropy",
+  "auroc_cluster_entropy": 0.6618865290082985,
+  "auroc_ci_lo": 0.6278035718414123,
+  "auroc_ci_hi": 0.6956288155759524,
+  "aurc_cluster_entropy": 0.6340602071796935,
+  "auroc_nll_variance": 0.5237111621312336,
+  "auroc_nll_ci_lo": 0.48613087521615456,
+  "auroc_nll_ci_hi": 0.5631521211863684,
+  "mean_latency_s": 3.0065955601021095,
+  "sd_latency_s": 0.1844611676622763,
+  "hardware": "Kaggle T4",
+  "note": "full"
+}

@@ -1,0 +1,24 @@
+{
+  "dataset": "SciQ test split (allenai/sciq)",
+  "hardware": "CPU",
+  "n_examples": 1000,
+  "class_counts": {
+    "n_correct": 356,
+    "n_confabulation": 644,
+    "confabulation_rate": 0.644
+  },
+  "auroc": 0.6195957498778701,
+  "auroc_ci_lo": 0.5854442587068863,
+  "auroc_ci_hi": 0.6539432714993803,
+  "auroc_ci_width": 0.0685,
+  "aurc": 0.5579663434683071,
+  "mean_latency_s": 14.269902118411999,
+  "sd_latency_s": 2.8671740971969144,
+  "pseudo_label_method": "exact substring match of correct_answer in generated text (lowercased)",
+  "limitations": [
+    "Domain Shift: Science QA domain differs substantially from factoid recall (TriviaQA/PopQA).",
+    "Label Noise: Substring pseudo-labels do not capture semantic paraphrases.",
+    "Zero-shot Model: Phi-2 is tested without domain-specific fine-tuning.",
+    "CI Width: Reflects sample variation and class imbalance under pseudo-labeling."
+  ]
+}

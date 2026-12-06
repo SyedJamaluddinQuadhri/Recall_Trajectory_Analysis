@@ -1,0 +1,28 @@
+{
+  "dataset": "SciQ test split (allenai/sciq)",
+  "hardware": "RTX 2050 (4 GB)",
+  "max_new_tokens": 12,
+  "feature_cap": 8,
+  "n_examples": 1000,
+  "class_counts": {
+    "n_correct (label=0)": 446,
+    "n_confabulation (label=1)": 554,
+    "confabulation_rate": 0.554
+  },
+  "auroc": 0.6925944213303977,
+  "auroc_ci_lo": 0.66055321223772,
+  "auroc_ci_hi": 0.7235088064885054,
+  "auroc_ci_width": 0.063,
+  "aurc": 0.40349797120704045,
+  "mean_latency_s": 1.14881299939999,
+  "sd_latency_s": 0.09635125665879585,
+  "pseudo_label_method": "correct_answer (lowercased) is an exact substring of generated answer (lowercased)",
+  "limitations": [
+    "Pseudo-labels are noisy: SciQ answers may be phrased differently from generated text.",
+    "Domain shift: SciQ is science QA; Phi-2 was not fine-tuned on this domain.",
+    "Probe was trained on TriviaQA + PopQA (factoid recall); transfer to SciQ is unvalidated.",
+    "No ground-truth confabulation annotation; label noise may bias AUROC.",
+    "CI width may be wide due to class imbalance in pseudo-labels."
+  ],
+  "note": "full evaluation"
+}

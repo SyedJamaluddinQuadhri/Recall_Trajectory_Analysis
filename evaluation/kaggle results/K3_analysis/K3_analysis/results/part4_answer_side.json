@@ -1,0 +1,63 @@
+{
+  "baseline": {
+    "n": 4815,
+    "n_correct": 1200,
+    "n_confabulated": 3615,
+    "confabulation_rate": 0.7507788161993769,
+    "class_balance": "1200:3615 (1:3.01)",
+    "auroc": 0.6850089903181189,
+    "auroc_ci_lo": 0.6661445652918182,
+    "auroc_ci_hi": 0.702810438262768
+  },
+  "step2_remove_truncated": {
+    "n_removed": 1728,
+    "n_remaining": 3087,
+    "n_correct": 900,
+    "n_confabulated": 2187,
+    "confabulation_rate": 0.7084548104956269,
+    "class_balance": "900:2187 (1:2.43)",
+    "truncated_subset": {
+      "n": 1728,
+      "n_correct": 300,
+      "n_confabulated": 1428,
+      "confabulation_rate": 0.8263888888888888
+    },
+    "auroc": 0.7088040440989687,
+    "auroc_ci_lo": 0.686126794342525,
+    "auroc_ci_hi": 0.7299683864357464,
+    "note": "Removed 1728 examples where n_answer_tokens >= 12"
+  },
+  "step3_non_truncated_subset": {
+    "n_in_subset": 3087,
+    "n_truncated_excluded": 1728,
+    "n_correct": 900,
+    "n_confabulated": 2187,
+    "confabulation_rate": 0.7084548104956269,
+    "class_balance": "900:2187 (1:2.43)",
+    "auroc": 0.7088040440989687,
+    "auroc_ci_lo": 0.686126794342525,
+    "auroc_ci_hi": 0.7299683864357464
+  },
+  "step4_drop_lenient_flagged": {
+    "n_flagged_in_full_dataset": 113,
+    "n_flagged_in_dev_oof": 93,
+    "n_remaining": 4722,
+    "auroc": 0.6878863808442173,
+    "auroc_ci_lo": 0.6690955211615445,
+    "auroc_ci_hi": 0.7065766918905296,
+    "note": "These flags are noisy, so this is an upper bound on the effect of that noise, not a corrected-label scenario."
+  },
+  "step4_drop_95_lenient_flagged": {
+    "n_flagged_in_full_dataset": 113,
+    "n_flagged_in_dev_oof": 93,
+    "n_remaining": 4722,
+    "auroc": 0.6878863808442173,
+    "auroc_ci_lo": 0.6690955211615445,
+    "auroc_ci_hi": 0.7065766918905296,
+    "note": "These flags are noisy, so this is an upper bound on the effect of that noise, not a corrected-label scenario."
+  },
+  "step5_truncation_spot_check": {
+    "status": "deferred",
+    "reason": "Human labels for truncation check not yet available. Spot-check will be added when label_audit_sheet.csv is fully human-labeled. The 20 examples for spot-check should be selected from label_audit_sheet.csv rows where lenient_match_flag==TRUE and human_label is non-empty."
+  }
+}

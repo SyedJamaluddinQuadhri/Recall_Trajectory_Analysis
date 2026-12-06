@@ -1,0 +1,43 @@
+{
+  "kaggle_auroc": 0.8233358283612704,
+  "variant_a_teacher_forced": {
+    "n": 1185,
+    "auroc": 0.8222058685935959,
+    "auroc_ci_lo": 0.7943218766321608,
+    "auroc_ci_hi": 0.8494382300002671,
+    "auroc_diff_vs_kaggle": 0.0011299597676744932,
+    "score_mae_vs_k5b": 0.07354219403891378,
+    "note": "AUROC matches Kaggle"
+  },
+  "variant_b_fresh_generation": {
+    "n": 1185,
+    "auroc": 0.7503222453222453,
+    "auroc_ci_lo": 0.7163755455299016,
+    "auroc_ci_hi": 0.784131085226728,
+    "auroc_label_source": "recomputed from saved generated_answer via src.dataset.build_factual_qa.exact_match(generated_answer, gold_answers)",
+    "auroc_diff_vs_kaggle": 0.07301358303902505,
+    "auroc_vs_stored_k5b_labels": 0.7702960926423066,
+    "auroc_vs_stored_k5b_labels_ci_lo": 0.7396044591443848,
+    "auroc_vs_stored_k5b_labels_ci_hi": 0.8005019482137528,
+    "class_counts_recomputed": {
+      "n_correct (label=0)": 260,
+      "n_confabulation (label=1)": 925,
+      "confabulation_rate": 0.780591
+    },
+    "fresh_correct_rate": 0.219409,
+    "n_fresh_correct": 260,
+    "fresh_correct_definition": "src.dataset.build_factual_qa.exact_match(generated_answer, gold_answers): strip punctuation and articles (a/an/the), lowercase, check gold_norm in pred_norm or pred_norm in gold_norm",
+    "fraction_identical_strict": 0.444726,
+    "n_strict_match_model_answer": 527,
+    "fraction_identical_normalized": 0.524051,
+    "n_normalized_match_model_answer": 621,
+    "fraction_identical_ws_normalized": 0.444726,
+    "n_ws_normalized_match_model_answer": 527,
+    "fraction_prefix_match_8tok_vs_12tok": 0.994093,
+    "n_prefix_match": 1178,
+    "_v1_misleading_field_renamed": "v1 named strict equality vs stored model_answer 'n_answer_matches_gold' (527/1185 = 44.47%), which actually measured string equality against stored 12-token model_answer, NOT Stage 2 exact_match against gold_answers[]. Renamed to n_strict_match_model_answer.",
+    "note": "Labels recomputed from fresh 8-token generated answers using Stage 2 exact_match() against gold_answers[]. In v1, only 44.47% (527/1185) strictly matched stored model_answer (NOT 'most examples') because Stage 2 generated up to max_new_tokens=12 while deployment Variant B stopped at max_new_tokens=8; 99.41% (1178/1185) are an exact prefix of stored model_answer (the other 7 truncate mid-UTF-8 curly apostrophe). Truncation drops fresh_correct_rate from 27.17% (322/1185) to 21.94% (260/1185) and shifts the last-answer-token position.",
+    "n_fresh_correct_ytrue1": 0,
+    "n_fresh_wrong_ytrue0": 62
+  }
+}

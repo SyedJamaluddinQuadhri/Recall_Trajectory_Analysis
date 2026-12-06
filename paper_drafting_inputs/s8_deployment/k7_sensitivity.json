@@ -1,0 +1,746 @@
+{
+  "k7_sensitivity": {
+    "primary_auroc": 0.6618865290082985,
+    "primary_ci_lo": 0.6278035718414123,
+    "primary_ci_hi": 0.6956288155759524,
+    "primary_method": "cluster_entropy_raw: strip().lower() on each sample answer (k7_runner.py max_new_tokens=8)",
+    "first_3_words_prefix_clustering": {
+      "auroc": 0.5914511706239249,
+      "ci_lo": 0.5562772347572458,
+      "ci_hi": 0.6231264350879986,
+      "method": "first-3-words prefix clustering: lowercase, strip punctuation, collapse whitespace, take first 3 words",
+      "correlation_vs_primary": 0.5080866830017097
+    },
+    "containment_based_clustering": {
+      "auroc": 0.7174830685964748,
+      "ci_lo": 0.6836526727139908,
+      "ci_hi": 0.7503936256287449,
+      "method": "containment-based clustering: connected components over normalized (lowercase, punctuation-stripped) sample pairs where one is a substring of the other",
+      "correlation_vs_primary": 0.8303532551545835
+    },
+    "sensitivity_name": "first-3-words prefix clustering",
+    "sensitivity_auroc": 0.5914511706239249,
+    "sensitivity_ci_lo": 0.5562772347572458,
+    "sensitivity_ci_hi": 0.6231264350879986,
+    "sensitivity_method": "first-3-words prefix clustering: lowercase, remove punctuation, collapse whitespace, take first 3 words",
+    "correlation_raw_vs_normalized": 0.5080866830017097,
+    "n": 1185,
+    "k7_token_setting": 8,
+    "k7_8_vs_12_token_cost_note": "K7 (k7_runner.py line 29) and local calibration (k7_local_measure.py, k7_sensitivity.py) ran greedy + k=5 stochastic samples at max_new_tokens=8 (Kaggle T4: 3.007 s/ex = 62 min total; RTX 2050 n=100: 3.995 s/ex). Raising max_new_tokens from 8 to 12 increases the per-sample token cap by 1.5x across 6 generation calls per query (~44.5% of greedy answers already stop within <=8 tokens, while longer answers use up to 12), yielding an expected cost increase of ~1.2x-1.5x (~3.6-4.5 s/ex or ~75-93 min on Kaggle T4; ~4.8-6.0 s/ex on RTX 2050). Ready to rerun K7 at 12 tokens on Kaggle upon user approval.",
+    "note": "Primary is the K7 original (raw strip+lower); sensitivity variants test first-3-words prefix clustering and containment-based clustering on saved k7_checkpoint.json samples."
+  },
+  "k7_latency_100q": {
+    "hardware": "RTX 2050 (4 GB)",
+    "n_examples": 100,
+    "k_samples": 5,
+    "temperature": 0.8,
+    "latency_per_example_s": 3.9952932559885084,
+    "latency_sd": 0.2477571362013299,
+    "latency_min_s": 3.369018899742514,
+    "latency_max_s": 4.88823699997738,
+    "peak_vram_mean_mb": 1901.8763264,
+    "per_example": [
+      {
+        "example_idx": 1482,
+        "latency_s": 4.88823699997738,
+        "peak_vram_mb": 1900.1216,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.9502705392302345
+      },
+      {
+        "example_idx": 4825,
+        "latency_s": 4.196659400127828,
+        "peak_vram_mb": 1905.28256,
+        "cluster_entropy_raw": 1.3321790402061222,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 5988,
+        "latency_s": 4.34624859970063,
+        "peak_vram_mb": 1911.54944,
+        "cluster_entropy_raw": 0.9502705392302345,
+        "cluster_entropy_norm": 0.9502705392302345
+      },
+      {
+        "example_idx": 374,
+        "latency_s": 3.8189826998859644,
+        "peak_vram_mb": 1899.75296,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 5029,
+        "latency_s": 4.191773299593478,
+        "peak_vram_mb": 1901.59616,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 2206,
+        "latency_s": 3.9119898001663387,
+        "peak_vram_mb": 1899.75296,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 5279,
+        "latency_s": 4.009779999963939,
+        "peak_vram_mb": 1902.33344,
+        "cluster_entropy_raw": 0.5004024235361879,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 4794,
+        "latency_s": 4.107410000171512,
+        "peak_vram_mb": 1903.808,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 1534,
+        "latency_s": 4.450466400012374,
+        "peak_vram_mb": 1899.38432,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 1683,
+        "latency_s": 4.149598200339824,
+        "peak_vram_mb": 1900.49024,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 1040,
+        "latency_s": 3.9689374999143183,
+        "peak_vram_mb": 1900.85888,
+        "cluster_entropy_raw": 1.3321790402061222,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 5340,
+        "latency_s": 4.2367906998842955,
+        "peak_vram_mb": 1901.22752,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 5740,
+        "latency_s": 3.8296229001134634,
+        "peak_vram_mb": 1902.70208,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 3590,
+        "latency_s": 3.844553300179541,
+        "peak_vram_mb": 1901.59616,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 1126,
+        "latency_s": 3.844619800336659,
+        "peak_vram_mb": 1899.38432,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.9502705392302345
+      },
+      {
+        "example_idx": 758,
+        "latency_s": 3.8920847000554204,
+        "peak_vram_mb": 1901.59616,
+        "cluster_entropy_raw": -1.000088900581841e-12,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 1263,
+        "latency_s": 3.8194043999537826,
+        "peak_vram_mb": 1900.49024,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 5564,
+        "latency_s": 3.852396599948406,
+        "peak_vram_mb": 1906.75712,
+        "cluster_entropy_raw": 0.9502705392302345,
+        "cluster_entropy_norm": 0.9502705392302345
+      },
+      {
+        "example_idx": 4354,
+        "latency_s": 3.7743600998073816,
+        "peak_vram_mb": 1901.9648,
+        "cluster_entropy_raw": 0.5004024235361879,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 3327,
+        "latency_s": 3.747455600183457,
+        "peak_vram_mb": 1901.22752,
+        "cluster_entropy_raw": 1.3321790402061222,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 5059,
+        "latency_s": 3.7724502999335527,
+        "peak_vram_mb": 1907.12576,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 1224,
+        "latency_s": 3.851111200172454,
+        "peak_vram_mb": 1900.1216,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 3682,
+        "latency_s": 3.842413800302893,
+        "peak_vram_mb": 1904.91392,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.9502705392302345
+      },
+      {
+        "example_idx": 901,
+        "latency_s": 3.820900999940932,
+        "peak_vram_mb": 1901.9648,
+        "cluster_entropy_raw": 1.3321790402061222,
+        "cluster_entropy_norm": 1.0549201679831441
+      },
+      {
+        "example_idx": 3517,
+        "latency_s": 3.7878751000389457,
+        "peak_vram_mb": 1902.70208,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 1367,
+        "latency_s": 3.838425699621439,
+        "peak_vram_mb": 1899.75296,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.9502705392302345
+      },
+      {
+        "example_idx": 1725,
+        "latency_s": 3.849736699834466,
+        "peak_vram_mb": 1899.75296,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 4475,
+        "latency_s": 3.5878515001386404,
+        "peak_vram_mb": 1905.28256,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 754,
+        "latency_s": 3.7514061997644603,
+        "peak_vram_mb": 1903.07072,
+        "cluster_entropy_raw": 1.3321790402061222,
+        "cluster_entropy_norm": 0.6730116670072565
+      },
+      {
+        "example_idx": 1603,
+        "latency_s": 3.8385197003372014,
+        "peak_vram_mb": 1899.38432,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 2136,
+        "latency_s": 3.9005293999798596,
+        "peak_vram_mb": 1899.75296,
+        "cluster_entropy_raw": 1.3321790402061222,
+        "cluster_entropy_norm": 0.9502705392302345
+      },
+      {
+        "example_idx": 252,
+        "latency_s": 3.809647699818015,
+        "peak_vram_mb": 1900.49024,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 3357,
+        "latency_s": 3.85815959982574,
+        "peak_vram_mb": 1901.9648,
+        "cluster_entropy_raw": 0.5004024235361879,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 1558,
+        "latency_s": 3.814400300383568,
+        "peak_vram_mb": 1900.1216,
+        "cluster_entropy_raw": 1.3321790402061222,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 4799,
+        "latency_s": 3.976098599843681,
+        "peak_vram_mb": 1904.91392,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 100,
+        "latency_s": 3.9143069996498525,
+        "peak_vram_mb": 1903.07072,
+        "cluster_entropy_raw": 0.5004024235361879,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 4228,
+        "latency_s": 3.8089270000346005,
+        "peak_vram_mb": 1903.07072,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 2313,
+        "latency_s": 3.8562455996870995,
+        "peak_vram_mb": 1900.1216,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 1344,
+        "latency_s": 4.32259470038116,
+        "peak_vram_mb": 1899.38432,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 1995,
+        "latency_s": 4.0578441000543535,
+        "peak_vram_mb": 1899.75296,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 4769,
+        "latency_s": 3.948669799603522,
+        "peak_vram_mb": 1900.85888,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 4317,
+        "latency_s": 3.369018899742514,
+        "peak_vram_mb": 1902.33344,
+        "cluster_entropy_raw": 1.0549201679831441,
+        "cluster_entropy_norm": 0.6730116670072565
+      },
+      {
+        "example_idx": 4931,
+        "latency_s": 3.9163466999307275,
+        "peak_vram_mb": 1901.59616,
+        "cluster_entropy_raw": -1.000088900581841e-12,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 5657,
+        "latency_s": 3.8871496003121138,
+        "peak_vram_mb": 1904.91392,
+        "cluster_entropy_raw": -1.000088900581841e-12,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 5717,
+        "latency_s": 3.9205495002679527,
+        "peak_vram_mb": 1906.38848,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 222,
+        "latency_s": 3.825777899939567,
+        "peak_vram_mb": 1900.49024,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.9502705392302345
+      },
+      {
+        "example_idx": 2715,
+        "latency_s": 3.884809300303459,
+        "peak_vram_mb": 1899.38432,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 4984,
+        "latency_s": 4.202586099971086,
+        "peak_vram_mb": 1903.07072,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 297,
+        "latency_s": 4.155745499767363,
+        "peak_vram_mb": 1901.59616,
+        "cluster_entropy_raw": 0.9502705392302345,
+        "cluster_entropy_norm": 0.9502705392302345
+      },
+      {
+        "example_idx": 2927,
+        "latency_s": 3.853011599741876,
+        "peak_vram_mb": 1900.85888,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 555,
+        "latency_s": 3.851500099990517,
+        "peak_vram_mb": 1902.70208,
+        "cluster_entropy_raw": 0.5004024235361879,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 4445,
+        "latency_s": 3.9565208996646106,
+        "peak_vram_mb": 1908.60032,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 1202,
+        "latency_s": 4.0588758001104,
+        "peak_vram_mb": 1900.49024,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 714,
+        "latency_s": 4.54560639988631,
+        "peak_vram_mb": 1901.22752,
+        "cluster_entropy_raw": 0.9502705392302345,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 952,
+        "latency_s": 3.898356200195849,
+        "peak_vram_mb": 1900.85888,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 480,
+        "latency_s": 3.8867588001303375,
+        "peak_vram_mb": 1901.22752,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.0549201679831441
+      },
+      {
+        "example_idx": 5403,
+        "latency_s": 3.8388211000710726,
+        "peak_vram_mb": 1903.43936,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 2370,
+        "latency_s": 4.02276760013774,
+        "peak_vram_mb": 1899.38432,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 240,
+        "latency_s": 4.002111699897796,
+        "peak_vram_mb": 1900.49024,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.9502705392302345
+      },
+      {
+        "example_idx": 4083,
+        "latency_s": 4.256694900337607,
+        "peak_vram_mb": 1905.28256,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 3809,
+        "latency_s": 4.32362989988178,
+        "peak_vram_mb": 1903.43936,
+        "cluster_entropy_raw": 0.9502705392302345,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 246,
+        "latency_s": 4.078715800307691,
+        "peak_vram_mb": 1901.59616,
+        "cluster_entropy_raw": 1.3321790402061222,
+        "cluster_entropy_norm": 0.9502705392302345
+      },
+      {
+        "example_idx": 3964,
+        "latency_s": 3.926509600132704,
+        "peak_vram_mb": 1900.85888,
+        "cluster_entropy_raw": 0.6730116670072565,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 2564,
+        "latency_s": 3.8689226997084916,
+        "peak_vram_mb": 1899.75296,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.6730116670072565
+      },
+      {
+        "example_idx": 1878,
+        "latency_s": 3.8748615998774767,
+        "peak_vram_mb": 1900.85888,
+        "cluster_entropy_raw": 1.3321790402061222,
+        "cluster_entropy_norm": 0.6730116670072565
+      },
+      {
+        "example_idx": 5797,
+        "latency_s": 3.8107314999215305,
+        "peak_vram_mb": 1903.808,
+        "cluster_entropy_raw": 0.9502705392302345,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 3827,
+        "latency_s": 3.8676109998486936,
+        "peak_vram_mb": 1902.33344,
+        "cluster_entropy_raw": 0.6730116670072565,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 5111,
+        "latency_s": 3.8645248003304005,
+        "peak_vram_mb": 1904.17664,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 3605,
+        "latency_s": 4.014419999904931,
+        "peak_vram_mb": 1901.59616,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 2030,
+        "latency_s": 3.8699481999501586,
+        "peak_vram_mb": 1899.38432,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 2914,
+        "latency_s": 3.8915230999700725,
+        "peak_vram_mb": 1900.49024,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 699,
+        "latency_s": 3.897667699959129,
+        "peak_vram_mb": 1901.59616,
+        "cluster_entropy_raw": -1.000088900581841e-12,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 472,
+        "latency_s": 4.784509900026023,
+        "peak_vram_mb": 1903.07072,
+        "cluster_entropy_raw": 0.9502705392302345,
+        "cluster_entropy_norm": 0.9502705392302345
+      },
+      {
+        "example_idx": 2844,
+        "latency_s": 4.416274199727923,
+        "peak_vram_mb": 1902.70208,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 2402,
+        "latency_s": 4.4798747999593616,
+        "peak_vram_mb": 1904.91392,
+        "cluster_entropy_raw": 0.9502705392302345,
+        "cluster_entropy_norm": 0.9502705392302345
+      },
+      {
+        "example_idx": 1794,
+        "latency_s": 4.510086600203067,
+        "peak_vram_mb": 1900.1216,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.9502705392302345
+      },
+      {
+        "example_idx": 2917,
+        "latency_s": 3.887715700082481,
+        "peak_vram_mb": 1903.43936,
+        "cluster_entropy_raw": 1.3321790402061222,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 1804,
+        "latency_s": 3.879299100022763,
+        "peak_vram_mb": 1901.9648,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 2566,
+        "latency_s": 4.377211399842054,
+        "peak_vram_mb": 1899.75296,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.6730116670072565
+      },
+      {
+        "example_idx": 466,
+        "latency_s": 4.253494099713862,
+        "peak_vram_mb": 1901.59616,
+        "cluster_entropy_raw": 0.5004024235361879,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 5121,
+        "latency_s": 3.971372100058943,
+        "peak_vram_mb": 1900.49024,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 2417,
+        "latency_s": 3.976043100003153,
+        "peak_vram_mb": 1899.38432,
+        "cluster_entropy_raw": 1.3321790402061222,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 2751,
+        "latency_s": 3.855906500015408,
+        "peak_vram_mb": 1902.33344,
+        "cluster_entropy_raw": -1.000088900581841e-12,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 351,
+        "latency_s": 4.224801999982446,
+        "peak_vram_mb": 1900.49024,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 1272,
+        "latency_s": 4.685068099759519,
+        "peak_vram_mb": 1899.38432,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 4640,
+        "latency_s": 4.050836999900639,
+        "peak_vram_mb": 1903.808,
+        "cluster_entropy_raw": 0.5004024235361879,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 1695,
+        "latency_s": 3.9038582001812756,
+        "peak_vram_mb": 1899.38432,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 2853,
+        "latency_s": 3.9355054004117846,
+        "peak_vram_mb": 1901.59616,
+        "cluster_entropy_raw": 1.3321790402061222,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 5130,
+        "latency_s": 3.8523734998889267,
+        "peak_vram_mb": 1901.22752,
+        "cluster_entropy_raw": 0.5004024235361879,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 2769,
+        "latency_s": 4.077935399953276,
+        "peak_vram_mb": 1902.33344,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      },
+      {
+        "example_idx": 696,
+        "latency_s": 4.18961160024628,
+        "peak_vram_mb": 1900.49024,
+        "cluster_entropy_raw": 1.0549201679831441,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 4929,
+        "latency_s": 4.4403576999902725,
+        "peak_vram_mb": 1901.9648,
+        "cluster_entropy_raw": 0.5004024235361879,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 1574,
+        "latency_s": 4.017591000068933,
+        "peak_vram_mb": 1899.38432,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 2264,
+        "latency_s": 4.004040099680424,
+        "peak_vram_mb": 1899.75296,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 772,
+        "latency_s": 3.8546197996474802,
+        "peak_vram_mb": 1901.22752,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 3250,
+        "latency_s": 3.805468099657446,
+        "peak_vram_mb": 1900.49024,
+        "cluster_entropy_raw": 1.3321790402061222,
+        "cluster_entropy_norm": -1.000088900581841e-12
+      },
+      {
+        "example_idx": 3839,
+        "latency_s": 3.853176100179553,
+        "peak_vram_mb": 1906.75712,
+        "cluster_entropy_raw": 0.9502705392302345,
+        "cluster_entropy_norm": 0.5004024235361879
+      },
+      {
+        "example_idx": 5073,
+        "latency_s": 3.7824980998411775,
+        "peak_vram_mb": 1903.07072,
+        "cluster_entropy_raw": 0.9502705392302345,
+        "cluster_entropy_norm": 0.6730116670072565
+      },
+      {
+        "example_idx": 3918,
+        "latency_s": 3.8813657998107374,
+        "peak_vram_mb": 1901.9648,
+        "cluster_entropy_raw": 1.3321790402061222,
+        "cluster_entropy_norm": 1.3321790402061222
+      },
+      {
+        "example_idx": 5680,
+        "latency_s": 3.866869700141251,
+        "peak_vram_mb": 1900.85888,
+        "cluster_entropy_raw": 1.6094379124291003,
+        "cluster_entropy_norm": 1.6094379124291003
+      }
+    ],
+    "note": "100-query latency benchmark on RTX 2050; k=5, T=0.8"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "kaggle_auroc": 0.8233358283612704,
+  "max_new_tokens": 12,
+  "variant_b_fresh_generation": {
+    "n": 1185,
+    "max_new_tokens": 12,
+    "auroc": 0.7975554723879575,
+    "auroc_ci_lo": 0.7665005657661751,
+    "auroc_ci_hi": 0.8259013014435447,
+    "auroc_label_source": "recomputed via src.dataset.build_factual_qa.exact_match(generated_answer, gold_answers)",
+    "auroc_diff_vs_kaggle": 0.025780355973312852,
+    "auroc_vs_stored_k5b_labels": 0.7975554723879575,
+    "auroc_vs_stored_k5b_labels_ci_lo": 0.7665005657661751,
+    "auroc_vs_stored_k5b_labels_ci_hi": 0.8259013014435447,
+    "class_counts_recomputed": {
+      "n_correct (label=0)": 322,
+      "n_confabulation (label=1)": 863,
+      "confabulation_rate": 0.72827
+    },
+    "fresh_correct_rate": 0.27173,
+    "n_fresh_correct": 322,
+    "fraction_identical_strict": 1.0,
+    "n_strict_match_model_answer": 1185,
+    "fraction_identical_normalized": 1.0,
+    "n_normalized_match_model_answer": 1185,
+    "fraction_prefix_match": 1.0,
+    "n_prefix_match": 1185
+  }
+}

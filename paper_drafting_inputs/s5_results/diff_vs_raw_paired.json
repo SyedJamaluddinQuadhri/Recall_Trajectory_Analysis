@@ -1,0 +1,16 @@
+{
+  "auc_raw": 0.7789828261871831,
+  "auc_diff": 0.7644596588289534,
+  "paired_diff": {
+    "auc_model_a": 0.7644596588289534,
+    "auc_model_b": 0.7789828261871831,
+    "delta": -0.014523167358229672,
+    "ci_95": [
+      -0.023696933947513335,
+      -0.005283307913812763
+    ],
+    "excludes_zero": true,
+    "verdict": "statistically detectable underperformance / disadvantage",
+    "display": "-0.0145 [-0.0237, -0.0053] (statistically detectable underperformance / disadvantage)"
+  }
+}

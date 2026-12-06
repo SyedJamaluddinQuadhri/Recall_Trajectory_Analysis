@@ -1,0 +1,108 @@
+{
+  "baseline_reference_controlled_12tok": {
+    "hardware": "RTX 2050",
+    "max_new_tokens": 12,
+    "conditions": {
+      "cpu_model_name": "AMD Ryzen 7 5800HS with Radeon Graphics",
+      "gpu_name": "NVIDIA GeForce RTX 2050",
+      "gpu_temp_c": 41,
+      "ram_total_gb": 15.4,
+      "os": "Windows-10-10.0.26200-SP0",
+      "windows_power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+      "ac_line_status": 1,
+      "plugged_in": true,
+      "battery_percent": 99,
+      "battery_saver_flag": 0
+    },
+    "n": 150,
+    "latency_median_s": 0.9142544499918586,
+    "latency_q25_s": 0.8978824750010972,
+    "latency_q75_s": 0.9377976000032504,
+    "latency_iqr_s": 0.03991512500215322,
+    "latency_mean_s": 0.9036398533341707,
+    "latency_sd_s": 0.11558438161637913
+  },
+  "primary_points": {
+    "probe_12tok_cap8_posfixed_RTX": {
+      "label": "Deployed Probe (12-tok, cap=8, K1-pos)\n[RTX 2050, Controlled]",
+      "category": "probe",
+      "hardware": "RTX 2050",
+      "auroc": 0.8233358283612705,
+      "auroc_ci_lo": 0.7959991553225634,
+      "auroc_ci_hi": 0.8483229664621957,
+      "latency_median_s": 1.0548982999898726,
+      "latency_q25_s": 1.0345751249988098,
+      "latency_q75_s": 1.07641619999049,
+      "latency_iqr_s": 0.041841074991680216,
+      "latency_mean_s": 1.043338441334199,
+      "latency_sd_s": 0.11571834451496402,
+      "pipeline": "measure_latency_controlled.py (n=150) + reproduce_auroc.py --tag 12tok_cap8_posfixed (n=1185)",
+      "xytext": [
+        14,
+        -10
+      ]
+    },
+    "sciq_ood_12tok_cap8_posfixed_RTX": {
+      "label": "SciQ OOD Probe (12-tok, cap=8, K1-pos)\n[RTX 2050]",
+      "category": "sciq",
+      "hardware": "RTX 2050",
+      "auroc": 0.7190550581988311,
+      "auroc_ci_lo": 0.6875567702244082,
+      "auroc_ci_hi": 0.749150387562235,
+      "n": 1000,
+      "latency_median_s": 1.1505094000021927,
+      "latency_q25_s": 1.1202364749842673,
+      "latency_q75_s": 1.1897562249869225,
+      "latency_iqr_s": 0.0695197500026552,
+      "latency_mean_s": 1.181816491400299,
+      "latency_sd_s": 0.14917436416210433,
+      "pipeline": "ood_eval.py --tag 12tok_cap8_posfixed (n=1000, same run)",
+      "xytext": [
+        12,
+        12
+      ]
+    },
+    "sampling_T4_8tok": {
+      "label": "Sampling Baseline (k=5, 8-tok)\n[Kaggle T4, n=1185]",
+      "category": "sampling",
+      "hardware": "Kaggle T4",
+      "auroc": 0.6618865290082985,
+      "auroc_ci_lo": 0.6278035718414123,
+      "auroc_ci_hi": 0.6956288155759524,
+      "n": 1185,
+      "latency_median_s": 2.9947660259999793,
+      "latency_q25_s": 2.9474396479999996,
+      "latency_q75_s": 3.082214577999821,
+      "latency_iqr_s": 0.13477492999982132,
+      "latency_mean_s": 3.0065955601021095,
+      "latency_sd_s": 0.1844611676622763,
+      "pipeline": "k7_runner.py (n=1185 Kaggle T4, same run)",
+      "xytext": [
+        -155,
+        -36
+      ]
+    }
+  },
+  "appendix_rtx_sampling_point": {
+    "sampling_RTX_8tok_appendix": {
+      "label": "Sampling Baseline (8-tok)\n[RTX 2050 lat (n=100); Kaggle T4 AUROC]",
+      "category": "sampling_rtx_app",
+      "hardware": "RTX 2050",
+      "auroc": 0.6618865290082985,
+      "auroc_ci_lo": 0.6278035718414123,
+      "auroc_ci_hi": 0.6956288155759524,
+      "n": 100,
+      "latency_median_s": 3.898011950077489,
+      "latency_q25_s": 3.850767575087957,
+      "latency_q75_s": 4.07813050004188,
+      "latency_iqr_s": 0.22736292495392263,
+      "latency_mean_s": 3.9952932559885084,
+      "latency_sd_s": 0.2477571362013299,
+      "pipeline": "k7_sensitivity.py 100q RTX 2050 latency paired with k7_results.json Kaggle T4 AUROC",
+      "xytext": [
+        -195,
+        38
+      ]
+    }
+  }
+}

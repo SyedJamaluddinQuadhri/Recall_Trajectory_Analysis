@@ -1,0 +1,84 @@
+{
+  "dataset": "SciQ test split (allenai/sciq)",
+  "n_examples": 20,
+  "paired_with": "evaluation/results/ood_sciq_checkpoint.json (primary RTX 2050 OOD run)",
+  "pseudo_label_method": "correct_answer (lowercased) is exact substring of generated (lowercased)",
+  "tokenization_note": "Raw-confidence NLL and RTA trajectories use natural leading-space continuation (' ' + generated.strip()) matching Phi-2 prompt 'Q: ...\\nA:'.",
+  "class_counts": {
+    "n_correct": 3,
+    "n_confabulation": 17,
+    "confabulation_rate": 0.85
+  },
+  "primary_rta_probe_rtx2050": {
+    "label": "RTA Probe 40k (RTX 2050) \u2014 PRIMARY",
+    "is_primary": true,
+    "auroc": 0.6013107638888888,
+    "auroc_ci_lo": 0.5650876059305002,
+    "auroc_ci_hi": 0.6349777963057412,
+    "aurc": 0.5770931341588899,
+    "mean_latency_s": 1.3451672820020466,
+    "hardware": "RTX 2050 (4 GB)",
+    "source": "evaluation/results/ood_sciq_v1.json"
+  },
+  "secondary_rta_probe_k7b_cpu": {
+    "label": "RTA Probe 40k (Kaggle CPU K7b) \u2014 SECONDARY",
+    "is_primary": false,
+    "auroc": 0.6195957498778701,
+    "auroc_ci_lo": 0.5854442587068863,
+    "auroc_ci_hi": 0.6539432714993803,
+    "aurc": 0.5579663434683071,
+    "mean_latency_s": 14.269902118411999,
+    "hardware": "Kaggle CPU",
+    "source": "evaluation/results/sciq_ood_kaggle.json"
+  },
+  "baseline_raw_confidence_mean_nll": {
+    "label": "Raw Confidence (Mean Token NLL)",
+    "auroc": 0.37254901960784315,
+    "auroc_ci_lo": 0.0,
+    "auroc_ci_hi": 0.7254901960784315,
+    "aurc": 0.8623383225821307,
+    "mean_forward_latency_s": 0.1697012550663203,
+    "sd_forward_latency_s": 0.1249426494230873
+  },
+  "baseline_raw_confidence_max_nll": {
+    "label": "Raw Confidence (Max Token NLL / Min Prob)",
+    "auroc": 0.607843137254902,
+    "auroc_ci_lo": 0.37333333333333335,
+    "auroc_ci_hi": 0.8333333333333334,
+    "aurc": 0.8126803212697177
+  },
+  "baseline_raw_confidence_first_nll": {
+    "label": "Raw Confidence (First-Token NLL)",
+    "auroc": 0.5098039215686274,
+    "auroc_ci_lo": 0.27769607843137256,
+    "auroc_ci_hi": 0.7450980392156863,
+    "aurc": 0.8411741885135849
+  },
+  "baseline_raw_confidence_sum_nll": {
+    "label": "Raw Confidence (Sequence Sum NLL)",
+    "auroc": 0.7450980392156863,
+    "auroc_ci_lo": 0.3888888888888889,
+    "auroc_ci_hi": 1.0,
+    "aurc": 0.7317495853389817
+  },
+  "baseline_rta_6feat_tuned_lens": {
+    "label": "Stage 3 RTA 6-feature MLP (TunedLens)",
+    "auroc": 0.6274509803921569,
+    "auroc_ci_lo": 0.2777777777777778,
+    "auroc_ci_hi": 1.0,
+    "aurc": 0.7406979980373944,
+    "n_examples": 20,
+    "mean_forward_latency_s": 0.36450954992324114
+  },
+  "baseline_random": {
+    "label": "Random baseline (seed=99)",
+    "auroc": 0.45098039215686275,
+    "auroc_ci_lo": 0.16666666666666666,
+    "auroc_ci_hi": 0.7222222222222222,
+    "aurc": 0.8510917709311673
+  },
+  "baseline_greedy_agreement": {
+    "note": "Skipped via --no-sampling"
+  },
+  "note": "smoke (20)"
+}

@@ -1,0 +1,137 @@
+{
+  "m14_full_40k_T4": {
+    "label": "m14_full_40k\n(Probe, Kaggle T4)",
+    "category": "probe",
+    "auroc": 0.8233358283612704,
+    "auroc_ci_lo": 0.7972177533301883,
+    "auroc_ci_hi": 0.8489695090254554,
+    "latency_s": 0.068,
+    "latency_sd": 0.01,
+    "hardware": "Kaggle T4",
+    "note": "Teacher-forced, C=1e-4, 40,960-dim",
+    "xytext": [
+      -125,
+      10
+    ]
+  },
+  "phi2_baseline": {
+    "label": "Phi-2 Baseline\n(No Detector)",
+    "category": "baseline",
+    "auroc": 0.5,
+    "auroc_ci_lo": 0.5,
+    "auroc_ci_hi": 0.5,
+    "latency_s": 0.6386802739906124,
+    "latency_sd": 0.10202010296837039,
+    "hardware": "RTX 2050",
+    "note": "Baseline generation only (no probe); chance AUROC",
+    "xytext": [
+      10,
+      -18
+    ]
+  },
+  "m14_full_40k_RTX_freshgen": {
+    "label": "m14_full_40k\n(Probe, Fresh-Gen)",
+    "category": "probe",
+    "auroc": 0.7702960926423066,
+    "auroc_ci_lo": 0.7396044591443848,
+    "auroc_ci_hi": 0.8005019482137528,
+    "latency_s": 0.8030719630070962,
+    "latency_sd": 0.10100831638172934,
+    "hardware": "RTX 2050",
+    "note": "Fresh-generation + cached single forward pass, RTX 2050",
+    "xytext": [
+      12,
+      -8
+    ]
+  },
+  "full_rta_path": {
+    "label": "Full RTA Path\n(Lens + 128-feat MLP)",
+    "category": "rta",
+    "auroc": 0.7951983907069805,
+    "auroc_ci_lo": 0.7661850115033503,
+    "auroc_ci_hi": 0.8237847498960764,
+    "latency_s": 0.9988026260142214,
+    "latency_sd": 0.11636994637093208,
+    "hardware": "RTX 2050",
+    "note": "Full trajectory extraction + Tuned Lens + MLP, RTX 2050",
+    "xytext": [
+      12,
+      10
+    ]
+  },
+  "m14_full_40k_RTX_tf": {
+    "label": "m14_full_40k\n(Probe, Teacher-Forced)",
+    "category": "probe",
+    "auroc": 0.8222058685935959,
+    "auroc_ci_lo": 0.7943218766321608,
+    "auroc_ci_hi": 0.8494382300002671,
+    "latency_s": 0.23800000000000002,
+    "latency_sd": 0.02,
+    "hardware": "RTX 2050",
+    "note": "Teacher-forced replication on held-out set (1,185 ex), RTX 2050",
+    "xytext": [
+      10,
+      8
+    ]
+  },
+  "k7_T4": {
+    "label": "Sampling Baseline\n(Kaggle T4, 5 samples)",
+    "category": "sampling",
+    "auroc": 0.6618865290082985,
+    "auroc_ci_lo": 0.6278035718414123,
+    "auroc_ci_hi": 0.6956288155759524,
+    "latency_s": 3.0065955601021095,
+    "latency_sd": 0.1844611676622763,
+    "hardware": "Kaggle T4",
+    "note": "Cluster entropy, 5 samples, T=0.8, Kaggle T4",
+    "xytext": [
+      -145,
+      -15
+    ]
+  },
+  "k7_RTX": {
+    "label": "Sampling Baseline\n(RTX 2050, 5 samples)",
+    "category": "sampling",
+    "auroc": 0.6618865290082985,
+    "auroc_ci_lo": 0.6278035718414123,
+    "auroc_ci_hi": 0.6956288155759524,
+    "latency_s": 3.7783200999721887,
+    "latency_sd": 0.3215238405864428,
+    "hardware": "RTX 2050",
+    "note": "Cluster entropy, 5 samples, T=0.8, RTX 2050 calibration",
+    "xytext": [
+      12,
+      10
+    ]
+  },
+  "rta_128feat": {
+    "label": "rta_128feat\n(K6 MLP, CPU)",
+    "category": "rta",
+    "auroc": 0.7951983907069805,
+    "auroc_ci_lo": 0.7661850115033503,
+    "auroc_ci_hi": 0.8237847498960764,
+    "latency_s": 0.001,
+    "latency_sd": 0.0001,
+    "hardware": "CPU",
+    "note": "128 trajectory features, CPU-only MLP scoring",
+    "xytext": [
+      10,
+      8
+    ]
+  },
+  "rta_6feat": {
+    "label": "rta_6feat\n(Stage 3 MLP, CPU)",
+    "category": "rta",
+    "auroc": 0.7070003526626026,
+    "auroc_ci_lo": 0.6736217594350652,
+    "auroc_ci_hi": 0.741137167337426,
+    "latency_s": 0.001,
+    "latency_sd": 0.0001,
+    "hardware": "CPU",
+    "note": "6 trajectory features, CPU-only MLP scoring",
+    "xytext": [
+      10,
+      -14
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "baseline_reference_12tok": {
+    "latency_s": 0.8985876399997506,
+    "latency_sd": 0.17480637040175975,
+    "hardware": "RTX 2050"
+  },
+  "points": {
+    "probe_freshgen_12tok_RTX": {
+      "label": "RTA Probe (12-tok Fresh-Gen)\n[RTX 2050]",
+      "category": "probe",
+      "latency_s": 1.0231325619999552,
+      "latency_sd": 0.1369790381121479,
+      "hardware": "RTX 2050",
+      "max_new_tokens": 12,
+      "note": "Greedy 12-token gen + single cached probe pass, n=100 measured",
+      "xytext": [
+        -175,
+        -18
+      ],
+      "auroc": 0.7975554723879575,
+      "auroc_ci_lo": 0.7665005657661751,
+      "auroc_ci_hi": 0.8259013014435447
+    },
+    "full_rta_path_12tok_RTX": {
+      "label": "Full RTA Path (12-tok Lens+MLP)\n[RTX 2050]",
+      "category": "rta",
+      "latency_s": 1.2464692189997004,
+      "latency_sd": 0.1699845698373573,
+      "hardware": "RTX 2050",
+      "max_new_tokens": 12,
+      "note": "12-token TunedLens trajectory latency n=100 measured; AUROC from K6 union (TF)",
+      "xytext": [
+        12,
+        8
+      ],
+      "auroc": 0.7951983907069805,
+      "auroc_ci_lo": 0.7661850115033503,
+      "auroc_ci_hi": 0.8237847498960764
+    },
+    "probe_sciq_12tok_RTX": {
+      "label": "RTA Probe SciQ OOD (12-tok)\n[RTX 2050]",
+      "category": "probe",
+      "auroc": 0.6844919136811772,
+      "auroc_ci_lo": 0.652101559129037,
+      "auroc_ci_hi": 0.7156843660693447,
+      "latency_s": 1.039855959400098,
+      "latency_sd": 0.09134703615473519,
+      "hardware": "RTX 2050",
+      "max_new_tokens": 12,
+      "note": "SciQ OOD at Stage-2 12 tokens, RTX 2050, n=1000 measured",
+      "xytext": [
+        12,
+        10
+      ]
+    },
+    "sampling_T4_8tok": {
+      "label": "Sampling Baseline (8-tok, n=1185)\n[Kaggle T4]",
+      "category": "sampling",
+      "auroc": 0.6618865290082985,
+      "auroc_ci_lo": 0.6278035718414123,
+      "auroc_ci_hi": 0.6956288155759524,
+      "latency_s": 3.0065955601021095,
+      "latency_sd": 0.1844611676622763,
+      "hardware": "Kaggle T4",
+      "max_new_tokens": 8,
+      "note": "Cluster entropy, k=5, T=0.8, max_new_tokens=8, Kaggle T4; n=1185",
+      "xytext": [
+        -150,
+        22
+      ]
+    },
+    "sampling_RTX_8tok": {
+      "label": "Sampling Baseline (8-tok, n=100)\n[RTX 2050]",
+      "category": "sampling",
+      "auroc": 0.6618865290082985,
+      "auroc_ci_lo": 0.6278035718414123,
+      "auroc_ci_hi": 0.6956288155759524,
+      "latency_s": 3.9952932559885084,
+      "latency_sd": 0.2477571362013299,
+      "hardware": "RTX 2050",
+      "max_new_tokens": 8,
+      "note": "Latency measured locally (8-tok, n=100); AUROC from Kaggle T4 K7 run",
+      "xytext": [
+        -15,
+        -46
+      ]
+    }
+  }
+}

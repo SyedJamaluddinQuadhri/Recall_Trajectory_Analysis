@@ -1,0 +1,98 @@
+{
+  "baseline_reference_12tok": {
+    "latency_s": 1.8184840999994776,
+    "latency_sd": 1.196552265613604,
+    "latency_median_s": 1.134845,
+    "note": "Mean inflated relative to median (1.135s) by transient tail spikes in that 100q run.",
+    "hardware": "RTX 2050"
+  },
+  "points": {
+    "probe_12tok_cap8_RTX": {
+      "label": "Deployed Probe (12-tok, cap=8)\n[RTX 2050, PRIMARY]",
+      "category": "probe_primary",
+      "latency_s": 1.9356578949984395,
+      "latency_sd": 1.2762290945858752,
+      "latency_median_s": 1.273339,
+      "latency_note": "Mean inflated relative to median (1.273s) by transient tail spikes (max 5.641s) in that 100q run.",
+      "hardware": "RTX 2050",
+      "max_new_tokens": 12,
+      "feature_cap": 8,
+      "pipeline_match": "measure_latency(--feature-cap 8) + reproduce_auroc(--variant b --feature-cap 8)",
+      "xytext": [
+        12,
+        10
+      ],
+      "auroc": 0.8023739950915123,
+      "auroc_ci_lo": 0.7715596168141717,
+      "auroc_ci_hi": 0.8299936248574991
+    },
+    "probe_12tok_uncapped_RTX": {
+      "label": "Deployed Probe (12-tok, uncapped)\n[RTX 2050, Appendix]",
+      "category": "probe_appendix",
+      "auroc": 0.7975554723879575,
+      "auroc_ci_lo": 0.7665005657661751,
+      "auroc_ci_hi": 0.8259013014435447,
+      "latency_s": 1.0231325619999552,
+      "latency_sd": 0.1369790381121479,
+      "hardware": "RTX 2050",
+      "max_new_tokens": 12,
+      "feature_cap": null,
+      "pipeline_match": "measure_latency(uncapped) + reproduce_auroc(--variant b --feature-cap 0)",
+      "xytext": [
+        -175,
+        -26
+      ]
+    },
+    "probe_sciq_12tok_cap8_RTX": {
+      "label": "SciQ OOD Probe (12-tok, cap=8)\n[RTX 2050, PRIMARY]",
+      "category": "probe_primary",
+      "auroc": 0.6925944213303977,
+      "auroc_ci_lo": 0.66055321223772,
+      "auroc_ci_hi": 0.7235088064885054,
+      "latency_s": 1.14881299939999,
+      "latency_sd": 0.09635125665879585,
+      "hardware": "RTX 2050",
+      "max_new_tokens": 12,
+      "feature_cap": 8,
+      "pipeline_match": "ood_eval.py --tag 12tok_cap8 (AUROC and latency from same n=1000 run)",
+      "xytext": [
+        12,
+        34
+      ]
+    },
+    "probe_sciq_12tok_uncapped_RTX": {
+      "label": "SciQ OOD Probe (12-tok, uncapped)\n[RTX 2050, Appendix]",
+      "category": "probe_appendix",
+      "auroc": 0.6844919136811772,
+      "auroc_ci_lo": 0.652101559129037,
+      "auroc_ci_hi": 0.7156843660693447,
+      "latency_s": 1.039855959400098,
+      "latency_sd": 0.09134703615473519,
+      "hardware": "RTX 2050",
+      "max_new_tokens": 12,
+      "feature_cap": null,
+      "pipeline_match": "ood_eval.py --tag 12tok (AUROC and latency from same n=1000 run)",
+      "xytext": [
+        -170,
+        -32
+      ]
+    },
+    "sampling_T4_8tok": {
+      "label": "Sampling Baseline (8-tok, n=1185)\n[Kaggle T4]",
+      "category": "sampling",
+      "auroc": 0.6618865290082985,
+      "auroc_ci_lo": 0.6278035718414123,
+      "auroc_ci_hi": 0.6956288155759524,
+      "latency_s": 3.0065955601021095,
+      "latency_sd": 0.1844611676622763,
+      "hardware": "Kaggle T4",
+      "max_new_tokens": 8,
+      "feature_cap": null,
+      "pipeline_match": "k7_runner.py (AUROC and latency from same Kaggle T4 n=1185 run)",
+      "xytext": [
+        -145,
+        -36
+      ]
+    }
+  }
+}

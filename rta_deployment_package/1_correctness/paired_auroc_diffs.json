@@ -1,0 +1,241 @@
+{
+  "comparisons": {
+    "deployed_probe_12tok_cap8_posfixed_primary": {
+      "n_shared": 1185,
+      "labels_identical_to_k7_and_rta128": true,
+      "n_label_diffs": 0,
+      "vs_k7_strict_clustering": {
+        "n": 1185,
+        "auroc_a": 0.823336,
+        "ci_a": [
+          0.7957,
+          0.8489
+        ],
+        "auroc_b": 0.661887,
+        "ci_b": [
+          0.6286,
+          0.6952
+        ],
+        "delta_auroc_a_minus_b": 0.161449,
+        "delta_ci_lo": 0.124,
+        "delta_ci_hi": 0.1991,
+        "se_diff": 0.019173,
+        "B": 5000
+      },
+      "vs_k7_containment_clustering": {
+        "n": 1185,
+        "auroc_a": 0.823336,
+        "ci_a": [
+          0.7957,
+          0.8489
+        ],
+        "auroc_b": 0.717483,
+        "ci_b": [
+          0.6846,
+          0.7496
+        ],
+        "delta_auroc_a_minus_b": 0.105853,
+        "delta_ci_lo": 0.0713,
+        "delta_ci_hi": 0.1426,
+        "se_diff": 0.018336,
+        "B": 5000
+      },
+      "vs_rta_128": {
+        "n": 1185,
+        "auroc_a": 0.823336,
+        "ci_a": [
+          0.7957,
+          0.8489
+        ],
+        "auroc_b": 0.795198,
+        "ci_b": [
+          0.7655,
+          0.824
+        ],
+        "delta_auroc_a_minus_b": 0.028137,
+        "delta_ci_lo": 0.0024,
+        "delta_ci_hi": 0.0544,
+        "se_diff": 0.013159,
+        "B": 5000
+      }
+    },
+    "deployed_probe_12tok_cap8_posoffset1_appendix": {
+      "n_shared": 1185,
+      "labels_identical_to_k7_and_rta128": true,
+      "n_label_diffs": 0,
+      "vs_k7_strict_clustering": {
+        "n": 1185,
+        "auroc_a": 0.802374,
+        "ci_a": [
+          0.7732,
+          0.8307
+        ],
+        "auroc_b": 0.661887,
+        "ci_b": [
+          0.6286,
+          0.6952
+        ],
+        "delta_auroc_a_minus_b": 0.140487,
+        "delta_ci_lo": 0.1015,
+        "delta_ci_hi": 0.1796,
+        "se_diff": 0.019715,
+        "B": 5000
+      },
+      "vs_k7_containment_clustering": {
+        "n": 1185,
+        "auroc_a": 0.802374,
+        "ci_a": [
+          0.7732,
+          0.8307
+        ],
+        "auroc_b": 0.717483,
+        "ci_b": [
+          0.6846,
+          0.7496
+        ],
+        "delta_auroc_a_minus_b": 0.084891,
+        "delta_ci_lo": 0.049,
+        "delta_ci_hi": 0.1216,
+        "se_diff": 0.018611,
+        "B": 5000
+      },
+      "vs_rta_128": {
+        "n": 1185,
+        "auroc_a": 0.802374,
+        "ci_a": [
+          0.7732,
+          0.8307
+        ],
+        "auroc_b": 0.795198,
+        "ci_b": [
+          0.7655,
+          0.824
+        ],
+        "delta_auroc_a_minus_b": 0.007176,
+        "delta_ci_lo": -0.0199,
+        "delta_ci_hi": 0.0338,
+        "se_diff": 0.013666,
+        "B": 5000
+      }
+    },
+    "deployed_probe_12tok_uncapped_posoffset1_appendix": {
+      "n_shared": 1185,
+      "labels_identical_to_k7_and_rta128": true,
+      "n_label_diffs": 0,
+      "vs_k7_strict_clustering": {
+        "n": 1185,
+        "auroc_a": 0.797555,
+        "ci_a": [
+          0.7682,
+          0.8259
+        ],
+        "auroc_b": 0.661887,
+        "ci_b": [
+          0.6286,
+          0.6952
+        ],
+        "delta_auroc_a_minus_b": 0.135669,
+        "delta_ci_lo": 0.0975,
+        "delta_ci_hi": 0.1742,
+        "se_diff": 0.01942,
+        "B": 5000
+      },
+      "vs_k7_containment_clustering": {
+        "n": 1185,
+        "auroc_a": 0.797555,
+        "ci_a": [
+          0.7682,
+          0.8259
+        ],
+        "auroc_b": 0.717483,
+        "ci_b": [
+          0.6846,
+          0.7496
+        ],
+        "delta_auroc_a_minus_b": 0.080072,
+        "delta_ci_lo": 0.0439,
+        "delta_ci_hi": 0.1157,
+        "se_diff": 0.018394,
+        "B": 5000
+      },
+      "vs_rta_128": {
+        "n": 1185,
+        "auroc_a": 0.797555,
+        "ci_a": [
+          0.7682,
+          0.8259
+        ],
+        "auroc_b": 0.795198,
+        "ci_b": [
+          0.7655,
+          0.824
+        ],
+        "delta_auroc_a_minus_b": 0.002357,
+        "delta_ci_lo": -0.0242,
+        "delta_ci_hi": 0.0277,
+        "se_diff": 0.013292,
+        "B": 5000
+      }
+    },
+    "deployed_probe_8tok_appendix": {
+      "n_shared": 1185,
+      "labels_identical_to_k7_and_rta128": false,
+      "n_label_diffs": 62,
+      "vs_k7_strict_clustering": {
+        "n": 1185,
+        "auroc_a": 0.770296,
+        "ci_a": [
+          0.74,
+          0.8007
+        ],
+        "auroc_b": 0.661887,
+        "ci_b": [
+          0.6286,
+          0.6952
+        ],
+        "delta_auroc_a_minus_b": 0.10841,
+        "delta_ci_lo": 0.0684,
+        "delta_ci_hi": 0.1485,
+        "se_diff": 0.020392,
+        "B": 5000
+      },
+      "vs_k7_containment_clustering": {
+        "n": 1185,
+        "auroc_a": 0.770296,
+        "ci_a": [
+          0.74,
+          0.8007
+        ],
+        "auroc_b": 0.717483,
+        "ci_b": [
+          0.6846,
+          0.7496
+        ],
+        "delta_auroc_a_minus_b": 0.052813,
+        "delta_ci_lo": 0.0147,
+        "delta_ci_hi": 0.0915,
+        "se_diff": 0.020001,
+        "B": 5000
+      },
+      "vs_rta_128": {
+        "n": 1185,
+        "auroc_a": 0.770296,
+        "ci_a": [
+          0.74,
+          0.8007
+        ],
+        "auroc_b": 0.795198,
+        "ci_b": [
+          0.7655,
+          0.824
+        ],
+        "delta_auroc_a_minus_b": -0.024902,
+        "delta_ci_lo": -0.0549,
+        "delta_ci_hi": 0.0043,
+        "se_diff": 0.015254,
+        "B": 5000
+      },
+      "note_8tok_label_mismatch": "At 8 tokens, 62 fresh answers were truncated changing exact_match labels (probe AUROC on recomputed labels = 0.7503 vs 0.7703 on K5b stored labels). Paired bootstrap above uses the common Stage-2 stored y_true shared by K7 and RTA-128."
+    }
+  }
+}

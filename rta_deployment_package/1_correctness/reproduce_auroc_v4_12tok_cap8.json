@@ -1,0 +1,77 @@
+{
+  "kaggle_auroc": 0.8233358283612704,
+  "feature_cap": 8,
+  "max_new_tokens": 12,
+  "variant_b_fresh_generation": {
+    "n": 1185,
+    "max_new_tokens": 12,
+    "feature_cap": 8,
+    "auroc": 0.8023739950915123,
+    "auroc_ci_lo": 0.7715596168141717,
+    "auroc_ci_hi": 0.8299936248574991,
+    "auroc_label_source": "recomputed via src.dataset.build_factual_qa.exact_match(generated_answer, gold_answers)",
+    "auroc_diff_vs_kaggle": 0.02096183326975809,
+    "auroc_vs_stored_k5b_labels": 0.8023739950915123,
+    "auroc_vs_stored_k5b_labels_ci_lo": 0.7715596168141717,
+    "auroc_vs_stored_k5b_labels_ci_hi": 0.8299936248574991,
+    "score_shift_vs_k5b": {
+      "mean_shift_local_minus_k5b": 0.126534,
+      "mae": 0.152616,
+      "rmse": 0.201458,
+      "std": 0.156762,
+      "max_abs_shift": 0.671368,
+      "pearson_r": 0.813328
+    },
+    "coverage_accuracy_by_tau": {
+      "taus": [
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9
+      ],
+      "coverage": {
+        "0.3": 0.0793,
+        "0.4": 0.1224,
+        "0.5": 0.1688,
+        "0.6": 0.2363,
+        "0.7": 0.3165,
+        "0.8": 0.4405,
+        "0.9": 0.6987
+      },
+      "accuracy": {
+        "0.3": 0.8085,
+        "0.4": 0.7655,
+        "0.5": 0.72,
+        "0.6": 0.6321,
+        "0.7": 0.568,
+        "0.8": 0.4828,
+        "0.9": 0.3527
+      },
+      "n_answered": {
+        "0.3": 94,
+        "0.4": 145,
+        "0.5": 200,
+        "0.6": 280,
+        "0.7": 375,
+        "0.8": 522,
+        "0.9": 828
+      }
+    },
+    "class_counts_recomputed": {
+      "n_correct (label=0)": 322,
+      "n_confabulation (label=1)": 863,
+      "confabulation_rate": 0.72827
+    },
+    "fresh_correct_rate": 0.27173,
+    "n_fresh_correct": 322,
+    "fraction_identical_strict": 1.0,
+    "n_strict_match_model_answer": 1185,
+    "fraction_identical_normalized": 1.0,
+    "n_normalized_match_model_answer": 1185,
+    "fraction_prefix_match": 1.0,
+    "n_prefix_match": 1185
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "metadata": {
+    "description": "Label-Noise Sensitivity Bounds (Predictions Frozen, Targets Perturbed) - Protocol V3",
+    "n_draws": 50,
+    "models_evaluated": [
+      "rta_128feat",
+      "rta_6feat",
+      "final_layer_only",
+      "confounds_plus_rta6",
+      "confounds_plus_rta128",
+      "m14_full_40k",
+      "m14_fold_strict_pca",
+      "m13_layer31",
+      "all_confounds",
+      "m14_k3_baseline"
+    ],
+    "bounds_definitions": {
+      "conservative": "Ambiguous instances treated as non-confabulated (acceptable paraphrase/correct: y=0)",
+      "strict": "Ambiguous instances remain confabulated (y=1; only human-verified correct cases flip to y=0)",
+      "drop_ambiguous": "Ambiguous instances are dropped entirely from evaluation sample"
+    }
+  },
+  "models": {
+    "rta_128feat": {
+      "model_id": "rta_128feat",
+      "model_description": "M2: 128-Feature RTA Trajectory MLP (K6 Union Grid)",
+      "score_normalization": "per_fold_rank_normalized",
+      "original_rank_norm_auroc": 0.7857893038266482,
+      "conservative_bound": {
+        "mean": 0.6278099855645112,
+        "min": 0.5506405029064619,
+        "max": 0.6622941375792876,
+        "ci_95": [
+          0.5830677854258672,
+          0.6610162607923697
+        ]
+      },
+      "strict_bound": {
+        "mean": 0.7368842741151227,
+        "min": 0.6931791508963413,
+        "max": 0.7800160860728051,
+        "ci_95": [
+          0.6975824071045236,
+          0.7751933801184674
+        ]
+      },
+      "drop_ambiguous_bound": {
+        "mean": 0.7326986874485076,
+        "min": 0.6814555623019379,
+        "max": 0.7752587323379447,
+        "ci_95": [
+          0.68756305071807,
+          0.7718573843415861
+        ]
+      }
+    },
+    "rta_6feat": {
+      "model_id": "rta_6feat",
+      "model_description": "M1: 6-Feature RTA Trajectory MLP (K6 Union Grid)",
+      "score_normalization": "per_fold_rank_normalized",
+      "original_rank_norm_auroc": 0.7164065237436607,
+      "conservative_bound": {
+        "mean": 0.597003473145869,
+        "min": 0.5402522364664022,
+        "max": 0.627448930632743,
+        "ci_95": [
+          0.5575018640419199,
+          0.624740149822095
+        ]
+      },
+      "strict_bound": {
+        "mean": 0.679336175103153,
+        "min": 0.6423380926129248,
+        "max": 0.7111051927794564,
+        "ci_95": [
+          0.6477239512110005,
+          0.7096414778201858
+        ]
+      },
+      "drop_ambiguous_bound": {
+        "mean": 0.6762769192500261,
+        "min": 0.6361020718617423,
+        "max": 0.7076705403593926,
+        "ci_95": [
+          0.6391122237192585,
+          0.7039567360862747
+        ]
+      }
+    },
+    "final_layer_only": {
+      "model_id": "final_layer_only",
+      "model_description": "M7: Final-Layer Trajectory MLP (K6 Union Grid)",
+      "score_normalization": "per_fold_rank_normalized",
+      "original_rank_norm_auroc": 0.6770104887044721,
+      "conservative_bound": {
+        "mean": 0.5795354759966856,
+        "min": 0.5345084521846897,
+        "max": 0.6026208469789176,
+        "ci_95": [
+          0.5492062757769388,
+          0.601966640561033
+        ]
+      },
+      "strict_bound": {
+        "mean": 0.6469592057505821,
+        "min": 0.618289215027711,
+        "max": 0.6747063854033912,
+        "ci_95": [
+          0.6200833341881027,
+          0.6734029757215954
+        ]
+      },
+      "drop_ambiguous_bound": {
+        "mean": 0.6445016843720013,
+        "min": 0.6144251441130487,
+        "max": 0.677303575258727,
+        "ci_95": [
+          0.6173664820684363,
+          0.6682285428035526
+        ]
+      }
+    },
+    "confounds_plus_rta6": {
+      "model_id": "confounds_plus_rta6",
+      "model_description": "M11: Confounds + RTA 6-feat MLP (K6 Union Grid)",
+      "score_normalization": "per_fold_rank_normalized",
+      "original_rank_norm_auroc": 0.7701635546334716,
+      "conservative_bound": {
+        "mean": 0.6213841857676177,
+        "min": 0.5623127036282168,
+        "max": 0.6618056278827555,
+        "ci_95": [
+          0.5747221065676102,
+          0.6596267818029976
+        ]
+      },
+      "strict_bound": {
+        "mean": 0.7242804056966874,
+        "min": 0.6866095653489855,
+        "max": 0.7660041266745076,
+        "ci_95": [
+          0.688198020395363,
+          0.7623359331616033
+        ]
+      },
+      "drop_ambiguous_bound": {
+        "mean": 0.7206506161135053,
+        "min": 0.6767595957404494,
+        "max": 0.762111123643138,
+        "ci_95": [
+          0.6817493986637492,
+          0.7584563979090884
+        ]
+      }
+    },
+    "confounds_plus_rta128": {
+      "model_id": "confounds_plus_rta128",
+      "model_description": "M12: Confounds + RTA 128-feat MLP (K6 Union Grid)",
+      "score_normalization": "per_fold_rank_normalized",
+      "original_rank_norm_auroc": 0.787315928999539,
+      "conservative_bound": {
+        "mean": 0.628737436127927,
+        "min": 0.5590734532746345,
+        "max": 0.6683328373753906,
+        "ci_95": [
+          0.5824038864539901,
+          0.6641268487768036
+        ]
+      },
+      "strict_bound": {
+        "mean": 0.7383491940751641,
+        "min": 0.6973213224064474,
+        "max": 0.7829258842248015,
+        "ci_95": [
+          0.7020598414457578,
+          0.7770670622596934
+        ]
+      },
+      "drop_ambiguous_bound": {
+        "mean": 0.7342680999078003,
+        "min": 0.6890193309519935,
+        "max": 0.7783067697577127,
+        "ci_95": [
+          0.6915600827802131,
+          0.7734598105473347
+        ]
+      }
+    },
+    "m14_full_40k": {
+      "model_id": "m14_full_40k",
+      "model_description": "M14 Full-40k Concatenated Hidden Probe (K5b Extended-C)",
+      "score_normalization": "per_fold_rank_normalized",
+      "original_rank_norm_auroc": 0.8101537574919317,
+      "conservative_bound": {
+        "mean": 0.6400614998672632,
+        "min": 0.5688399832678731,
+        "max": 0.6870631433530865,
+        "ci_95": [
+          0.5962421906361486,
+          0.6798792518279493
+        ]
+      },
+      "strict_bound": {
+        "mean": 0.757239215781464,
+        "min": 0.7141444474866161,
+        "max": 0.8035970325079826,
+        "ci_95": [
+          0.7179730299185018,
+          0.7969374995920099
+        ]
+      },
+      "drop_ambiguous_bound": {
+        "mean": 0.7533125248472239,
+        "min": 0.7040904418392622,
+        "max": 0.8006966942673756,
+        "ci_95": [
+          0.7067523390583239,
+          0.7947390683975559
+        ]
+      }
+    },
+    "m14_fold_strict_pca": {
+      "model_id": "m14_fold_strict_pca",
+      "model_description": "M14 Fold-Strict PCA(256) Hidden Probe (K5 Extended-C)",
+      "score_normalization": "per_fold_rank_normalized",
+      "original_rank_norm_auroc": 0.8073535039188566,
+      "conservative_bound": {
+        "mean": 0.6386286774779386,
+        "min": 0.5694521891950246,
+        "max": 0.6841406683686553,
+        "ci_95": [
+          0.5960643082040458,
+          0.6785789900861708
+        ]
+      },
+      "strict_bound": {
+        "mean": 0.7548761120256988,
+        "min": 0.7159506514065643,
+        "max": 0.8007598253647432,
+        "ci_95": [
+          0.7163906468118719,
+          0.7943719371231751
+        ]
+      },
+      "drop_ambiguous_bound": {
+        "mean": 0.750826448171449,
+        "min": 0.7024262983528895,
+        "max": 0.796716533330222,
+        "ci_95": [
+          0.7068259846242574,
+          0.7927479951878861
+        ]
+      }
+    },
+    "m13_layer31": {
+      "model_id": "m13_layer31",
+      "model_description": "M13 Layer-31 Hidden Probe (K5 Extended-C)",
+      "score_normalization": "per_fold_rank_normalized",
+      "original_rank_norm_auroc": 0.796285846011987,
+      "conservative_bound": {
+        "mean": 0.633289997279164,
+        "min": 0.5651906606452266,
+        "max": 0.6772730987181547,
+        "ci_95": [
+          0.5924463139512604,
+          0.6714181492690384
+        ]
+      },
+      "strict_bound": {
+        "mean": 0.7461184297753554,
+        "min": 0.7055648140140249,
+        "max": 0.7883708019778859,
+        "ci_95": [
+          0.7097389532048923,
+          0.7852267053470214
+        ]
+      },
+      "drop_ambiguous_bound": {
+        "mean": 0.742091647638742,
+        "min": 0.6971157571343339,
+        "max": 0.7857894525175613,
+        "ci_95": [
+          0.6994414820595848,
+          0.7830550518690111
+        ]
+      }
+    },
+    "all_confounds": {
+      "model_id": "all_confounds",
+      "model_description": "M10: All Surface Confounds Baseline (Extended-C)",
+      "score_normalization": "per_fold_rank_normalized",
+      "original_rank_norm_auroc": 0.6980821807284463,
+      "conservative_bound": {
+        "mean": 0.5894316920366206,
+        "min": 0.550407500410919,
+        "max": 0.6177154627287607,
+        "ci_95": [
+          0.556679994349548,
+          0.6156773863343007
+        ]
+      },
+      "strict_bound": {
+        "mean": 0.6638906812803385,
+        "min": 0.6301062738590774,
+        "max": 0.6938368220437934,
+        "ci_95": [
+          0.6350454859752017,
+          0.6916836599971408
+        ]
+      },
+      "drop_ambiguous_bound": {
+        "mean": 0.6615985427689095,
+        "min": 0.6210728555673504,
+        "max": 0.6954775804199612,
+        "ci_95": [
+          0.63458556413163,
+          0.6901912088087953
+        ]
+      }
+    },
+    "m14_k3_baseline": {
+      "model_id": "m14_k3_baseline",
+      "model_description": "M14 K3 Baseline (Global PCA-256)",
+      "score_normalization": "per_fold_rank_normalized",
+      "original_rank_norm_auroc": 0.7993001383125864,
+      "conservative_bound": {
+        "mean": 0.6348896933841636,
+        "min": 0.5662462090191986,
+        "max": 0.6800208662670939,
+        "ci_95": [
+          0.5929025678790131,
+          0.6746191822574866
+        ]
+      },
+      "strict_bound": {
+        "mean": 0.7483617869973135,
+        "min": 0.707526620669048,
+        "max": 0.7933836078370816,
+        "ci_95": [
+          0.7100027082036588,
+          0.7865203540748114
+        ]
+      },
+      "drop_ambiguous_bound": {
+        "mean": 0.7443405562819784,
+        "min": 0.6951067315093334,
+        "max": 0.7900973544026955,
+        "ci_95": [
+          0.7003723016339639,
+          0.7847229163506344
+        ]
+      }
+    }
+  }
+}

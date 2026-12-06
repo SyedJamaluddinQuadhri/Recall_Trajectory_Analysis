@@ -1,0 +1,17 @@
+{
+  "n": 10,
+  "k_samples": 5,
+  "temperature": 0.8,
+  "primary_score": "cluster_entropy",
+  "auroc_cluster_entropy": 0.3888888888888889,
+  "auroc_ci_lo": 0.2222222222222222,
+  "auroc_ci_hi": 0.5,
+  "aurc_cluster_entropy": 0.8204365079365079,
+  "auroc_nll_variance": 0.5555555555555556,
+  "auroc_nll_ci_lo": 0.2222222222222222,
+  "auroc_nll_ci_hi": 0.8888888888888888,
+  "mean_latency_s": 3.1773831605999874,
+  "sd_latency_s": 0.758198575055485,
+  "hardware": "Kaggle T4",
+  "note": "smoke"
+}

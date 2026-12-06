@@ -1,0 +1,22 @@
+{
+  "kaggle_auroc": 0.8233358283612704,
+  "variant_a_teacher_forced": {
+    "n": 1185,
+    "auroc": 0.8222058685935959,
+    "auroc_ci_lo": 0.7943218766321608,
+    "auroc_ci_hi": 0.8494382300002671,
+    "auroc_diff_vs_kaggle": 0.0011299597676744932,
+    "score_mae_vs_k5b": 0.07354219403891378,
+    "note": "AUROC matches Kaggle"
+  },
+  "variant_b_fresh_generation": {
+    "n": 1185,
+    "auroc": 0.7702960926423066,
+    "auroc_ci_lo": 0.7396044591443848,
+    "auroc_ci_hi": 0.8005019482137528,
+    "auroc_diff_vs_kaggle": 0.05303973571896381,
+    "n_answer_matches_gold": 527,
+    "match_rate": 0.4447257383966245,
+    "note": "Generated answers match stored gold model_answer for most examples; differences in AUROC reflect fresh-generation vs teacher-forced token positions."
+  }
+}

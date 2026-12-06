@@ -1,0 +1,78 @@
+{
+  "probe_freshgen_RTX": {
+    "label": "RTA Probe\n(Fresh-Gen, n=1185)",
+    "category": "probe",
+    "latency_s": 0.8030719630070962,
+    "latency_sd": 0.10100831638172934,
+    "hardware": "RTX 2050",
+    "note": "Greedy 8-token gen + single probe forward pass, n=100 measured",
+    "xytext": [
+      12,
+      -32
+    ],
+    "auroc": 0.7503222453222453,
+    "auroc_ci_lo": 0.7163755455299016,
+    "auroc_ci_hi": 0.784131085226728,
+    "auroc_source": "v2"
+  },
+  "full_rta_path_RTX": {
+    "label": "Full RTA Path\n(Lens + 128-feat MLP)",
+    "category": "rta",
+    "latency_s": 0.9988026260142214,
+    "latency_sd": 0.11636994637093208,
+    "hardware": "RTX 2050",
+    "note": "Full trajectory extraction + Tuned Lens + MLP latency n=100 measured; AUROC from K6 union (TF)",
+    "xytext": [
+      12,
+      10
+    ],
+    "auroc": 0.7951983907069805,
+    "auroc_ci_lo": 0.7661850115033503,
+    "auroc_ci_hi": 0.8237847498960764
+  },
+  "sampling_T4": {
+    "label": "Sampling Baseline\n(5 samples, n=1185)",
+    "category": "sampling",
+    "auroc": 0.6618865290082985,
+    "auroc_ci_lo": 0.6278035718414123,
+    "auroc_ci_hi": 0.6956288155759524,
+    "latency_s": 3.0065955601021095,
+    "latency_sd": 0.1844611676622763,
+    "hardware": "Kaggle T4",
+    "note": "Cluster entropy, k=5, T=0.8, Kaggle T4; n=1185 measured",
+    "xytext": [
+      -135,
+      22
+    ]
+  },
+  "sampling_RTX": {
+    "label": "Sampling Baseline\n(5 samples, n=100)",
+    "category": "sampling",
+    "auroc": 0.6618865290082985,
+    "auroc_ci_lo": 0.6278035718414123,
+    "auroc_ci_hi": 0.6956288155759524,
+    "latency_s": 3.9952932559885084,
+    "latency_sd": 0.2477571362013299,
+    "hardware": "RTX 2050",
+    "note": "Latency measured locally (n=100); AUROC from Kaggle T4 run",
+    "xytext": [
+      -10,
+      -48
+    ]
+  },
+  "probe_sciq_RTX": {
+    "label": "RTA Probe \u2013 SciQ OOD\n(Primary, n=1000)",
+    "category": "probe",
+    "auroc": 0.6013107638888888,
+    "auroc_ci_lo": 0.5650876059305002,
+    "auroc_ci_hi": 0.6349777963057412,
+    "latency_s": 1.3451672820020466,
+    "latency_sd": 1.2879140552898134,
+    "hardware": "RTX 2050",
+    "note": "SciQ OOD, RTX 2050 (primary local run), n=1000",
+    "xytext": [
+      12,
+      10
+    ]
+  }
+}

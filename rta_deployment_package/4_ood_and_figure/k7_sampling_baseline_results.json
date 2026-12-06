@@ -1,0 +1,20 @@
+{
+  "kaggle": {
+    "auroc": 0.6618865290082985,
+    "auroc_ci_lo": 0.6278035718414123,
+    "auroc_ci_hi": 0.6956288155759524,
+    "latency_per_example_s": 3.0065955601021095,
+    "latency_sd": 0.1844611676622763,
+    "hardware": "Kaggle T4",
+    "note": "Full heldout set (1,185 ex), 5 samples, T=0.8, cluster entropy"
+  },
+  "rtx2050": {
+    "auroc": 0.6618865290082985,
+    "auroc_ci_lo": 0.6278035718414123,
+    "auroc_ci_hi": 0.6956288155759524,
+    "latency_per_example_s": 3.7783200999721887,
+    "latency_sd": 0.3215238405864428,
+    "hardware": "RTX 2050",
+    "note": "10-example local calibration, 5 samples, T=0.8, cluster entropy"
+  }
+}

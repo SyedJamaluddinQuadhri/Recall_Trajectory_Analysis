@@ -1,0 +1,173 @@
+{
+  "hidden_probe_best_layer": {
+    "auroc": 0.7618681420009221,
+    "auroc_ci_lo": 0.7459567664523062,
+    "auroc_ci_hi": 0.7782460286332631,
+    "auprc_confabulated_positive": 0.8866248884502637,
+    "auprc_confabulated_positive_ci": [
+      0.8741649072507602,
+      0.8988090793486889
+    ],
+    "auprc_correct_positive": 0.5537993636990358,
+    "auprc_correct_positive_ci": [
+      0.5263394783726877,
+      0.5831489016600573
+    ],
+    "balanced_accuracy_dev_threshold": 0.697384163208852,
+    "dev_optimal_threshold": 0.7100000000000001,
+    "tpr_at_5pct_fpr": 0.18672199170124482,
+    "tpr_at_10pct_fpr": 0.3529737206085754,
+    "ece": 0.12973276610236772,
+    "subgroups": [
+      {
+        "label": "triviaqa",
+        "n": 2418,
+        "auroc": 0.75754688155848,
+        "auroc_ci_lo": 0.7378800296050401,
+        "auroc_ci_hi": 0.7776939820474266
+      },
+      {
+        "label": "popqa",
+        "n": 2397,
+        "auroc": 0.7429858145152978,
+        "auroc_ci_lo": 0.7180487193606995,
+        "auroc_ci_hi": 0.771186201329172
+      },
+      {
+        "label": "popqa_low",
+        "n": 798,
+        "auroc": 0.7169258508000902,
+        "auroc_ci_lo": 0.6706053681087939,
+        "auroc_ci_hi": 0.7667510923921157
+      },
+      {
+        "label": "popqa_mid",
+        "n": 801,
+        "auroc": 0.7150205761316872,
+        "auroc_ci_lo": 0.6582649389893246,
+        "auroc_ci_hi": 0.769401571032248
+      },
+      {
+        "label": "popqa_high",
+        "n": 798,
+        "auroc": 0.7608998953610044,
+        "auroc_ci_lo": 0.7207968480071034,
+        "auroc_ci_hi": 0.7946685970536206
+      }
+    ]
+  },
+  "hidden_probe_concat": {
+    "auroc": 0.7990020746887967,
+    "auroc_ci_lo": 0.7838773223037272,
+    "auroc_ci_hi": 0.8129568263104792,
+    "auprc_confabulated_positive": 0.9077014664743263,
+    "auprc_confabulated_positive_ci": [
+      0.896415909214868,
+      0.9183074087786255
+    ],
+    "auprc_correct_positive": 0.6081462319265741,
+    "auprc_correct_positive_ci": [
+      0.5792547533277544,
+      0.63515738688306
+    ],
+    "balanced_accuracy_dev_threshold": 0.7293101659751038,
+    "dev_optimal_threshold": 0.53,
+    "tpr_at_5pct_fpr": 0.2511756569847856,
+    "tpr_at_10pct_fpr": 0.45753803596127246,
+    "ece": 0.16420975412374345,
+    "subgroups": [
+      {
+        "label": "triviaqa",
+        "n": 2418,
+        "auroc": 0.799080578257327,
+        "auroc_ci_lo": 0.7794734025527837,
+        "auroc_ci_hi": 0.8198460638802428
+      },
+      {
+        "label": "popqa",
+        "n": 2397,
+        "auroc": 0.7618130673376889,
+        "auroc_ci_lo": 0.7366273743262521,
+        "auroc_ci_hi": 0.7919665610453471
+      },
+      {
+        "label": "popqa_low",
+        "n": 798,
+        "auroc": 0.713460671624972,
+        "auroc_ci_lo": 0.6525607710569776,
+        "auroc_ci_hi": 0.7678485315242449
+      },
+      {
+        "label": "popqa_mid",
+        "n": 801,
+        "auroc": 0.7451098284431618,
+        "auroc_ci_lo": 0.6834153594689598,
+        "auroc_ci_hi": 0.8052430166599576
+      },
+      {
+        "label": "popqa_high",
+        "n": 798,
+        "auroc": 0.7825383676316707,
+        "auroc_ci_lo": 0.7436392511610576,
+        "auroc_ci_hi": 0.8210087849079224
+      }
+    ]
+  },
+  "simplified_single_layer_probe": {
+    "auroc": 0.7618681420009221,
+    "auroc_ci_lo": 0.7459567664523062,
+    "auroc_ci_hi": 0.7782460286332631,
+    "auprc_confabulated_positive": 0.8866248884502637,
+    "auprc_confabulated_positive_ci": [
+      0.8741649072507602,
+      0.8988090793486889
+    ],
+    "auprc_correct_positive": 0.5537993636990358,
+    "auprc_correct_positive_ci": [
+      0.5263394783726877,
+      0.5831489016600573
+    ],
+    "balanced_accuracy_dev_threshold": 0.697384163208852,
+    "dev_optimal_threshold": 0.7100000000000001,
+    "tpr_at_5pct_fpr": 0.18672199170124482,
+    "tpr_at_10pct_fpr": 0.3529737206085754,
+    "ece": 0.12973276610236772,
+    "subgroups": [
+      {
+        "label": "triviaqa",
+        "n": 2418,
+        "auroc": 0.75754688155848,
+        "auroc_ci_lo": 0.7378800296050401,
+        "auroc_ci_hi": 0.7776939820474266
+      },
+      {
+        "label": "popqa",
+        "n": 2397,
+        "auroc": 0.7429858145152978,
+        "auroc_ci_lo": 0.7180487193606995,
+        "auroc_ci_hi": 0.771186201329172
+      },
+      {
+        "label": "popqa_low",
+        "n": 798,
+        "auroc": 0.7169258508000902,
+        "auroc_ci_lo": 0.6706053681087939,
+        "auroc_ci_hi": 0.7667510923921157
+      },
+      {
+        "label": "popqa_mid",
+        "n": 801,
+        "auroc": 0.7150205761316872,
+        "auroc_ci_lo": 0.6582649389893246,
+        "auroc_ci_hi": 0.769401571032248
+      },
+      {
+        "label": "popqa_high",
+        "n": 798,
+        "auroc": 0.7608998953610044,
+        "auroc_ci_lo": 0.7207968480071034,
+        "auroc_ci_hi": 0.7946685970536206
+      }
+    ]
+  }
+}

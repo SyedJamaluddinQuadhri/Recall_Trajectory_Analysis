@@ -48,6 +48,7 @@ def load_phi2(device: str = None, use_4bit: bool = True):
             model = AutoModelForCausalLM.from_pretrained(
                 MODEL_ID,
                 quantization_config=bnb_config,
+                torch_dtype=torch.float16,
                 device_map="auto",
                 offload_folder="offload",
                 trust_remote_code=True,
