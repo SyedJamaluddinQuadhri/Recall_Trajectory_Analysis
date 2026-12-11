@@ -1,0 +1,14 @@
+\begin{table}[htbp]\centering\small
+\caption{Comparison of top-token changes and the broader intervention endpoint, from per-patch records.}
+\label{tab:patch_endpoints}
+\begin{tabular}{lrrrr}
+\toprule
+Output & Condition & Trials & Top-token flips & Composite responses \\
+\midrule
+MLP & Donor & 400 & 83 & 110 \\
+MLP & Random layer & 800 & 80 & 93 \\
+MLP & Noise & 400 & 114 & 142 \\
+Attention & Donor & 400 & 34 & 42 \\
+Attention & Random layer & 800 & 62 & 69 \\
+Attention & Noise & 400 & 39 & 46 \\
+\bottomrule\end{tabular}\end{table}

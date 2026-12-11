@@ -1,0 +1,75 @@
+\section[Replication]{Cross-model replication and conclusions}
+\begin{frame}{Three generators answered the same development questions}
+\begin{tabularx}{\linewidth}{@{}Lrrr@{}}
+\toprule
+Generator & Answers scored & Question groups & Trajectory features\\
+\midrule
+Phi-2 & 4,815 & 4,572 & 128\\
+Qwen2.5-3B & 4,813 & 4,570 & 144\\
+Mistral-7B-v0.3 & 4,811 & 4,568 & 128\\
+\bottomrule
+\end{tabularx}
+\medskip
+Each generator used its own tuned lens, answers and reference-match labels. Qwen excluded one refusal and one empty normalized answer. Mistral excluded two of each.
+\source{K10 and K13 retained the five original group-aware outer folds. Phi-2 used L-BFGS and the replications used Newton-CG for the same balanced L2 logistic objective.}
+\end{frame}
+
+\begin{frame}{Trajectories improved the full probe on all three models}
+\begin{center}\input{tables/primary}\end{center}
+\medskip
+Hidden and combined scores are pooled out-of-fold AUROCs. Each gain compares the same answers with and without the trajectory block.
+\source{K10 and K13 saved predictions. Marginal 95\% intervals use 2,000 paired group-bootstrap draws with the fitted scores fixed.}
+\end{frame}
+
+\begin{frame}{How the detector rankings changed across generators}
+\small
+\begin{center}\renewcommand{\arraystretch}{1.05}\input{tables/cross_auc}\end{center}
+\source{Raw pooled out-of-fold AUROC. Dashes mark controls outside K10. Standalone trajectories exceeded the full hidden probe on Qwen and Mistral. Phi-2 benefited from adding trajectories despite its weaker standalone ranking.}
+\end{frame}
+
+\begin{frame}{Gains persisted with reduced hidden-state probes}
+\centering\includegraphics[width=.84\linewidth,height=.65\textheight,keepaspectratio]{figures/paired_trajectories.pdf}
+\source{Points show the gain from adding trajectories. Bars show marginal paired 95\% intervals. PCA-256 and single-layer comparisons support the primary full-probe analysis.}
+\end{frame}
+
+\begin{frame}{The largest within-source gains occurred on TriviaQA}
+\small
+\begin{center}\input{tables/cross_source}\end{center}
+\source{Errors count automatic reference mismatches. The gain compares full hidden plus trajectory against full hidden alone within each source. Source differences are descriptive.}
+\end{frame}
+
+\begin{frame}{What the three-model replication establishes}
+\begin{block}{Predictive complementarity}
+Adding trajectories improved the full probe in every outer fold for each generator. The size of the improvement depended on the question source.
+\end{block}
+\medskip
+The three experiments reuse the development questions. Each generator's answers determine its labels, so absolute AUROCs cannot rank the generators by factual accuracy.
+\medskip
+
+Independent-question evaluation (K11) and blinded human annotation (K12) remained on hold. The Phi-2 patching and correction studies also leave factual-content transfer and reliable answer replacement unresolved.
+\end{frame}
+
+\begin{frame}{Reading and result sources}
+\small
+\eyebrow{Related research}
+\begin{itemize}
+\item Belrose et al., \href{https://arxiv.org/abs/2303.08112}{\emph{Eliciting Latent Predictions from Transformers with the Tuned Lens}}.
+\item Orgad et al., \href{https://arxiv.org/abs/2410.02707}{\emph{LLMs Know More Than They Show}}, ICLR 2025.
+\item Farquhar et al., \href{https://doi.org/10.1038/s41586-024-07421-0}{\emph{Detecting Hallucinations in Large Language Models Using Semantic Entropy}}, Nature 2024.
+\item Zhang and Nanda, \href{https://arxiv.org/abs/2309.16042}{\emph{Towards Best Practices of Activation Patching in Language Models}}, ICLR 2024.
+\item PopQA \href{https://aclanthology.org/2023.acl-long.546/}{(Mallen et al., 2023)} and TriviaQA \href{https://aclanthology.org/P17-1147/}{(Joshi et al., 2017)}.
+\end{itemize}
+\medskip
+\eyebrow{Project archives}
+Protocol V3, K10 summary and out-of-fold predictions, Stages 4 and 6, controlled deployment results, and the K13 replication bundle. File paths are listed in the source README.
+\end{frame}
+
+\begin{frame}[plain]
+\vfill
+\centering
+{\color{crimson}\Huge\bfseries Questions}\par
+\bigskip
+{\large Recall Trajectory Analysis}\par
+\vfill
+\end{frame}
+

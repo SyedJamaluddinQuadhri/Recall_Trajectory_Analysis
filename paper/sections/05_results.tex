@@ -1,0 +1,23 @@
+\section{Results}
+\subsection{Incremental value on Phi-2 and cross-model replication}\label{sec:replication}
+We used Qwen2.5-3B and Mistral-7B-v0.3 to test whether the paired Phi-2 result persisted under a change of model family, including a change in network depth or width. Each base model generated fresh answers to the 4,815 development questions. We trained a lens for each generator on generic text, then evaluated its readers on the archived group folds. This design holds question membership and source composition nearly fixed while allowing the generator to change which answers receive error labels.
+
+Qwen excluded one refusal and one empty normalized answer. Mistral excluded two of each. All six exclusion records concerned TriviaQA. Qwen contributed 4,813 answers from 4,570 groups, including 3,356 reference mismatches. Mistral contributed 4,811 answers from 4,568 groups, with 2,896 mismatches. Phi-2 contributed all 4,815 answers from 4,572 groups, with 3,615 mismatches. Every comparison within a model uses exactly the same scored rows.
+\input{tables/cross_auc}
+
+The full hidden-state probe on Phi-2 reached 0.81028 pooled out-of-fold AUROC. The standalone trajectory reader reached only 0.77978, yet adding its features raised the probe to 0.82134. On Qwen and Mistral the standalone trajectory already exceeded the full hidden probe. Combining the representations further improved the ranking in each case (Table~\ref{tab:cross_auc}). The primary paired gains were 0.01106, 0.03360 and 0.03609 for Phi-2, Qwen and Mistral, respectively. Each marginal interval lay above zero (Table~\ref{tab:primary}). These are within-generator comparisons. Absolute AUROCs across columns concern different generated answers and different distributions of errors.
+\input{tables/primary}
+
+\begin{figure}[htbp]\centering\includegraphics[width=.83\linewidth]{figures/paired_trajectories.pdf}
+\caption{Change in raw pooled out-of-fold AUROC after adding the full trajectory to each hidden representation. Points compare readers on identical answers within a generator. Bars are marginal 95\% paired group-bootstrap intervals conditional on the fitted scores. Zero denotes no change.}\label{fig:forest}\end{figure}
+Adding the trajectory improved the PCA-256 and final-block readers in all three model families (Figure~\ref{fig:forest} and Appendix Table~\ref{tab:supporting}). Every primary within-fold difference was positive. Within-fold rank normalization also preserved the gain (Appendix Tables~\ref{tab:cross_pooling} and~\ref{tab:cross_folds}). The folds share training examples.
+
+\paragraph{Where did the gains occur?}
+For Qwen the observed full-probe gain was 0.0120 within PopQA and 0.0552 within TriviaQA. For Mistral it was 0.0041 and 0.1054, respectively (Table~\ref{tab:cross_source}). Pooled AUROC includes comparisons between answers from different sources and therefore need not equal a weighted mean of the two source AUROCs. Both replications show the larger within-source improvement on TriviaQA. The experiments did not test a source-by-representation interaction. Source differences in wording, answer form, or which answers each generator gets wrong could contribute.
+\input{tables/cross_source}
+
+\subsection{What the earlier Phi-2 comparisons establish}
+The historical experiment used nonlinear trajectory readers and repeatedly examined the same 1,185 held-out answers. Its separate readers address what the trajectory retains. The 128-feature reader reached 0.7952 AUROC against 0.6738 for its last-layer control. The six descriptors reached 0.7070 against 0.6986 for the surface baseline. The full hidden probe reached 0.8233, exceeding the standalone 128-feature reader by 0.0281. These historical fits use different preprocessing and regularization from the paired development experiment. They give no held-out estimate for the combined reader.
+
+The ablations suggest one reason to keep the entire profile. Removing MLP norm reduced mean fold AUROC from 0.7804 to 0.7615 in an earlier fit. Replacing levels with first differences also reduced raw pooled AUROC. Surface features improved the compact reader appreciably, while their effect on the full trajectory was small and uncertain. Correlated channels, truncation and sensitivity to heuristic labels qualify any attribution to a particular feature. Appendix~\ref{app:legacy} gives the paired comparisons, popularity strata, selective prediction curves, calibration and label-noise analyses for these Phi-2 experiments.
+

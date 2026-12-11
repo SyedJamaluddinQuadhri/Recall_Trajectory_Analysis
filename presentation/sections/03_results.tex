@@ -1,0 +1,111 @@
+\section[Results]{Results and practical findings}
+
+\begin{frame}{Historical benchmark favoured hidden-state probes}
+\small
+\begin{tabularx}{\linewidth}{@{}Lrrr@{}}
+\toprule
+\textbf{Detector} & \textbf{Dev. rank AUROC} & \textbf{Held-out AUROC} & \textbf{Held-out 95\% CI}\\
+\midrule
+Last-layer trajectory & 0.6770 & 0.6738 & [0.6365, 0.7092]\\
+All surface features & 0.6981 & 0.6986 & [0.6647, 0.7334]\\
+RTA-6 & 0.7164 & 0.7070 & [0.6736, 0.7411]\\
+RTA-128 & 0.7858 & 0.7952 & [0.7662, 0.8238]\\
+Layer-31 probe & 0.7963 & 0.8012 & [0.7712, 0.8316]\\
+PCA-256 probe & 0.8074 & 0.8165 & [0.7896, 0.8439]\\
+\textbf{Full hidden-state probe} & \textbf{0.8102} & \textbf{0.8233} & [0.7962, 0.8506]\\
+\bottomrule
+\end{tabularx}
+\par\medskip
+The paired held-out difference for RTA-128 minus the full probe was $-0.0281$ $[-0.0536,-0.0028]$.
+\source{Protocol V3 results. Marginal group-bootstrap intervals are unadjusted. The held-out partition was repeatedly evaluated.}
+\end{frame}
+
+
+\begin{frame}{Detector performance varied by question source}
+\small
+\begin{tabularx}{\linewidth}{@{}Lrrrr@{}}
+\toprule
+\textbf{Historical holdout} & \textbf{Answers} & \textbf{RTA-128} & \textbf{Full probe} & \textbf{Paired difference}\\
+\midrule
+PopQA & 603 & 0.7087 & 0.7610 & $-0.0523$\\
+TriviaQA & 582 & 0.8327 & 0.8523 & $-0.0196$\\
+\bottomrule
+\end{tabularx}
+\par\medskip
+Both detectors scored higher on TriviaQA. The paired intervals for RTA-128 minus the full probe were $[-0.0988,-0.0072]$ on PopQA and $[-0.0533,0.0139]$ on TriviaQA. The difference between the two gaps was not tested.
+\medskip
+\begin{block}{What an unmatched label can look like}
+\textbf{TriviaQA question:} Who was the director of the CIA from 1976-81?\\
+\textbf{Phi-2 answer:} William J. Casey. \quad \textbf{Archived reference:} George Bush.
+\end{block}
+\source{Protocol V3 source-level comparisons and the original labeled QA archive. Differences are in AUROC.}
+\end{frame}
+
+\begin{frame}{RTA-128 improved all three matched K10 probes}
+\small
+\input{tables/k10_models}
+\par\medskip
+The full hidden-state comparison is primary. All seven models selected $C=1$ in each outer fold from a fixed search spanning $0.01$ to $100$.
+\source{K10, 4,815 development questions. AUROCs come from the same set of outer-fold predictions.}
+\end{frame}
+
+\begin{frame}{The primary K10 gain was 0.01106 AUROC}
+\begin{center}
+\includegraphics[width=.94\linewidth,height=.57\textheight,keepaspectratio]{figures/k10_paired.pdf}
+\end{center}
+The paired interval for the full probe was $[+0.00442,+0.01728]$. This supports complementary information under the K10 Phi-2 protocol.
+\source{Intervals use 2,000 paired group-bootstrap draws, condition on fitted scores, and are unadjusted for multiplicity.}
+\end{frame}
+
+\begin{frame}{Peak-layer patching also responds to noise}
+\begin{tabularx}{\linewidth}{@{}Lrrrr@{}}
+\toprule
+\textbf{Patched output} & \textbf{Pairs} & \textbf{Donor at peak} & \textbf{Random layers} & \textbf{Noise at peak}\\
+\midrule
+MLP & 400 & 27.5\% & 11.6\% & 35.5\%\\
+Attention & 400 & 10.5\% & 8.6\% & 11.5\%\\
+MLP window & 120 & 59.2\% & 20.4\% & 62.5\%\\
+Residual stream & 120 & 97.5\% & 47.5\% & 100.0\%\\
+\bottomrule
+\end{tabularx}
+\par\medskip
+The MLP donor affected the composite endpoint more often at the peak than at random layers. Norm-matched noise affected it even more often. Factual content transfer remains unestablished.
+\source{Stage 4. Composite response includes first-token changes and probability shifts. Each pair contributes two random-layer trials.}
+\end{frame}
+
+\begin{frame}{Gated resampling failed to improve accuracy}
+\begin{tabularx}{\linewidth}{@{}Lrrrr@{}}
+\toprule
+\textbf{Policy} & \textbf{Fixed} & \textbf{Lost} & \textbf{Accuracy} & \textbf{Change}\\
+\midrule
+Keep greedy answer & 0 & 0 & 25.33\% & 0.00 pp\\
+Always replace & 53 & 128 & 19.08\% & $-6.25$ pp\\
+Replace at gate 0.70 & 8 & 14 & 24.83\% & $-0.50$ pp\\
+\bottomrule
+\end{tabularx}
+\par\medskip
+\begin{block}{Candidate ranking}
+Across 351 questions with both matched and unmatched alternatives, the earlier six-feature detector averaged \textbf{0.4891} within-question AUROC.
+\end{block}
+\source{Stage 6, earlier 1,200-example test split. Question-bootstrap interval for candidate AUROC [0.4499, 0.5271].}
+\end{frame}
+
+\begin{frame}{The probe added 0.138 seconds after generation}
+\small
+\begin{tabularx}{\linewidth}{@{}Lrrr@{}}
+\toprule
+\textbf{RTX 2050 benchmark mode} & \textbf{Median total} & \textbf{Paired overhead} & \textbf{Mean peak VRAM}\\
+\midrule
+Greedy generation & 0.914 s & Reference & 2,070.3 MB\\
+Generation + hidden-state probe & 1.055 s & 0.138 s & 2,076.6 MB\\
+Generation + compact RTA path & 1.308 s & 0.389 s & 2,077.6 MB\\
+\bottomrule
+\end{tabularx}
+\par\medskip
+The probe uses one teacher-forced pass after decoding. Paired overhead is the median within-question latency difference.
+\medskip
+
+\eyebrow{Transfer to SciQ}
+On 1,000 questions, the aligned probe scored 0.7191 AUROC and token length scored 0.7285. The paired interval permits an advantage for either.
+\source{Controlled benchmark of 150 queries, RTX 2050 with 4 GB VRAM. SciQ is a separate transfer analysis.}
+\end{frame}

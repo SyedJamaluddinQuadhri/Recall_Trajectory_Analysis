@@ -1,0 +1,13 @@
+\begin{table}[htbp]\centering\small
+\caption{Descriptive held-out calibration on saved classifier outputs. ECE uses ten equal-width bins and empirical bin weights. Class weighting can shift absolute risk estimates.}
+\label{tab:calibration}
+\begin{tabular}{lrrrr}
+\toprule
+Model & Mean score & Error rate & Brier & ECE \\
+\midrule
+All surface & 0.5372 & 0.7283 & 0.2166 & 0.1968 \\
+RTA-6 & 0.7321 & 0.7283 & 0.1749 & 0.0387 \\
+RTA-128 & 0.6823 & 0.7283 & 0.1523 & 0.0472 \\
+PCA probe & 0.5101 & 0.7283 & 0.2311 & 0.2440 \\
+Full probe & 0.6115 & 0.7283 & 0.1557 & 0.1168 \\
+\bottomrule\end{tabular}\end{table}

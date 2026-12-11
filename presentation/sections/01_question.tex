@@ -1,0 +1,38 @@
+\section[Question]{Research question and context}
+
+\begin{frame}{Do trajectory features add predictive information?}
+\begin{columns}[T,onlytextwidth]
+\column{.55\textwidth}
+\eyebrow{Research question}
+A language model can assign high confidence to an answer that misses its reference. RTA tracks how the model supports its own generated answer across layers.
+
+\medskip
+The main test compares a hidden-state probe with the same probe augmented by trajectory features.
+\column{.40\textwidth}
+\eyebrow{K10 result on Phi-2}
+\bigmetric{+0.01106}
+Pooled AUROC gain after adding RTA-128 to the full hidden-state probe.
+
+\smallskip
+95\% paired group-bootstrap interval\par
+$[+0.00442,\,+0.01728]$
+\end{columns}
+\vfill
+\source{K10 development data, 4,815 questions. The interval conditions on fitted out-of-fold predictions.}
+\end{frame}
+
+\begin{frame}{How RTA relates to prior work}
+\small
+\begin{tabularx}{\linewidth}{@{}p{.24\linewidth}LL@{}}
+\toprule
+\textbf{Approach} & \textbf{What it measures} & \textbf{Role in this project}\\
+\midrule
+Tuned lens & Decodes intermediate states into vocabulary predictions. & Builds depth profiles for the emitted answer.\\
+Hidden-state probes & Learns a supervised readout directly from model activations. & Provides the matched baseline for the incremental test.\\
+Semantic entropy & Estimates uncertainty across alternative meanings of sampled answers. & Motivates sampling controls. The local implementation uses string clusters.\\
+Activation patching & Measures the effect of replacing activations at a chosen position. & Tests whether a peak-jump layer is especially sensitive to intervention.\\
+\bottomrule
+\end{tabularx}
+\vfill
+\source{Belrose et al. (tuned lens), Orgad et al. (probes), Farquhar et al. (semantic entropy), and Zhang and Nanda (patching).}
+\end{frame}

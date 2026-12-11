@@ -1,0 +1,14 @@
+\begin{table}[htbp]\centering\small
+\caption{Sensitivity of the primary comparison to pooling. SD is the sample standard deviation over five fold AUROCs.}
+\label{tab:cross_pooling}
+\begin{tabular}{lrrrrr}
+\toprule
+Model & Reader & Raw & Rank & Fold mean & Fold SD \\
+\midrule
+Phi-2 & Full hidden & 0.81028 & 0.81084 & 0.81084 & 0.01794 \\
+Phi-2 & Full hidden + trajectory & 0.82134 & 0.82196 & 0.82196 & 0.01675 \\
+Qwen2.5-3B & Full hidden & 0.82192 & 0.82421 & 0.82418 & 0.01077 \\
+Qwen2.5-3B & Full hidden + trajectory & 0.85552 & 0.85587 & 0.85581 & 0.01285 \\
+Mistral-7B-v0.3 & Full hidden & 0.86529 & 0.86561 & 0.86564 & 0.01142 \\
+Mistral-7B-v0.3 & Full hidden + trajectory & 0.90138 & 0.90153 & 0.90156 & 0.01202 \\
+\bottomrule\end{tabular}\end{table}

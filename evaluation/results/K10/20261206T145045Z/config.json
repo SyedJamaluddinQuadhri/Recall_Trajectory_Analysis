@@ -1,0 +1,9 @@
+{
+  "inner_folds": 3,
+  "seed": 1010,
+  "C": [0.01, 0.1, 1, 10, 100],
+  "bootstrap": 2000,
+  "layers": [3, 7, 11, 15, 19, 23, 27, 31],
+  "single_layer": 31,
+  "components": 256
+}

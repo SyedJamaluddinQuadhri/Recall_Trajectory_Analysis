@@ -1,0 +1,17 @@
+\begin{table}[htbp]\centering\small
+\caption{Within-fold change in AUROC after adding trajectories. Each row compares readers on the same examples within each archived outer fold. Fold estimates share training examples.}
+\label{tab:cross_folds}
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Hidden block & Fold 1 & Fold 2 & Fold 3 & Fold 4 & Fold 5 \\
+\midrule
+Phi-2 & Full hidden & +0.0221 & +0.0021 & +0.0146 & +0.0120 & +0.0048 \\
+Phi-2 & PCA-256 & +0.0222 & +0.0050 & +0.0137 & +0.0129 & +0.0038 \\
+Phi-2 & Single layer & +0.0368 & +0.0114 & +0.0233 & +0.0167 & +0.0055 \\
+Qwen2.5-3B & Full hidden & +0.0372 & +0.0354 & +0.0272 & +0.0282 & +0.0301 \\
+Qwen2.5-3B & PCA-256 & +0.0388 & +0.0423 & +0.0346 & +0.0331 & +0.0475 \\
+Qwen2.5-3B & Single layer & +0.0571 & +0.0509 & +0.0474 & +0.0478 & +0.0504 \\
+Mistral-7B-v0.3 & Full hidden & +0.0354 & +0.0381 & +0.0329 & +0.0354 & +0.0378 \\
+Mistral-7B-v0.3 & PCA-256 & +0.0314 & +0.0393 & +0.0356 & +0.0400 & +0.0368 \\
+Mistral-7B-v0.3 & Single layer & +0.0356 & +0.0383 & +0.0332 & +0.0356 & +0.0381 \\
+\bottomrule\end{tabular}\end{table}

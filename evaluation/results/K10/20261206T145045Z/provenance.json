@@ -1,0 +1,33 @@
+{
+  "inputs": {
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_11_answer.npy": "a7494783f0dbf6254442611f9a58fc8c0741483f9763269ba087eedf1e1b8b33",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_11_prompt.npy": "713507e84b264b0960e8798c2c8125b4572f7bce29ecc9951dde1a93eb185537",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_15_answer.npy": "9bcfc55edb5f1d011adb91453bbefe28f8a025cc7f950c91d2942342a1c0574c",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_15_prompt.npy": "2993d8b3c9e8270bac46ccbc26d0759ae21b94fa53ba8095f469a06ff0f87fb1",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_19_answer.npy": "9c44f8695dd3f5344c555a3187da25a03601996f7a67d183488583608aed1fa5",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_19_prompt.npy": "fbba23439d6c1efe2d3fc44ec2297b5c46434d621638702b255d4895b80d36a4",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_23_answer.npy": "bda0fce8e68b394dae497c52c1855556b4ea7aabd49313670bb554e960f2576e",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_23_prompt.npy": "59cb442ad4e3ece12c148241a56b4e39c2ca0dbdb38e2486fdf33d96a6732851",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_27_answer.npy": "1bbddd47f45210fa3253bffdfe37104d24f22a5aa6e8030297df6aae76cfc557",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_27_prompt.npy": "9b0df222c4b02944d0232757fd789eff177feac89eae4fb9efd92afe7799089c",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_31_answer.npy": "020a82fd5a502b8f374a5630a2a8f5d8da09d6f8bb666c31b61e3ab2da847e77",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_31_prompt.npy": "d5741720125a9e12991f40a7c3d74261923cb020185d39de3f43ae092ddf019d",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_3_answer.npy": "db694241357304ef32900ef00433335133c845c3f71ead2a40963d8605a76eb3",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_3_prompt.npy": "b8f9eefbdc41d5b926398d7ac3f6bccc54915e53701cd1f701d57e9338cf788a",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_7_answer.npy": "e06959501b6e4b6bdc8dea6c4f0c73ef1efe1372687185f541b3cafce3ce544a",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/hidden_layer_7_prompt.npy": "fcbaf3b1b6bed6bed21451ee45e175b43dd2cf58a8b7ebb48fa907462e375691",
+    "evaluation/kaggle results/K1_hidden_states/hidden-states/index.json": "d3ac2216b09f7d6a9da1b21c515c8994b416fbbcd8de2ccc741a6eaa0b489408",
+    "kaggle_package/data/trajectories/all_trajectories.pkl": "53b4238555d0e282137cfcc779937ad9e174c355769018a35c9767548c39ab00",
+    "data/processed/labeled_qa.json": "815c448325dddd0ac00dc53db3c809bc3428175e5256c1c507674cbbcf9478e1",
+    "evaluation/results/splits.json": "5457931b131e8162b7ce48d6e26eee77b63ccdf696d4c6b300c9ffd352fde0e5"
+  },
+  "protocol": {
+    "config.json": "074af80d96a32a5e4918b9bd83b2a939b4a42e97065ab4f15d174d3118947d81",
+    "run.py": "28a6d8bcce3a1e76d242ede44371a67d01e77e8227a686727d391dce8e200efe",
+    "README.md": "66cddb8017cb8410dcdad36a8cf55f810526a3d9a0033b43e1afa625ea4254a4"
+  },
+  "python": "3.13.7",
+  "numpy": "2.2.6",
+  "scipy": "1.16.2",
+  "sklearn": "1.7.2"
+}

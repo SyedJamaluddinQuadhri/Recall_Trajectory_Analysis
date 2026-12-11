@@ -1,0 +1,14 @@
+\begin{tabular}{lrrr}
+\toprule
+Reader & Phi-2 & Qwen2.5-3B & Mistral-7B-v0.3 \\
+\midrule
+Full trajectory & 0.77978 & 0.83874 & 0.88468 \\
+Single-layer hidden & 0.79777 & 0.79717 & 0.86500 \\
+PCA-256 hidden & 0.80686 & 0.81195 & 0.86364 \\
+Full hidden & 0.81028 & 0.82192 & 0.86529 \\
+Single-layer hidden + trajectory & 0.81704 & 0.84797 & 0.90131 \\
+PCA-256 hidden + trajectory & 0.81836 & 0.85258 & 0.89954 \\
+Full hidden + trajectory & 0.82134 & 0.85552 & 0.90138 \\
+Last-layer trajectory (4) & --- & 0.75095 & 0.83528 \\
+Compact trajectory (6) & --- & 0.72662 & 0.82425 \\
+\bottomrule\end{tabular}

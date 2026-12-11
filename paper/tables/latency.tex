@@ -1,0 +1,11 @@
+\begin{table}[htbp]\centering\small
+\caption{Controlled RTX 2050 measurements. GPU peak denotes the mean of per-query peaks. Timings include answer generation.}
+\label{tab:latency}
+\begin{tabular}{lrrrrr}
+\toprule
+Mode & Queries & Median (s) & IQR (s) & GPU peak (MB) & Host delta (MB) \\
+\midrule
+Baseline & 150 & 0.914 & 0.898--0.938 & 2070.3 & 0.004 \\
+Detector & 150 & 1.055 & 1.035--1.076 & 2076.6 & 0.009 \\
+Rta & 150 & 1.308 & 1.273--1.340 & 2077.6 & 0.042 \\
+\bottomrule\end{tabular}\end{table}

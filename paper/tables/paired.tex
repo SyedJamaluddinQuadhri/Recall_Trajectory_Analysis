@@ -1,0 +1,20 @@
+\begin{table}[htbp]\centering\small
+\caption{Paired AUROC differences, first minus second. Each bootstrap replicate preserves the pairing across models. The development column pools within-fold ranks.}
+\label{tab:paired}
+\begin{tabular}{lrrrr}
+\toprule
+First & Second & Dev. & Held-out & 95\% CI \\
+\midrule
+RTA-128 & Full probe & -0.0244 & -0.0281 & [-0.0536, -0.0028] \\
+RTA-128 & Layer 31 probe & -0.0105 & -0.0060 & [-0.0329, +0.0219] \\
+RTA-128 & PCA probe & -0.0216 & -0.0213 & [-0.0465, +0.0018] \\
+RTA-128 & All surface & +0.0877 & +0.0966 & [+0.0630, +0.1286] \\
+RTA-128 & Last layer & +0.1088 & +0.1214 & [+0.0882, +0.1574] \\
+RTA-6 & All surface & +0.0183 & +0.0084 & [-0.0359, +0.0490] \\
+RTA-6 & Last layer & +0.0394 & +0.0332 & [+0.0011, +0.0644] \\
+RTA-128 & RTA-6 & +0.0694 & +0.0882 & [+0.0575, +0.1168] \\
+Surface + RTA-6 & All surface & +0.0721 & +0.0943 & [+0.0652, +0.1208] \\
+Surface + RTA-128 & All surface & +0.0892 & +0.0915 & [+0.0619, +0.1186] \\
+Surface + RTA-128 & RTA-128 & +0.0015 & -0.0051 & [-0.0213, +0.0104] \\
+Surface + RTA-6 & RTA-6 & +0.0538 & +0.0859 & [+0.0589, +0.1171] \\
+\bottomrule\end{tabular}\end{table}

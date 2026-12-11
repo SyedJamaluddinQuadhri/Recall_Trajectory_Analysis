@@ -1,0 +1,78 @@
+\section[Methods]{Data and methods}
+
+\begin{frame}{Phi-2 evaluation data}
+\begin{tabularx}{\linewidth}{@{}Lrrrr@{}}
+\toprule
+\textbf{Source} & \textbf{Total} & \textbf{Development} & \textbf{Historical held-out} & \textbf{Unmatched}\\
+\midrule
+PopQA & 3,000 & 2,397 & 603 & 82.8\%\\
+TriviaQA & 3,000 & 2,418 & 582 & 66.5\%\\
+\textbf{Combined} & \textbf{6,000} & \textbf{4,815} & \textbf{1,185} & \textbf{74.6\%}\\
+\bottomrule
+\end{tabularx}
+\par\medskip
+\begin{itemize}
+\item Phi-2 generates one greedy, closed-book answer with a 12-token cap. The detector tracks up to eight answer tokens.
+\item Normalized substring matching against reference aliases supplies the labels. An unmatched answer is the positive class.
+\item The label can miss correct paraphrases or accept incomplete matches. The audit used LLM-drafted, human-reviewed judgments.
+\end{itemize}
+\source{Original labeled QA data and archived split indices. Unmatched rates use each source's full 3,000 examples.}
+\end{frame}
+
+\begin{frame}{Two readouts of the same generated answer}
+\begin{block}{Shared input}
+Closed-book question $\longrightarrow$ greedy Phi-2 answer $\longrightarrow$ teacher-forced answer prefixes
+\end{block}
+\medskip
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}
+\eyebrow{Tuned-lens trajectories}
+Translate the hidden state at each block with a residual low-rank map. Use the model's output head to track token probability, entropy and rank. Record the MLP output norm separately.
+\column{.48\textwidth}
+\eyebrow{Hidden-state probes}
+Read two answer-aligned positions at each of eight blocks. Concatenate the raw hidden coordinates. Compare full, PCA-256 and layer-31 versions.
+\end{columns}
+\vfill
+\begin{block}{K10 comparison}
+Fit balanced logistic regression on each hidden block alone and with RTA-128 appended.
+\end{block}
+\end{frame}
+
+\begin{frame}{Feature representations}
+\small
+\begin{tabularx}{\linewidth}{@{}p{.22\linewidth}rL@{}}
+\toprule
+\textbf{Representation} & \textbf{Width} & \textbf{What enters the detector}\\
+\midrule
+RTA-128 & 128 & Across 32 layers, concatenate answer-token geometric mean probability, mean entropy, mean MLP output norm, and worst-token rank divided by 50,000.\\
+RTA-6 & 6 & Crystallization, smoothness, MLP-spike alignment, early top-10 presence, final entropy and final rank.\\
+Full hidden-state probe & 40,960 & Two 2,560-dimensional vectors at each of eight blocks.\\
+PCA-256 probe & 256 & Leading directions fitted on each training fold.\\
+Layer-31 probe & 5,120 & The same two vectors from block 31 only.\\
+\bottomrule
+\end{tabularx}
+\vfill
+\source{RTA-6 is included in the historical study. The K10 matched fusion comparison uses RTA-128.}
+\end{frame}
+
+\begin{frame}{Grouped evaluation and fold-local fitting}
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}
+\eyebrow{Split construction}
+\begin{itemize}
+\item Keep connected components together. Links use shared normalized subjects or near-duplicate question text.
+\item Use five original group-aware outer development folds.
+\item Search regularization in three inner group folds. Fit preprocessing on each training subset.
+\end{itemize}
+\column{.47\textwidth}
+\eyebrow{K10 scoring}
+\begin{itemize}
+\item Center hidden vectors and scale the block by its training norm. Standardize RTA features and divide by $\sqrt{128}$.
+\item Compare only matched out-of-fold rows.
+\item Resample entire groups with shared draws for paired AUROC differences.
+\end{itemize}
+\end{columns}
+\vfill
+\source{The historical 1,185-example holdout was repeatedly evaluated in earlier phases. K10 uses the development partition.}
+\end{frame}
+

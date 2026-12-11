@@ -1,0 +1,23 @@
+\begin{table}[htbp]\centering\small
+\caption{Error-detection AUROC. Development estimates use five out-of-fold (OOF) score vectors. The held-out column uses one development refit per model. Intervals are unadjusted marginal group bootstraps.}
+\label{tab:detectors}
+\begin{tabular}{lrrrrr}
+\toprule
+Representation & Fold mean (SD) & Raw OOF & Rank OOF & Held-out & 95\% CI \\
+\midrule
+Peak probability & 0.6111 (0.0227) & 0.6112 & 0.6111 & 0.6250 & [0.5892, 0.6588] \\
+Mean entropy & 0.5297 (0.0118) & 0.5298 & 0.5297 & 0.5276 & [0.4908, 0.5650] \\
+Final token NLL & 0.6146 (0.0217) & 0.6148 & 0.6146 & 0.6234 & [0.5871, 0.6582] \\
+Three scores & 0.6159 (0.0241) & 0.6152 & 0.6159 & 0.6303 & [0.5947, 0.6648] \\
+Question & 0.6495 (0.0091) & 0.6476 & 0.6495 & 0.6712 & [0.6378, 0.7069] \\
+Answer & 0.6501 (0.0350) & 0.6472 & 0.6501 & 0.6380 & [0.6013, 0.6761] \\
+All surface & 0.6981 (0.0262) & 0.6976 & 0.6981 & 0.6986 & [0.6647, 0.7334] \\
+Last layer & 0.6770 (0.0158) & 0.6324 & 0.6770 & 0.6738 & [0.6365, 0.7092] \\
+RTA-6 & 0.7164 (0.0127) & 0.7048 & 0.7164 & 0.7070 & [0.6736, 0.7411] \\
+Surface + RTA-6 & 0.7702 (0.0141) & 0.7498 & 0.7702 & 0.7929 & [0.7621, 0.8225] \\
+RTA-128 & 0.7858 (0.0163) & 0.7685 & 0.7858 & 0.7952 & [0.7662, 0.8238] \\
+Surface + RTA-128 & 0.7873 (0.0180) & 0.7842 & 0.7873 & 0.7901 & [0.7602, 0.8188] \\
+Layer 31 probe & 0.7963 (0.0166) & 0.7961 & 0.7963 & 0.8012 & [0.7712, 0.8316] \\
+PCA probe & 0.8074 (0.0170) & 0.7827 & 0.8074 & 0.8165 & [0.7896, 0.8439] \\
+Full probe & 0.8102 (0.0193) & 0.8097 & 0.8102 & 0.8233 & [0.7962, 0.8506] \\
+\bottomrule\end{tabular}\end{table}

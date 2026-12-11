@@ -1,0 +1,1 @@
+After a successful run, execute python K10/report.py evaluation/results/K10/RUN_DIRECTORY, replacing RUN_DIRECTORY with the timestamp printed by the directory listing. This independently rechecks metrics and paired intervals from saved scores before writing REPORT.md. The report is created once per run.

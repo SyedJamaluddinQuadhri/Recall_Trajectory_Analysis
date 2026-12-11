@@ -1,0 +1,17 @@
+{
+  "scope": "Archived 6000 only. Eligibility is an upper bound pending complete prior inventory.",
+  "pool_sha256": "d49ede7757c83f17d3833b5d701407b8cb0a88873849698d559343e0b8b5c938",
+  "historical_sha256": "815c448325dddd0ac00dc53db3c809bc3428175e5256c1c507674cbbcf9478e1",
+  "counts": {
+    "popqa": {
+      "candidates": 14267,
+      "overlap": 9140,
+      "eligible": 5127
+    },
+    "triviaqa": {
+      "candidates": 11313,
+      "overlap": 3033,
+      "eligible": 8280
+    }
+  }
+}

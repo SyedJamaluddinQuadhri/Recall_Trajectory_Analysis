@@ -1,0 +1,11 @@
+\begin{table}[htbp]\centering\small
+\caption{Primary comparison. Each difference subtracts the full hidden-only probe from the combined probe on identical answers. Percentile intervals resample question groups 2,000 times with the fitted scores fixed.}
+\label{tab:primary}
+\begin{tabular}{lrrrr}
+\toprule
+Generator & Hidden & Combined & $\Delta$AUROC & 95\% paired interval \\
+\midrule
+Phi-2 & 0.81028 & 0.82134 & +0.01106 & [0.00442, 0.01728] \\
+Qwen2.5-3B & 0.82192 & 0.85552 & +0.03360 & [0.02544, 0.04184] \\
+Mistral-7B-v0.3 & 0.86529 & 0.90138 & +0.03609 & [0.02956, 0.04231] \\
+\bottomrule\end{tabular}\end{table}

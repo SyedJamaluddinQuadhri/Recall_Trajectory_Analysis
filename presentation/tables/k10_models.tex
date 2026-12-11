@@ -1,0 +1,13 @@
+\begin{tabularx}{\linewidth}{@{}Lrrr@{}}
+\toprule
+\textbf{Detector} & \textbf{Raw pooled AUROC} & \textbf{Rank pooled AUROC} & \textbf{Fold SD} \\
+\midrule
+RTA-128 only & 0.77978 & 0.78023 & 0.01474 \\
+Full hidden-state & 0.81028 & 0.81084 & 0.01794 \\
+\textbf{Full hidden-state + RTA-128} & \textbf{0.82134} & \textbf{0.82196} & \textbf{0.01675} \\
+PCA-256 & 0.80686 & 0.80745 & 0.01653 \\
+PCA-256 + RTA-128 & 0.81836 & 0.81897 & 0.01494 \\
+Layer 31 & 0.79777 & 0.79855 & 0.01711 \\
+Layer 31 + RTA-128 & 0.81704 & 0.81730 & 0.01348 \\
+\bottomrule
+\end{tabularx}

@@ -1,0 +1,9 @@
+\section{Conclusion}
+Adding layerwise trajectory features to a full hidden-state logistic probe improved out-of-fold detection of reference mismatches on Phi-2, Qwen2.5-3B and Mistral-7B-v0.3. The gain persisted for single-layer and PCA-reduced controls. Its size depended on the source of the questions, particularly for Mistral. These comparisons support predictive complementarity on the shared benchmarks. The evidence for detecting risky answers is stronger than the evidence for identifying a transferable factual mechanism or selecting a correct replacement.
+
+\paragraph{Reproducibility.}
+The archived predictions identify each question, group and outer fold. The analysis scripts replay all primary and supporting intervals, reconstruct fold and source summaries, and generate the paper's exhibits on CPU. The K13 result exports include protocol and data hashes, model revisions, fold-level searches and lens diagnostics. The full successful notebooks and their logs are retained for provenance. Appendix~\ref{app:replication} distinguishes what can be checked from the exports from what would require the original extraction files.
+
+\paragraph{Ethics and broader impact.}
+A risk ranking can prioritize answers for verification. A low score can also lend credibility to a consistently generated falsehood. A threshold chosen on popular entities may disproportionately reject correct answers about less familiar ones. Applications should measure errors among both accepted and rejected answers on their own population and provide a way to verify or contest a decision.
+

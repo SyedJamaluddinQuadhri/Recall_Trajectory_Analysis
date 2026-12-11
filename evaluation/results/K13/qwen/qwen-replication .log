@@ -1,0 +1,1266 @@
+7.7s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.7s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.7s 3 0.00s - to python to disable frozen modules.
+7.7s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.4s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.4s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.4s 7 0.00s - to python to disable frozen modules.
+8.4s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.8s 9 === Scanning Kaggle inputs ===
+11.7s 10 Verified 19 bundle files.
+11.7s 11 Input mode: extracted Kaggle dataset
+11.7s 12 Verified original bundle: /kaggle/input/datasets/REDACTED/rta-k13-replication
+11.7s 13 Writable patched source: /kaggle/working/k13_source_qwen_v2
+11.7s 14 OUT: /kaggle/working/k13_qwen
+11.7s 15 Model: qwen
+11.7s 16 Resume input: (none)
+12.9s 17 No complete recovery archive discovered; using existing working state.
+12.9s 18 Complete extraction available: False
+12.9s 19 Execution route: Full GPU experiment
+14.3s 20 Collecting numpy==2.2.6
+14.4s 21 Downloading numpy-2.2.6-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+14.5s 22 Collecting numpy==2.2.6
+14.5s 23 Downloading numpy-2.2.6-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+14.8s 24 Collecting scipy==1.16.3
+14.8s 25 Downloading scipy-1.16.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (62 kB)
+15.0s 26 Collecting scipy==1.16.3
+15.0s 27 Downloading scipy-1.16.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (62 kB)
+15.0s 28 Collecting scikit-learn==1.7.2
+15.0s 29 Downloading scikit_learn-1.7.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (11 kB)
+15.1s 30 Collecting joblib==1.5.2
+15.1s 31 Downloading joblib-1.5.2-py3-none-any.whl.metadata (5.6 kB)
+15.2s 32 Collecting threadpoolctl==3.6.0
+15.2s 33 Downloading threadpoolctl-3.6.0-py3-none-any.whl.metadata (13 kB)
+15.2s 34 Downloading numpy-2.2.6-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.5 MB)
+15.2s 35 Collecting scikit-learn==1.7.2
+15.2s 36 Downloading scikit_learn-1.7.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (11 kB)
+15.2s 37 Collecting joblib==1.5.2
+15.2s 38 Downloading joblib-1.5.2-py3-none-any.whl.metadata (5.6 kB)
+15.2s 39 Collecting threadpoolctl==3.6.0
+15.2s 40 Downloading threadpoolctl-3.6.0-py3-none-any.whl.metadata (13 kB)
+15.2s 41 Downloading numpy-2.2.6-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.5 MB)
+15.9s 42 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.5/16.5 MB 26.2 MB/s  0:00:00
+15.9s 43 Downloading scipy-1.16.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (35.7 MB)
+16.1s 44 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.5/16.5 MB 26.2 MB/s  0:00:00
+16.1s 45 Downloading scipy-1.16.3-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (35.7 MB)
+16.3s 46 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.7/35.7 MB 92.2 MB/s  0:00:00
+16.3s 47 Downloading scikit_learn-1.7.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.4 MB)
+16.4s 48 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.4/9.4 MB 89.0 MB/s  0:00:00
+16.4s 49 Downloading joblib-1.5.2-py3-none-any.whl (308 kB)
+16.5s 50 Downloading threadpoolctl-3.6.0-py3-none-any.whl (18 kB)
+16.5s 51 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.7/35.7 MB 92.2 MB/s  0:00:00
+16.5s 52 Downloading scikit_learn-1.7.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.4 MB)
+16.5s 53 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.4/9.4 MB 89.0 MB/s  0:00:00
+16.5s 54 Downloading joblib-1.5.2-py3-none-any.whl (308 kB)
+16.5s 55 Downloading threadpoolctl-3.6.0-py3-none-any.whl (18 kB)
+18.6s 56 Installing collected packages: threadpoolctl, numpy, joblib, scipy, scikit-learn
+18.8s 57 Installing collected packages: threadpoolctl, numpy, joblib, scipy, scikit-learn
+27.5s 58 
+27.5s 59 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+27.5s 60 bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+27.5s 61 dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+27.5s 62 moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+27.5s 63 ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+27.5s 64 gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+27.5s 65 Successfully installed joblib-1.5.2 numpy-2.2.6 scikit-learn-1.7.2 scipy-1.16.3 threadpoolctl-3.6.0
+27.7s 66 
+27.7s 67 Successfully installed joblib-1.5.2 numpy-2.2.6 scikit-learn-1.7.2 scipy-1.16.3 threadpoolctl-3.6.0
+27.7s 68 CPU stage: preflight
+27.7s 69 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+27.7s 70 bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+27.7s 71 dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+27.7s 72 moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+27.7s 73 ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+27.7s 74 gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+27.7s 75 
+27.7s 76 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+27.7s 77 bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+27.7s 78 dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+27.7s 79 moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+27.7s 80 ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+27.7s 81 gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+28.5s 82 Isolated numerical libraries: {'numpy': '2.2.6', 'scipy': '1.16.3', 'scikit-learn': '1.7.2', 'joblib': '1.5.2', 'threadpoolctl': '3.6.0'}
+28.7s 83 Isolated numerical libraries: {'numpy': '2.2.6', 'scipy': '1.16.3', 'scikit-learn': '1.7.2', 'joblib': '1.5.2', 'threadpoolctl': '3.6.0'}
+28.9s 84 Newton-CG preflight 2568x2712, C=0.01: PASS
+29.1s 85 Newton-CG preflight 2568x2712, C=0.01: PASS
+29.2s 86 Newton-CG preflight 2568x2712, C=0.1: PASS
+29.4s 87 Newton-CG preflight 2568x2712, C=0.1: PASS
+29.5s 88 Newton-CG preflight 2568x2712, C=1: PASS
+29.7s 89 Newton-CG preflight 2568x2712, C=1: PASS
+30.0s 90 Newton-CG preflight 2568x2712, C=10: PASS
+30.2s 91 Newton-CG preflight 2568x2712, C=10: PASS
+30.8s 92 Newton-CG preflight 2568x2712, C=100: PASS
+31.0s 93 Newton-CG preflight 2568x2712, C=100: PASS
+31.5s 94 Newton-CG preflight 3852x3996, C=0.01: PASS
+31.7s 95 Newton-CG preflight 3852x3996, C=0.01: PASS
+32.0s 96 Newton-CG preflight 3852x3996, C=0.1: PASS
+32.2s 97 Newton-CG preflight 3852x3996, C=0.1: PASS
+32.8s 98 Newton-CG preflight 3852x3996, C=1: PASS
+33.0s 99 Newton-CG preflight 3852x3996, C=1: PASS
+33.9s 100 Newton-CG preflight 3852x3996, C=10: PASS
+34.1s 101 Newton-CG preflight 3852x3996, C=10: PASS
+35.7s 102 Newton-CG preflight 3852x3996, C=100: PASS
+35.7s 103 CPU PREFLIGHT PASSED
+35.8s 104 Newton-CG preflight 3852x3996, C=100: PASS
+35.8s 105 CPU PREFLIGHT PASSED
+35.8s 106 preflight exit code: 0
+42.7s 107 PyTorch: 2.11.0+cu130 CUDA: 13.0
+42.9s 108 PyTorch: 2.11.0+cu130 CUDA: 13.0
+42.9s 109 GPU: Tesla T4
+43.1s 110 GPU: Tesla T4
+46.0s 111 PyTorch before installation: 2.11.0+cu130
+46.0s 112 Dependencies requiring changes: {'transformers': ('5.20.2', '4.49.0'), 'bitsandbytes': (None, '0.49.0'), 'accelerate': ('1.15.0', '1.4.0'), 'datasets': ('4.8.5', '3.6.0'), 'huggingface-hub': ('1.33.0', '0.30.2'), 'numpy': ('2.1.3', '2.2.6'), 'scipy': ('1.16.3', '1.15.3'), 'scikit-learn': ('1.6.1', '1.7.2'), 'threadpoolctl': ('3.7.0', '3.6.0'), 'tokenizers': ('0.23.3', '0.21.1'), 'safetensors': ('0.8.0', '0.5.3'), 'pyarrow': ('23.0.1', '19.0.1')}
+46.4s 113 Collecting transformers==4.49.0 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1))
+46.5s 114 Downloading transformers-4.49.0-py3-none-any.whl.metadata (44 kB)
+46.6s 115 Collecting transformers==4.49.0 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1))
+46.6s 116 Downloading transformers-4.49.0-py3-none-any.whl.metadata (44 kB)
+46.7s 117 Collecting bitsandbytes==0.49.0 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2))
+46.7s 118 Downloading bitsandbytes-0.49.0-py3-none-manylinux_2_24_x86_64.whl.metadata (10 kB)
+46.7s 119 Collecting accelerate==1.4.0 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 3))
+46.7s 120 Downloading accelerate-1.4.0-py3-none-any.whl.metadata (19 kB)
+46.8s 121 Collecting datasets==3.6.0 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4))
+46.8s 122 Downloading datasets-3.6.0-py3-none-any.whl.metadata (19 kB)
+46.9s 123 Collecting bitsandbytes==0.49.0 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2))
+46.9s 124 Downloading bitsandbytes-0.49.0-py3-none-manylinux_2_24_x86_64.whl.metadata (10 kB)
+46.9s 125 Collecting accelerate==1.4.0 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 3))
+46.9s 126 Downloading accelerate-1.4.0-py3-none-any.whl.metadata (19 kB)
+46.9s 127 Collecting datasets==3.6.0 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4))
+46.9s 128 Downloading datasets-3.6.0-py3-none-any.whl.metadata (19 kB)
+47.0s 129 Collecting huggingface-hub==0.30.2 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 5))
+47.0s 130 Downloading huggingface_hub-0.30.2-py3-none-any.whl.metadata (13 kB)
+47.2s 131 Collecting huggingface-hub==0.30.2 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 5))
+47.2s 132 Downloading huggingface_hub-0.30.2-py3-none-any.whl.metadata (13 kB)
+47.4s 133 Collecting numpy==2.2.6 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 6))
+47.4s 134 Using cached numpy-2.2.6-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+47.6s 135 Collecting numpy==2.2.6 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 6))
+47.6s 136 Using cached numpy-2.2.6-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+47.7s 137 Collecting scipy==1.15.3 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 7))
+47.7s 138 Downloading scipy-1.15.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+47.9s 139 Collecting scipy==1.15.3 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 7))
+47.9s 140 Downloading scipy-1.15.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+47.9s 141 Collecting scikit-learn==1.7.2 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 8))
+47.9s 142 Using cached scikit_learn-1.7.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (11 kB)
+47.9s 143 Collecting threadpoolctl==3.6.0 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 9))
+47.9s 144 Using cached threadpoolctl-3.6.0-py3-none-any.whl.metadata (13 kB)
+48.1s 145 Collecting scikit-learn==1.7.2 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 8))
+48.1s 146 Using cached scikit_learn-1.7.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (11 kB)
+48.1s 147 Collecting threadpoolctl==3.6.0 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 9))
+48.1s 148 Using cached threadpoolctl-3.6.0-py3-none-any.whl.metadata (13 kB)
+48.2s 149 Collecting tokenizers==0.21.1 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 10))
+48.3s 150 Downloading tokenizers-0.21.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.8 kB)
+48.4s 151 Collecting tokenizers==0.21.1 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 10))
+48.4s 152 Downloading tokenizers-0.21.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.8 kB)
+48.5s 153 Collecting safetensors==0.5.3 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 11))
+48.5s 154 Downloading safetensors-0.5.3-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (3.8 kB)
+48.7s 155 Collecting safetensors==0.5.3 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 11))
+48.7s 156 Downloading safetensors-0.5.3-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (3.8 kB)
+48.8s 157 Collecting pyarrow==19.0.1 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 12))
+48.8s 158 Downloading pyarrow-19.0.1-cp313-cp313-manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+48.8s 159 Requirement already satisfied: filelock in /usr/local/lib/python3.13/dist-packages (from transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (4.2.4)
+48.8s 160 Requirement already satisfied: packaging>=20.0 in /usr/local/lib/python3.13/dist-packages (from transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (26.3)
+48.8s 161 Requirement already satisfied: pyyaml>=5.1 in /usr/local/lib/python3.13/dist-packages (from transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (6.0.3)
+48.8s 162 Requirement already satisfied: regex!=2019.12.17 in /usr/local/lib/python3.13/dist-packages (from transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (2025.11.3)
+48.8s 163 Requirement already satisfied: requests in /usr/local/lib/python3.13/dist-packages (from transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (2.34.2)
+48.8s 164 Requirement already satisfied: tqdm>=4.27 in /usr/local/lib/python3.13/dist-packages (from transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (4.67.3)
+48.8s 165 Requirement already satisfied: fsspec>=2023.5.0 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub==0.30.2->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 5)) (2025.12.0)
+48.8s 166 Requirement already satisfied: typing-extensions>=3.7.4.3 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub==0.30.2->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 5)) (4.16.0)
+48.8s 167 Requirement already satisfied: torch<3,>=2.3 in /usr/local/lib/python3.13/dist-packages (from bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (2.11.0+cu130)
+48.8s 168 Requirement already satisfied: psutil in /usr/local/lib/python3.13/dist-packages (from accelerate==1.4.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 3)) (5.9.5)
+48.9s 169 Collecting dill<0.3.9,>=0.3.0 (from datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4))
+48.9s 170 Downloading dill-0.3.8-py3-none-any.whl.metadata (10 kB)
+48.9s 171 Requirement already satisfied: pandas in /usr/local/lib/python3.13/dist-packages (from datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (2.3.3)
+48.9s 172 Requirement already satisfied: xxhash in /usr/local/lib/python3.13/dist-packages (from datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (4.0.2)
+49.0s 173 Collecting multiprocess<0.70.17 (from datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4))
+49.0s 174 Downloading multiprocess-0.70.16-py312-none-any.whl.metadata (7.2 kB)
+49.0s 175 Collecting pyarrow==19.0.1 (from -r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 12))
+49.0s 176 Downloading pyarrow-19.0.1-cp313-cp313-manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+49.0s 177 Requirement already satisfied: filelock in /usr/local/lib/python3.13/dist-packages (from transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (4.2.4)
+49.0s 178 Requirement already satisfied: packaging>=20.0 in /usr/local/lib/python3.13/dist-packages (from transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (26.3)
+49.0s 179 Requirement already satisfied: pyyaml>=5.1 in /usr/local/lib/python3.13/dist-packages (from transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (6.0.3)
+49.0s 180 Requirement already satisfied: regex!=2019.12.17 in /usr/local/lib/python3.13/dist-packages (from transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (2025.11.3)
+49.0s 181 Requirement already satisfied: requests in /usr/local/lib/python3.13/dist-packages (from transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (2.34.2)
+49.0s 182 Requirement already satisfied: tqdm>=4.27 in /usr/local/lib/python3.13/dist-packages (from transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (4.67.3)
+49.0s 183 Requirement already satisfied: fsspec>=2023.5.0 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub==0.30.2->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 5)) (2025.12.0)
+49.0s 184 Requirement already satisfied: typing-extensions>=3.7.4.3 in /usr/local/lib/python3.13/dist-packages (from huggingface-hub==0.30.2->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 5)) (4.16.0)
+49.0s 185 Requirement already satisfied: torch<3,>=2.3 in /usr/local/lib/python3.13/dist-packages (from bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (2.11.0+cu130)
+49.0s 186 Requirement already satisfied: psutil in /usr/local/lib/python3.13/dist-packages (from accelerate==1.4.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 3)) (5.9.5)
+49.0s 187 Collecting dill<0.3.9,>=0.3.0 (from datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4))
+49.0s 188 Downloading dill-0.3.8-py3-none-any.whl.metadata (10 kB)
+49.0s 189 Requirement already satisfied: pandas in /usr/local/lib/python3.13/dist-packages (from datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (2.3.3)
+49.0s 190 Requirement already satisfied: xxhash in /usr/local/lib/python3.13/dist-packages (from datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (4.0.2)
+49.0s 191 Collecting multiprocess<0.70.17 (from datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4))
+49.0s 192 Downloading multiprocess-0.70.16-py312-none-any.whl.metadata (7.2 kB)
+49.0s 193 Collecting fsspec>=2023.5.0 (from huggingface-hub==0.30.2->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 5))
+49.1s 194 Downloading fsspec-2025.3.0-py3-none-any.whl.metadata (11 kB)
+49.1s 195 Requirement already satisfied: joblib>=1.2.0 in /usr/local/lib/python3.13/dist-packages (from scikit-learn==1.7.2->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 8)) (1.6.0)
+49.1s 196 Requirement already satisfied: aiohttp!=4.0.0a0,!=4.0.0a1 in /usr/local/lib/python3.13/dist-packages (from fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (3.14.5)
+49.1s 197 Requirement already satisfied: setuptools<82 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (81.0.0)
+49.1s 198 Requirement already satisfied: sympy>=1.13.3 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (1.14.0)
+49.1s 199 Requirement already satisfied: networkx>=2.5.1 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (3.7)
+49.1s 200 Requirement already satisfied: jinja2 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (3.1.6)
+49.1s 201 Requirement already satisfied: cuda-toolkit==13.0.2 in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.0.2)
+49.1s 202 Requirement already satisfied: cuda-bindings<14,>=13.0.3 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.0.3)
+49.1s 203 Requirement already satisfied: nvidia-cudnn-cu13==9.19.0.56 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (9.19.0.56)
+49.1s 204 Requirement already satisfied: nvidia-cusparselt-cu13==0.8.0 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (0.8.0)
+49.1s 205 Requirement already satisfied: nvidia-nccl-cu13==2.28.9 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (2.28.9)
+49.1s 206 Requirement already satisfied: nvidia-nvshmem-cu13==3.4.5 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (3.4.5)
+49.1s 207 Requirement already satisfied: triton==3.6.0 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (3.6.0)
+49.1s 208 Requirement already satisfied: nvidia-cublas==13.1.0.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.1.0.3)
+49.1s 209 Requirement already satisfied: nvidia-cuda-runtime==13.0.96.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.0.96)
+49.1s 210 Requirement already satisfied: nvidia-cufft==12.0.0.61.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (12.0.0.61)
+49.1s 211 Requirement already satisfied: nvidia-cufile==1.15.1.6.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (1.15.1.6)
+49.1s 212 Requirement already satisfied: nvidia-cuda-cupti==13.0.85.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.0.85)
+49.1s 213 Requirement already satisfied: nvidia-curand==10.4.0.35.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (10.4.0.35)
+49.1s 214 Requirement already satisfied: nvidia-cusolver==12.0.4.66.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (12.0.4.66)
+49.1s 215 Requirement already satisfied: nvidia-cusparse==12.6.3.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (12.6.3.3)
+49.1s 216 Requirement already satisfied: nvidia-nvjitlink==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.0.88)
+49.1s 217 Requirement already satisfied: nvidia-cuda-nvrtc==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.0.88)
+49.1s 218 Requirement already satisfied: nvidia-nvtx==13.0.85.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.0.85)
+49.1s 219 Requirement already satisfied: cuda-pathfinder~=1.1 in /usr/local/lib/python3.13/dist-packages (from cuda-bindings<14,>=13.0.3->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (1.8.4)
+49.2s 220 Requirement already satisfied: aiohappyeyeballs>=2.5.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (2.7.1)
+49.2s 221 Requirement already satisfied: aiosignal>=1.4.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (1.4.0)
+49.2s 222 Requirement already satisfied: attrs>=17.3.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (26.1.0)
+49.2s 223 Requirement already satisfied: frozenlist>=1.1.1 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (1.8.0)
+49.2s 224 Requirement already satisfied: multidict<8.0,>=4.5 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (7.2.0)
+49.2s 225 Requirement already satisfied: propcache>=0.2.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (0.5.4)
+49.2s 226 Requirement already satisfied: yarl<2.0,>=1.25.1 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (1.25.1)
+49.2s 227 Requirement already satisfied: idna>=2.0 in /usr/local/lib/python3.13/dist-packages (from yarl<2.0,>=1.25.1->aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (3.20)
+49.2s 228 Requirement already satisfied: cloudpickle>=3.0 in /usr/local/lib/python3.13/dist-packages (from joblib>=1.2.0->scikit-learn==1.7.2->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 8)) (3.1.2)
+49.2s 229 Requirement already satisfied: charset_normalizer<4,>=2 in /usr/local/lib/python3.13/dist-packages (from requests->transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (3.4.9)
+49.2s 230 Requirement already satisfied: urllib3<3,>=1.26 in /usr/local/lib/python3.13/dist-packages (from requests->transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (2.8.0)
+49.2s 231 Requirement already satisfied: certifi>=2023.5.7 in /usr/local/lib/python3.13/dist-packages (from requests->transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (2026.10.23)
+49.2s 232 Requirement already satisfied: mpmath<1.4,>=1.1.0 in /usr/local/lib/python3.13/dist-packages (from sympy>=1.13.3->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (1.3.0)
+49.2s 233 Requirement already satisfied: MarkupSafe>=2.0 in /usr/local/lib/python3.13/dist-packages (from jinja2->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (3.0.4)
+49.2s 234 Requirement already satisfied: python-dateutil>=2.8.2 in /usr/local/lib/python3.13/dist-packages (from pandas->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (2.9.0.post0)
+49.2s 235 Requirement already satisfied: pytz>=2020.1 in /usr/local/lib/python3.13/dist-packages (from pandas->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (2025.2)
+49.2s 236 Requirement already satisfied: tzdata>=2022.7 in /usr/local/lib/python3.13/dist-packages (from pandas->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (2026.5)
+49.2s 237 Requirement already satisfied: six>=1.5 in /usr/local/lib/python3.13/dist-packages (from python-dateutil>=2.8.2->pandas->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (1.17.0)
+49.2s 238 Collecting fsspec>=2023.5.0 (from huggingface-hub==0.30.2->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 5))
+49.2s 239 Downloading fsspec-2025.3.0-py3-none-any.whl.metadata (11 kB)
+49.2s 240 Requirement already satisfied: joblib>=1.2.0 in /usr/local/lib/python3.13/dist-packages (from scikit-learn==1.7.2->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 8)) (1.6.0)
+49.2s 241 Requirement already satisfied: aiohttp!=4.0.0a0,!=4.0.0a1 in /usr/local/lib/python3.13/dist-packages (from fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (3.14.5)
+49.2s 242 Requirement already satisfied: setuptools<82 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (81.0.0)
+49.2s 243 Requirement already satisfied: sympy>=1.13.3 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (1.14.0)
+49.2s 244 Requirement already satisfied: networkx>=2.5.1 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (3.7)
+49.2s 245 Requirement already satisfied: jinja2 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (3.1.6)
+49.2s 246 Requirement already satisfied: cuda-toolkit==13.0.2 in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.0.2)
+49.2s 247 Requirement already satisfied: cuda-bindings<14,>=13.0.3 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.0.3)
+49.2s 248 Requirement already satisfied: nvidia-cudnn-cu13==9.19.0.56 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (9.19.0.56)
+49.2s 249 Requirement already satisfied: nvidia-cusparselt-cu13==0.8.0 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (0.8.0)
+49.2s 250 Requirement already satisfied: nvidia-nccl-cu13==2.28.9 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (2.28.9)
+49.2s 251 Requirement already satisfied: nvidia-nvshmem-cu13==3.4.5 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (3.4.5)
+49.2s 252 Requirement already satisfied: triton==3.6.0 in /usr/local/lib/python3.13/dist-packages (from torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (3.6.0)
+49.2s 253 Requirement already satisfied: nvidia-cublas==13.1.0.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.1.0.3)
+49.2s 254 Requirement already satisfied: nvidia-cuda-runtime==13.0.96.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.0.96)
+49.2s 255 Requirement already satisfied: nvidia-cufft==12.0.0.61.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (12.0.0.61)
+49.2s 256 Requirement already satisfied: nvidia-cufile==1.15.1.6.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (1.15.1.6)
+49.2s 257 Requirement already satisfied: nvidia-cuda-cupti==13.0.85.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.0.85)
+49.2s 258 Requirement already satisfied: nvidia-curand==10.4.0.35.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (10.4.0.35)
+49.2s 259 Requirement already satisfied: nvidia-cusolver==12.0.4.66.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (12.0.4.66)
+49.2s 260 Requirement already satisfied: nvidia-cusparse==12.6.3.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (12.6.3.3)
+49.2s 261 Requirement already satisfied: nvidia-nvjitlink==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.0.88)
+49.2s 262 Requirement already satisfied: nvidia-cuda-nvrtc==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.0.88)
+49.2s 263 Requirement already satisfied: nvidia-nvtx==13.0.85.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (13.0.85)
+49.2s 264 Requirement already satisfied: cuda-pathfinder~=1.1 in /usr/local/lib/python3.13/dist-packages (from cuda-bindings<14,>=13.0.3->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (1.8.4)
+49.2s 265 Requirement already satisfied: aiohappyeyeballs>=2.5.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (2.7.1)
+49.2s 266 Requirement already satisfied: aiosignal>=1.4.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (1.4.0)
+49.2s 267 Requirement already satisfied: attrs>=17.3.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (26.1.0)
+49.2s 268 Requirement already satisfied: frozenlist>=1.1.1 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (1.8.0)
+49.2s 269 Requirement already satisfied: multidict<8.0,>=4.5 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (7.2.0)
+49.2s 270 Requirement already satisfied: propcache>=0.2.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (0.5.4)
+49.2s 271 Requirement already satisfied: yarl<2.0,>=1.25.1 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (1.25.1)
+49.2s 272 Requirement already satisfied: idna>=2.0 in /usr/local/lib/python3.13/dist-packages (from yarl<2.0,>=1.25.1->aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2025.3.0,>=2023.1.0->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (3.20)
+49.2s 273 Requirement already satisfied: cloudpickle>=3.0 in /usr/local/lib/python3.13/dist-packages (from joblib>=1.2.0->scikit-learn==1.7.2->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 8)) (3.1.2)
+49.2s 274 Requirement already satisfied: charset_normalizer<4,>=2 in /usr/local/lib/python3.13/dist-packages (from requests->transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (3.4.9)
+49.2s 275 Requirement already satisfied: urllib3<3,>=1.26 in /usr/local/lib/python3.13/dist-packages (from requests->transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (2.8.0)
+49.2s 276 Requirement already satisfied: certifi>=2023.5.7 in /usr/local/lib/python3.13/dist-packages (from requests->transformers==4.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 1)) (2026.10.23)
+49.2s 277 Requirement already satisfied: mpmath<1.4,>=1.1.0 in /usr/local/lib/python3.13/dist-packages (from sympy>=1.13.3->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (1.3.0)
+49.2s 278 Requirement already satisfied: MarkupSafe>=2.0 in /usr/local/lib/python3.13/dist-packages (from jinja2->torch<3,>=2.3->bitsandbytes==0.49.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 2)) (3.0.4)
+49.2s 279 Requirement already satisfied: python-dateutil>=2.8.2 in /usr/local/lib/python3.13/dist-packages (from pandas->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (2.9.0.post0)
+49.2s 280 Requirement already satisfied: pytz>=2020.1 in /usr/local/lib/python3.13/dist-packages (from pandas->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (2025.2)
+49.2s 281 Requirement already satisfied: tzdata>=2022.7 in /usr/local/lib/python3.13/dist-packages (from pandas->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (2026.5)
+49.2s 282 Requirement already satisfied: six>=1.5 in /usr/local/lib/python3.13/dist-packages (from python-dateutil>=2.8.2->pandas->datasets==3.6.0->-r /kaggle/working/k13_source_qwen_v2/requirements.txt (line 4)) (1.17.0)
+49.2s 283 Downloading transformers-4.49.0-py3-none-any.whl (10.0 MB)
+49.5s 284 Downloading transformers-4.49.0-py3-none-any.whl (10.0 MB)
+49.8s 285 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.0/10.0 MB 19.4 MB/s  0:00:00
+49.8s 286 Downloading huggingface_hub-0.30.2-py3-none-any.whl (481 kB)
+49.9s 287 Downloading tokenizers-0.21.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
+49.9s 288 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 37.7 MB/s  0:00:00
+49.9s 289 Downloading bitsandbytes-0.49.0-py3-none-manylinux_2_24_x86_64.whl (59.1 MB)
+50.0s 290 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.0/10.0 MB 19.4 MB/s  0:00:00
+50.0s 291 Downloading huggingface_hub-0.30.2-py3-none-any.whl (481 kB)
+50.0s 292 Downloading tokenizers-0.21.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
+50.0s 293 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 37.7 MB/s  0:00:00
+50.0s 294 Downloading bitsandbytes-0.49.0-py3-none-manylinux_2_24_x86_64.whl (59.1 MB)
+50.6s 295 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.1/59.1 MB 88.6 MB/s  0:00:00
+50.6s 296 Downloading accelerate-1.4.0-py3-none-any.whl (342 kB)
+50.6s 297 Using cached numpy-2.2.6-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.5 MB)
+50.7s 298 Downloading datasets-3.6.0-py3-none-any.whl (491 kB)
+50.7s 299 Downloading scipy-1.15.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.3 MB)
+50.8s 300 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.1/59.1 MB 88.6 MB/s  0:00:00
+50.8s 301 Downloading accelerate-1.4.0-py3-none-any.whl (342 kB)
+50.8s 302 Using cached numpy-2.2.6-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.5 MB)
+50.8s 303 Downloading datasets-3.6.0-py3-none-any.whl (491 kB)
+50.8s 304 Downloading scipy-1.15.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.3 MB)
+51.1s 305 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.3/37.3 MB 88.2 MB/s  0:00:00
+51.1s 306 Using cached scikit_learn-1.7.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.4 MB)
+51.1s 307 Using cached threadpoolctl-3.6.0-py3-none-any.whl (18 kB)
+51.2s 308 Downloading safetensors-0.5.3-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (471 kB)
+51.2s 309 Downloading pyarrow-19.0.1-cp313-cp313-manylinux_2_28_x86_64.whl (42.1 MB)
+51.3s 310 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.3/37.3 MB 88.2 MB/s  0:00:00
+51.3s 311 Using cached scikit_learn-1.7.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.4 MB)
+51.3s 312 Using cached threadpoolctl-3.6.0-py3-none-any.whl (18 kB)
+51.3s 313 Downloading safetensors-0.5.3-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (471 kB)
+51.3s 314 Downloading pyarrow-19.0.1-cp313-cp313-manylinux_2_28_x86_64.whl (42.1 MB)
+51.7s 315 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 42.1/42.1 MB 82.3 MB/s  0:00:00
+51.7s 316 Downloading dill-0.3.8-py3-none-any.whl (116 kB)
+51.8s 317 Downloading fsspec-2025.3.0-py3-none-any.whl (193 kB)
+51.8s 318 Downloading multiprocess-0.70.16-py312-none-any.whl (146 kB)
+51.9s 319 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 42.1/42.1 MB 82.3 MB/s  0:00:00
+51.9s 320 Downloading dill-0.3.8-py3-none-any.whl (116 kB)
+51.9s 321 Downloading fsspec-2025.3.0-py3-none-any.whl (193 kB)
+51.9s 322 Downloading multiprocess-0.70.16-py312-none-any.whl (146 kB)
+53.6s 323 Installing collected packages: threadpoolctl, safetensors, pyarrow, numpy, fsspec, dill, scipy, multiprocess, huggingface-hub, tokenizers, scikit-learn, transformers, datasets, bitsandbytes, accelerate
+53.6s 324 Attempting uninstall: threadpoolctl
+53.6s 325 Found existing installation: threadpoolctl 3.7.0
+53.8s 326 Installing collected packages: threadpoolctl, safetensors, pyarrow, numpy, fsspec, dill, scipy, multiprocess, huggingface-hub, tokenizers, scikit-learn, transformers, datasets, bitsandbytes, accelerate
+53.8s 327 Attempting uninstall: threadpoolctl
+53.8s 328 Found existing installation: threadpoolctl 3.7.0
+54.1s 329 Uninstalling threadpoolctl-3.7.0:
+54.3s 330 Uninstalling threadpoolctl-3.7.0:
+70.0s 331 Successfully uninstalled threadpoolctl-3.7.0
+70.0s 332 Attempting uninstall: safetensors
+70.1s 333 Found existing installation: safetensors 0.8.0
+70.1s 334 Uninstalling safetensors-0.8.0:
+70.1s 335 Successfully uninstalled safetensors-0.8.0
+70.1s 336 Attempting uninstall: pyarrow
+70.1s 337 Found existing installation: pyarrow 23.0.1
+70.2s 338 Uninstalling pyarrow-23.0.1:
+70.2s 339 Successfully uninstalled threadpoolctl-3.7.0
+70.2s 340 Attempting uninstall: safetensors
+70.2s 341 Found existing installation: safetensors 0.8.0
+70.2s 342 Uninstalling safetensors-0.8.0:
+70.2s 343 Successfully uninstalled safetensors-0.8.0
+70.2s 344 Attempting uninstall: pyarrow
+70.2s 345 Found existing installation: pyarrow 23.0.1
+70.2s 346 Uninstalling pyarrow-23.0.1:
+71.3s 347 Successfully uninstalled pyarrow-23.0.1
+71.5s 348 Successfully uninstalled pyarrow-23.0.1
+72.7s 349 Attempting uninstall: numpy
+72.7s 350 Found existing installation: numpy 2.1.3
+72.8s 351 Uninstalling numpy-2.1.3:
+72.9s 352 Attempting uninstall: numpy
+72.9s 353 Found existing installation: numpy 2.1.3
+72.9s 354 Uninstalling numpy-2.1.3:
+73.7s 355 Successfully uninstalled numpy-2.1.3
+73.9s 356 Successfully uninstalled numpy-2.1.3
+75.7s 357 Attempting uninstall: fsspec
+75.7s 358 Found existing installation: fsspec 2025.12.0
+75.7s 359 Uninstalling fsspec-2025.12.0:
+75.8s 360 Successfully uninstalled fsspec-2025.12.0
+75.9s 361 Attempting uninstall: fsspec
+75.9s 362 Found existing installation: fsspec 2025.12.0
+75.9s 363 Uninstalling fsspec-2025.12.0:
+75.9s 364 Successfully uninstalled fsspec-2025.12.0
+76.0s 365 Attempting uninstall: dill
+76.0s 366 Found existing installation: dill 0.4.1
+76.0s 367 Uninstalling dill-0.4.1:
+76.1s 368 Successfully uninstalled dill-0.4.1
+76.2s 369 Attempting uninstall: dill
+76.2s 370 Found existing installation: dill 0.4.1
+76.2s 371 Uninstalling dill-0.4.1:
+76.2s 372 Successfully uninstalled dill-0.4.1
+76.2s 373 Attempting uninstall: scipy
+76.3s 374 Found existing installation: scipy 1.16.3
+76.4s 375 Uninstalling scipy-1.16.3:
+76.4s 376 Attempting uninstall: scipy
+76.4s 377 Found existing installation: scipy 1.16.3
+76.4s 378 Uninstalling scipy-1.16.3:
+80.0s 379 Successfully uninstalled scipy-1.16.3
+80.2s 380 Successfully uninstalled scipy-1.16.3
+84.7s 381 Attempting uninstall: multiprocess
+84.8s 382 Found existing installation: multiprocess 0.70.19
+84.8s 383 Uninstalling multiprocess-0.70.19:
+84.8s 384 Successfully uninstalled multiprocess-0.70.19
+84.9s 385 Attempting uninstall: multiprocess
+84.9s 386 Found existing installation: multiprocess 0.70.19
+84.9s 387 Uninstalling multiprocess-0.70.19:
+84.9s 388 Successfully uninstalled multiprocess-0.70.19
+85.0s 389 Attempting uninstall: huggingface-hub
+85.0s 390 Found existing installation: huggingface_hub 1.33.0
+85.0s 391 Uninstalling huggingface_hub-1.33.0:
+85.2s 392 Attempting uninstall: huggingface-hub
+85.2s 393 Found existing installation: huggingface_hub 1.33.0
+85.2s 394 Uninstalling huggingface_hub-1.33.0:
+85.2s 395 Successfully uninstalled huggingface_hub-1.33.0
+85.4s 396 Successfully uninstalled huggingface_hub-1.33.0
+85.5s 397 Attempting uninstall: tokenizers
+85.5s 398 Found existing installation: tokenizers 0.23.3
+85.5s 399 Uninstalling tokenizers-0.23.3:
+85.6s 400 Successfully uninstalled tokenizers-0.23.3
+85.7s 401 Attempting uninstall: scikit-learn
+85.7s 402 Attempting uninstall: tokenizers
+85.7s 403 Found existing installation: tokenizers 0.23.3
+85.7s 404 Uninstalling tokenizers-0.23.3:
+85.7s 405 Successfully uninstalled tokenizers-0.23.3
+85.7s 406 Attempting uninstall: scikit-learn
+85.7s 407 Found existing installation: scikit-learn 1.6.1
+85.8s 408 Uninstalling scikit-learn-1.6.1:
+85.9s 409 Found existing installation: scikit-learn 1.6.1
+85.9s 410 Uninstalling scikit-learn-1.6.1:
+86.7s 411 Successfully uninstalled scikit-learn-1.6.1
+86.9s 412 Successfully uninstalled scikit-learn-1.6.1
+89.1s 413 Attempting uninstall: transformers
+89.1s 414 Found existing installation: transformers 5.20.2
+89.3s 415 Attempting uninstall: transformers
+89.3s 416 Found existing installation: transformers 5.20.2
+89.3s 417 Uninstalling transformers-5.20.2:
+89.5s 418 Uninstalling transformers-5.20.2:
+91.6s 419 Successfully uninstalled transformers-5.20.2
+91.8s 420 Successfully uninstalled transformers-5.20.2
+98.3s 421 Attempting uninstall: datasets
+98.3s 422 Found existing installation: datasets 4.8.5
+98.3s 423 Uninstalling datasets-4.8.5:
+98.5s 424 Successfully uninstalled datasets-4.8.5
+98.5s 425 Attempting uninstall: datasets
+98.5s 426 Found existing installation: datasets 4.8.5
+98.5s 427 Uninstalling datasets-4.8.5:
+98.5s 428 Successfully uninstalled datasets-4.8.5
+99.7s 429 Attempting uninstall: accelerate
+99.7s 430 Found existing installation: accelerate 1.15.0
+99.7s 431 Uninstalling accelerate-1.15.0:
+99.8s 432 Successfully uninstalled accelerate-1.15.0
+99.9s 433 Attempting uninstall: accelerate
+99.9s 434 Found existing installation: accelerate 1.15.0
+99.9s 435 Uninstalling accelerate-1.15.0:
+99.9s 436 Successfully uninstalled accelerate-1.15.0
+100.1s 437 
+100.1s 438 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+100.1s 439 bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+100.1s 440 pathos 0.3.5 requires dill>=0.4.1, but you have dill 0.3.8 which is incompatible.
+100.1s 441 pathos 0.3.5 requires multiprocess>=0.70.19, but you have multiprocess 0.70.16 which is incompatible.
+100.1s 442 tpot 1.1.0 requires dill>=0.3.9, but you have dill 0.3.8 which is incompatible.
+100.1s 443 litellm 1.109.1 requires huggingface-hub<2.0,>=0.34.0, but you have huggingface-hub 0.30.2 which is incompatible.
+100.1s 444 dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+100.1s 445 moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+100.1s 446 gcsfs 2025.12.0 requires fsspec==2025.12.0, but you have fsspec 2025.3.0 which is incompatible.
+100.1s 447 ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+100.1s 448 bigframes 2.51.0 requires pyarrow>=23.0.1, but you have pyarrow 19.0.1 which is incompatible.
+100.1s 449 gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.30.2 which is incompatible.
+100.1s 450 gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.30.2 which is incompatible.
+100.1s 451 gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+100.1s 452 diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.30.2 which is incompatible.
+100.1s 453 diffusers 0.42.0 requires safetensors>=0.8.0, but you have safetensors 0.5.3 which is incompatible.
+100.2s 454 Successfully installed accelerate-1.4.0 bitsandbytes-0.49.0 datasets-3.6.0 dill-0.3.8 fsspec-2025.3.0 huggingface-hub-0.30.2 multiprocess-0.70.16 numpy-2.2.6 pyarrow-19.0.1 safetensors-0.5.3 scikit-learn-1.7.2 scipy-1.15.3 threadpoolctl-3.6.0 tokenizers-0.21.1 transformers-4.49.0
+100.3s 455 
+100.3s 456 Successfully installed accelerate-1.4.0 bitsandbytes-0.49.0 datasets-3.6.0 dill-0.3.8 fsspec-2025.3.0 huggingface-hub-0.30.2 multiprocess-0.70.16 numpy-2.2.6 pyarrow-19.0.1 safetensors-0.5.3 scikit-learn-1.7.2 scipy-1.15.3 threadpoolctl-3.6.0 tokenizers-0.21.1 transformers-4.49.0
+100.3s 457 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+100.3s 458 bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+100.3s 459 pathos 0.3.5 requires dill>=0.4.1, but you have dill 0.3.8 which is incompatible.
+100.3s 460 pathos 0.3.5 requires multiprocess>=0.70.19, but you have multiprocess 0.70.16 which is incompatible.
+100.3s 461 tpot 1.1.0 requires dill>=0.3.9, but you have dill 0.3.8 which is incompatible.
+100.3s 462 litellm 1.109.1 requires huggingface-hub<2.0,>=0.34.0, but you have huggingface-hub 0.30.2 which is incompatible.
+100.3s 463 dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+100.3s 464 moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+100.3s 465 gcsfs 2025.12.0 requires fsspec==2025.12.0, but you have fsspec 2025.3.0 which is incompatible.
+100.3s 466 ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+100.3s 467 bigframes 2.51.0 requires pyarrow>=23.0.1, but you have pyarrow 19.0.1 which is incompatible.
+100.3s 468 gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.30.2 which is incompatible.
+100.3s 469 gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.30.2 which is incompatible.
+100.3s 470 gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+100.3s 471 diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.30.2 which is incompatible.
+100.3s 472 diffusers 0.42.0 requires safetensors>=0.8.0, but you have safetensors 0.5.3 which is incompatible.
+100.3s 473 
+100.3s 474 ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+100.3s 475 bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+100.3s 476 pathos 0.3.5 requires dill>=0.4.1, but you have dill 0.3.8 which is incompatible.
+100.3s 477 pathos 0.3.5 requires multiprocess>=0.70.19, but you have multiprocess 0.70.16 which is incompatible.
+100.3s 478 tpot 1.1.0 requires dill>=0.3.9, but you have dill 0.3.8 which is incompatible.
+100.3s 479 litellm 1.109.1 requires huggingface-hub<2.0,>=0.34.0, but you have huggingface-hub 0.30.2 which is incompatible.
+100.3s 480 dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+100.3s 481 moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+100.3s 482 gcsfs 2025.12.0 requires fsspec==2025.12.0, but you have fsspec 2025.3.0 which is incompatible.
+100.3s 483 ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+100.3s 484 bigframes 2.51.0 requires pyarrow>=23.0.1, but you have pyarrow 19.0.1 which is incompatible.
+100.3s 485 gradio-client 2.7.2 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.30.2 which is incompatible.
+100.3s 486 gradio 6.30.0 requires huggingface-hub<3.0,>=1.16.0, but you have huggingface-hub 0.30.2 which is incompatible.
+100.3s 487 gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+100.3s 488 diffusers 0.42.0 requires huggingface-hub<3.0,>=1.32.0, but you have huggingface-hub 0.30.2 which is incompatible.
+100.3s 489 diffusers 0.42.0 requires safetensors>=0.8.0, but you have safetensors 0.5.3 which is incompatible.
+116.3s 490 PyTorch: 2.11.0+cu130 CUDA: 13.0
+116.3s 491 CUDA available: True
+116.3s 492 GPU: Tesla T4
+116.3s 493 VRAM GiB: 14.56
+116.5s 494 PyTorch: 2.11.0+cu130 CUDA: 13.0
+116.5s 495 CUDA available: True
+116.5s 496 GPU: Tesla T4
+116.5s 497 VRAM GiB: 14.56
+116.7s 498 NF4 quantization passed.
+116.9s 499 NF4 quantization passed.
+117.1s 500 [06:09:44] INFO rta.utils — Environment configured for RTX 2050
+117.1s 501 INFO:rta.utils:Environment configured for RTX 2050
+117.2s 502 Dependency versions, project imports and NF4 preflight passed.
+117.3s 503 [06:09:44] INFO rta.utils — Environment configured for RTX 2050
+117.3s 504 INFO:rta.utils:Environment configured for RTX 2050
+117.3s 505 
+117.3s 506 [06:09:44] INFO rta.utils — Environment configured for RTX 2050
+117.3s 507 INFO:rta.utils:Environment configured for RTX 2050
+117.4s 508 Dependency versions, project imports and NF4 preflight passed.
+119.3s 509 Running: /usr/bin/python3 -u /kaggle/working/k13_source_qwen_v2/k13.py prepare --model qwen --out /kaggle/working/k13_qwen
+126.0s 510 Protocol, 4815-question manifest and corpus locked: /kaggle/working/k13_qwen
+126.2s 511 Protocol, 4815-question manifest and corpus locked: /kaggle/working/k13_qwen
+126.5s 512 prepare exit code: 0
+126.5s 513 Protocol: /kaggle/working/k13_qwen/protocol.json
+126.6s 514 Running: /usr/bin/python3 -u /kaggle/working/k13_source_qwen_v2/k13.py smoke --model qwen --out /kaggle/working/k13_qwen
+150.3s 515 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+150.3s 516 I0000 00:00:1796969417.866060     120 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+150.5s 517 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+150.5s 518 I0000 00:00:1796969417.866060     120 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+150.5s 519 
+150.5s 520 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+150.5s 521 I0000 00:00:1796969417.866060     120 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+156.4s 522 Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]
+177.4s 523 Downloading shards:   0%|          | 0/2 [00:00<?, ?it/s]Downloading shards:  50%|█████     | 1/2 [00:20<00:20, 20.89s/it]Downloading shards:  50%|█████     | 1/2 [00:20<00:20, 20.89s/it]
+181.6s 524 Downloading shards:  50%|█████     | 1/2 [00:20<00:20, 20.89s/it]Downloading shards: 100%|██████████| 2/2 [00:25<00:00, 11.25s/it]Downloading shards: 100%|██████████| 2/2 [00:25<00:00, 12.70s/it]
+181.8s 525 Downloading shards: 100%|██████████| 2/2 [00:25<00:00, 11.25s/it]Downloading shards: 100%|██████████| 2/2 [00:25<00:00, 12.70s/it]
+181.8s 526 
+181.8s 527 Downloading shards: 100%|██████████| 2/2 [00:25<00:00, 11.25s/it]Downloading shards: 100%|██████████| 2/2 [00:25<00:00, 12.70s/it]
+182.4s 528 Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+182.6s 529 Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+182.6s 530 
+182.6s 531 Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+191.4s 532 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+192.5s 533 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+192.5s 534 torch._check_is_size(blocksize)
+192.7s 535 /usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+192.7s 536 torch._check_is_size(blocksize)
+192.7s 537 
+192.7s 538 /usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+192.7s 539 torch._check_is_size(blocksize)
+197.6s 540 Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.19s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.19s/it]
+200.9s 541 Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.19s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.62s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.85s/it]
+201.1s 542 GPU: Tesla T4 model: Qwen/Qwen2.5-3B revision: 3aab1f1954e9cc14eb9509a215f9e5ca08227a9b
+201.1s 543 [06:11:08] INFO rta.utils — Environment configured for RTX 2050
+201.1s 544 INFO:rta.utils:Environment configured for RTX 2050
+201.1s 545 Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.62s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.85s/it]
+201.1s 546 [06:11:08] INFO rta.utils — Environment configured for RTX 2050
+201.1s 547 INFO:rta.utils:Environment configured for RTX 2050
+201.1s 548 
+201.1s 549 Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.62s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.85s/it]
+201.1s 550 [06:11:08] INFO rta.utils — Environment configured for RTX 2050
+201.1s 551 INFO:rta.utils:Environment configured for RTX 2050
+201.3s 552 GPU: Tesla T4 model: Qwen/Qwen2.5-3B revision: 3aab1f1954e9cc14eb9509a215f9e5ca08227a9b
+203.3s 553 /kaggle/working/k13_source_qwen_v2/k13.py:132: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+203.3s 554 Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+203.3s 555 write(a.out/"smoke.json",dict(passed=True,identity_agreement=agree,loss=float(loss),gpu=torch.cuda.get_device_name(0),
+203.3s 556 GPU smoke test passed
+203.5s 557 /kaggle/working/k13_source_qwen_v2/k13.py:132: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+203.5s 558 Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+203.5s 559 write(a.out/"smoke.json",dict(passed=True,identity_agreement=agree,loss=float(loss),gpu=torch.cuda.get_device_name(0),
+203.5s 560 
+203.5s 561 /kaggle/working/k13_source_qwen_v2/k13.py:132: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+203.5s 562 Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+203.5s 563 write(a.out/"smoke.json",dict(passed=True,identity_agreement=agree,loss=float(loss),gpu=torch.cuda.get_device_name(0),
+203.5s 564 GPU smoke test passed
+205.8s 565 smoke exit code: 0
+205.8s 566 {
+205.8s 567 "passed": true,
+205.8s 568 "identity_agreement": 1.0,
+205.8s 569 "loss": 61.435123443603516,
+205.8s 570 "gpu": "Tesla T4",
+205.8s 571 "protocol_sha256": "c8ba42843676113e40df7f9a4cac5a8379961b7d16440f1e82dd920a054c029a"
+205.8s 572 }
+205.8s 573 Running: /usr/bin/python3 -u /kaggle/working/k13_source_qwen_v2/k13.py train --model qwen --out /kaggle/working/k13_qwen
+222.3s 574 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+222.3s 575 I0000 00:00:1796969489.893663     187 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+222.5s 576 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+222.5s 577 I0000 00:00:1796969489.893663     187 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+222.5s 578 
+222.5s 579 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+222.5s 580 I0000 00:00:1796969489.893663     187 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+227.5s 581 Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+227.7s 582 Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+227.7s 583 
+227.7s 584 Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+228.0s 585 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+229.0s 586 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+229.0s 587 torch._check_is_size(blocksize)
+229.2s 588 /usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+229.2s 589 torch._check_is_size(blocksize)
+229.2s 590 
+229.2s 591 /usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+229.2s 592 torch._check_is_size(blocksize)
+234.1s 593 Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.13s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.13s/it]
+237.4s 594 Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.13s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.56s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.80s/it]
+237.4s 595 GPU: Tesla T4 model: Qwen/Qwen2.5-3B revision: 3aab1f1954e9cc14eb9509a215f9e5ca08227a9b
+237.4s 596 [06:11:44] INFO rta.utils — Environment configured for RTX 2050
+237.4s 597 INFO:rta.utils:Environment configured for RTX 2050
+237.6s 598 Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.56s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.80s/it]
+237.6s 599 [06:11:44] INFO rta.utils — Environment configured for RTX 2050
+237.6s 600 INFO:rta.utils:Environment configured for RTX 2050
+237.6s 601 
+237.6s 602 Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.56s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.80s/it]
+237.6s 603 [06:11:44] INFO rta.utils — Environment configured for RTX 2050
+237.6s 604 INFO:rta.utils:Environment configured for RTX 2050
+237.6s 605 GPU: Tesla T4 model: Qwen/Qwen2.5-3B revision: 3aab1f1954e9cc14eb9509a215f9e5ca08227a9b
+254.4s 606 step 20 / 2000 loss 156.38463838677853
+254.6s 607 step 20 / 2000 loss 156.38463838677853
+270.4s 608 step 40 / 2000 loss 173.30844554345822
+270.6s 609 step 40 / 2000 loss 173.30844554345822
+285.9s 610 step 60 / 2000 loss 132.1041620955366
+286.1s 611 step 60 / 2000 loss 132.1041620955366
+299.5s 612 step 80 / 2000 loss 124.39516293779889
+299.8s 613 step 80 / 2000 loss 124.39516293779889
+314.1s 614 step 100 / 2000 loss 59.96083015172917
+314.3s 615 step 100 / 2000 loss 59.96083015172917
+328.8s 616 step 120 / 2000 loss 76.41164243738967
+329.0s 617 step 120 / 2000 loss 76.41164243738967
+341.0s 618 step 140 / 2000 loss 39.95569604487832
+341.2s 619 step 140 / 2000 loss 39.95569604487832
+351.7s 620 step 160 / 2000 loss 52.228442457009805
+351.9s 621 step 160 / 2000 loss 52.228442457009805
+367.2s 622 step 180 / 2000 loss 139.80488565201267
+367.4s 623 step 180 / 2000 loss 139.80488565201267
+381.4s 624 step 200 / 2000 loss 26.44363704717034
+381.6s 625 step 200 / 2000 loss 26.44363704717034
+394.8s 626 step 220 / 2000 loss 38.11518705393246
+395.0s 627 step 220 / 2000 loss 38.11518705393246
+408.7s 628 step 240 / 2000 loss 118.05176197131914
+408.9s 629 step 240 / 2000 loss 118.05176197131914
+422.2s 630 step 260 / 2000 loss 79.62884197396488
+422.4s 631 step 260 / 2000 loss 79.62884197396488
+438.9s 632 step 280 / 2000 loss 84.24774520265782
+439.1s 633 step 280 / 2000 loss 84.24774520265782
+454.0s 634 step 300 / 2000 loss 78.7757479888678
+454.2s 635 step 300 / 2000 loss 78.7757479888678
+470.0s 636 step 320 / 2000 loss 108.36096642788925
+470.2s 637 step 320 / 2000 loss 108.36096642788925
+486.2s 638 step 340 / 2000 loss 82.01726917726046
+486.4s 639 step 340 / 2000 loss 82.01726917726046
+501.8s 640 step 360 / 2000 loss 84.75943439409457
+502.0s 641 step 360 / 2000 loss 84.75943439409457
+515.7s 642 step 380 / 2000 loss 38.952666171077
+515.9s 643 step 380 / 2000 loss 38.952666171077
+527.8s 644 step 400 / 2000 loss 43.702080952407414
+528.0s 645 step 400 / 2000 loss 43.702080952407414
+541.4s 646 step 420 / 2000 loss 59.48146771524989
+541.6s 647 step 420 / 2000 loss 59.48146771524989
+554.7s 648 step 440 / 2000 loss 68.9625887946313
+554.9s 649 step 440 / 2000 loss 68.9625887946313
+569.5s 650 step 460 / 2000 loss 47.11469382897485
+569.7s 651 step 460 / 2000 loss 47.11469382897485
+584.5s 652 step 480 / 2000 loss 59.06081769048615
+584.7s 653 step 480 / 2000 loss 59.06081769048615
+602.0s 654 step 500 / 2000 loss 98.07987705039704
+602.2s 655 step 500 / 2000 loss 98.07987705039704
+619.1s 656 step 520 / 2000 loss 133.12259962514509
+619.3s 657 step 520 / 2000 loss 133.12259962514509
+635.4s 658 step 540 / 2000 loss 57.63325322966557
+635.6s 659 step 540 / 2000 loss 57.63325322966557
+653.2s 660 step 560 / 2000 loss 53.81858089729212
+653.4s 661 step 560 / 2000 loss 53.81858089729212
+669.8s 662 step 580 / 2000 loss 39.01978546409373
+670.0s 663 step 580 / 2000 loss 39.01978546409373
+685.9s 664 step 600 / 2000 loss 42.52867834537756
+686.1s 665 step 600 / 2000 loss 42.52867834537756
+702.9s 666 step 620 / 2000 loss 61.96976868411002
+703.1s 667 step 620 / 2000 loss 61.96976868411002
+719.9s 668 step 640 / 2000 loss 48.8760871678096
+720.2s 669 step 640 / 2000 loss 48.8760871678096
+734.7s 670 step 660 / 2000 loss 84.58149173104903
+734.9s 671 step 660 / 2000 loss 84.58149173104903
+749.9s 672 step 680 / 2000 loss 96.28094320264063
+750.1s 673 step 680 / 2000 loss 96.28094320264063
+766.2s 674 step 700 / 2000 loss 11.334114419660182
+766.4s 675 step 700 / 2000 loss 11.334114419660182
+783.8s 676 step 720 / 2000 loss 76.35158542954377
+784.0s 677 step 720 / 2000 loss 76.35158542954377
+798.2s 678 step 740 / 2000 loss 59.85962562917848
+798.4s 679 step 740 / 2000 loss 59.85962562917848
+813.6s 680 step 760 / 2000 loss 87.76339262902184
+813.8s 681 step 760 / 2000 loss 87.76339262902184
+827.4s 682 step 780 / 2000 loss 25.250787123673945
+827.6s 683 step 780 / 2000 loss 25.250787123673945
+843.3s 684 step 800 / 2000 loss 63.14363563783991
+843.5s 685 step 800 / 2000 loss 63.14363563783991
+859.5s 686 step 820 / 2000 loss 62.85007381126343
+859.7s 687 step 820 / 2000 loss 62.85007381126343
+876.1s 688 step 840 / 2000 loss 46.37656214761955
+876.3s 689 step 840 / 2000 loss 46.37656214761955
+891.9s 690 step 860 / 2000 loss 39.337397444149246
+892.1s 691 step 860 / 2000 loss 39.337397444149246
+908.0s 692 step 880 / 2000 loss 45.44294634887774
+908.2s 693 step 880 / 2000 loss 45.44294634887774
+923.2s 694 step 900 / 2000 loss 43.24391561400989
+923.4s 695 step 900 / 2000 loss 43.24391561400989
+937.3s 696 step 920 / 2000 loss 68.36579853769217
+937.5s 697 step 920 / 2000 loss 68.36579853769217
+953.0s 698 step 940 / 2000 loss 80.81700326295322
+953.2s 699 step 940 / 2000 loss 80.81700326295322
+968.0s 700 step 960 / 2000 loss 50.80644687594031
+968.3s 701 step 960 / 2000 loss 50.80644687594031
+985.7s 702 step 980 / 2000 loss 21.263213550047794
+985.9s 703 step 980 / 2000 loss 21.263213550047794
+1001.0s 704 step 1000 / 2000 loss 52.026788205821504
+1001.2s 705 step 1000 / 2000 loss 52.026788205821504
+1017.3s 706 step 1020 / 2000 loss 60.32615849359718
+1017.5s 707 step 1020 / 2000 loss 60.32615849359718
+1033.4s 708 step 1040 / 2000 loss 75.84431756972481
+1033.6s 709 step 1040 / 2000 loss 75.84431756972481
+1048.9s 710 step 1060 / 2000 loss 62.48752754097222
+1049.1s 711 step 1060 / 2000 loss 62.48752754097222
+1062.5s 712 step 1080 / 2000 loss 65.92915450883447
+1062.7s 713 step 1080 / 2000 loss 65.92915450883447
+1077.0s 714 step 1100 / 2000 loss 29.118533081456007
+1077.2s 715 step 1100 / 2000 loss 29.118533081456007
+1091.8s 716 step 1120 / 2000 loss 39.62074698646029
+1092.0s 717 step 1120 / 2000 loss 39.62074698646029
+1104.0s 718 step 1140 / 2000 loss 18.99588553637159
+1104.2s 719 step 1140 / 2000 loss 18.99588553637159
+1114.7s 720 step 1160 / 2000 loss 30.534513891878305
+1114.9s 721 step 1160 / 2000 loss 30.534513891878305
+1130.2s 722 step 1180 / 2000 loss 91.89500291796867
+1130.4s 723 step 1180 / 2000 loss 91.89500291796867
+1144.3s 724 step 1200 / 2000 loss 16.003433841287915
+1144.5s 725 step 1200 / 2000 loss 16.003433841287915
+1157.7s 726 step 1220 / 2000 loss 24.181951838778332
+1157.9s 727 step 1220 / 2000 loss 24.181951838778332
+1171.6s 728 step 1240 / 2000 loss 77.60297479305154
+1171.8s 729 step 1240 / 2000 loss 77.60297479305154
+1185.0s 730 step 1260 / 2000 loss 53.037892739419476
+1185.3s 731 step 1260 / 2000 loss 53.037892739419476
+1201.8s 732 step 1280 / 2000 loss 55.73047499291715
+1202.0s 733 step 1280 / 2000 loss 55.73047499291715
+1216.9s 734 step 1300 / 2000 loss 50.23432805831544
+1217.1s 735 step 1300 / 2000 loss 50.23432805831544
+1232.8s 736 step 1320 / 2000 loss 78.60036830226682
+1233.0s 737 step 1320 / 2000 loss 78.60036830226682
+1249.1s 738 step 1340 / 2000 loss 59.17871882340114
+1249.3s 739 step 1340 / 2000 loss 59.17871882340114
+1264.6s 740 step 1360 / 2000 loss 59.91457992041251
+1264.8s 741 step 1360 / 2000 loss 59.91457992041251
+1278.5s 742 step 1380 / 2000 loss 26.312313530832398
+1278.7s 743 step 1380 / 2000 loss 26.312313530832398
+1290.7s 744 step 1400 / 2000 loss 30.52227389827749
+1290.9s 745 step 1400 / 2000 loss 30.52227389827749
+1304.3s 746 step 1420 / 2000 loss 46.50135569341364
+1304.5s 747 step 1420 / 2000 loss 46.50135569341364
+1317.6s 748 step 1440 / 2000 loss 52.62831644734251
+1317.8s 749 step 1440 / 2000 loss 52.62831644734251
+1332.5s 750 step 1460 / 2000 loss 32.358010809759435
+1332.7s 751 step 1460 / 2000 loss 32.358010809759435
+1347.4s 752 step 1480 / 2000 loss 44.492070684733335
+1347.6s 753 step 1480 / 2000 loss 44.492070684733335
+1364.9s 754 step 1500 / 2000 loss 72.50191348555381
+1365.1s 755 step 1500 / 2000 loss 72.50191348555381
+1382.0s 756 step 1520 / 2000 loss 102.91180793358944
+1382.2s 757 step 1520 / 2000 loss 102.91180793358944
+1398.3s 758 step 1540 / 2000 loss 43.3861361683812
+1398.5s 759 step 1540 / 2000 loss 43.3861361683812
+1416.0s 760 step 1560 / 2000 loss 38.46478711115196
+1416.2s 761 step 1560 / 2000 loss 38.46478711115196
+1432.6s 762 step 1580 / 2000 loss 30.196230282221222
+1432.8s 763 step 1580 / 2000 loss 30.196230282221222
+1448.6s 764 step 1600 / 2000 loss 32.05585810483899
+1448.8s 765 step 1600 / 2000 loss 32.05585810483899
+1465.6s 766 step 1620 / 2000 loss 48.32493099552812
+1465.8s 767 step 1620 / 2000 loss 48.32493099552812
+1482.6s 768 step 1640 / 2000 loss 35.06859296516632
+1482.8s 769 step 1640 / 2000 loss 35.06859296516632
+1497.2s 770 step 1660 / 2000 loss 64.70664195285644
+1497.4s 771 step 1660 / 2000 loss 64.70664195285644
+1512.5s 772 step 1680 / 2000 loss 74.0587426306447
+1512.7s 773 step 1680 / 2000 loss 74.0587426306447
+1528.7s 774 step 1700 / 2000 loss 8.595961371436715
+1528.9s 775 step 1700 / 2000 loss 8.595961371436715
+1546.3s 776 step 1720 / 2000 loss 58.82775342093373
+1546.5s 777 step 1720 / 2000 loss 58.82775342093373
+1560.6s 778 step 1740 / 2000 loss 49.59472017860389
+1560.8s 779 step 1740 / 2000 loss 49.59472017860389
+1575.9s 780 step 1760 / 2000 loss 72.51951977123099
+1576.1s 781 step 1760 / 2000 loss 72.51951977123099
+1589.7s 782 step 1780 / 2000 loss 19.585433092084713
+1589.9s 783 step 1780 / 2000 loss 19.585433092084713
+1605.6s 784 step 1800 / 2000 loss 49.12357904022792
+1605.8s 785 step 1800 / 2000 loss 49.12357904022792
+1621.7s 786 step 1820 / 2000 loss 52.25409382703947
+1621.9s 787 step 1820 / 2000 loss 52.25409382703947
+1638.3s 788 step 1840 / 2000 loss 37.23846412834246
+1638.5s 789 step 1840 / 2000 loss 37.23846412834246
+1654.0s 790 step 1860 / 2000 loss 31.430698257070617
+1654.2s 791 step 1860 / 2000 loss 31.430698257070617
+1670.1s 792 step 1880 / 2000 loss 36.6411918890808
+1670.4s 793 step 1880 / 2000 loss 36.6411918890808
+1685.4s 794 step 1900 / 2000 loss 35.151542181076366
+1685.6s 795 step 1900 / 2000 loss 35.151542181076366
+1699.4s 796 step 1920 / 2000 loss 56.23764321950148
+1699.6s 797 step 1920 / 2000 loss 56.23764321950148
+1715.2s 798 step 1940 / 2000 loss 69.23526060356744
+1715.4s 799 step 1940 / 2000 loss 69.23526060356744
+1730.3s 800 step 1960 / 2000 loss 40.48698065527424
+1730.5s 801 step 1960 / 2000 loss 40.48698065527424
+1747.9s 802 step 1980 / 2000 loss 16.79956816787626
+1748.1s 803 step 1980 / 2000 loss 16.79956816787626
+1763.2s 804 step 2000 / 2000 loss 43.16767025371519
+1763.4s 805 step 2000 / 2000 loss 43.16767025371519
+1766.5s 806 train exit code: 0
+1766.5s 807 Running: /usr/bin/python3 -u /kaggle/working/k13_source_qwen_v2/k13.py validate --model qwen --out /kaggle/working/k13_qwen
+1784.1s 808 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+1784.1s 809 I0000 00:00:1796971051.608058     199 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+1784.3s 810 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+1784.3s 811 I0000 00:00:1796971051.608058     199 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+1784.3s 812 
+1784.3s 813 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+1784.3s 814 I0000 00:00:1796971051.608058     199 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+1789.4s 815 Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+1789.6s 816 Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+1789.6s 817 
+1789.6s 818 Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+1789.9s 819 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+1790.9s 820 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+1790.9s 821 torch._check_is_size(blocksize)
+1791.1s 822 /usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+1791.1s 823 torch._check_is_size(blocksize)
+1791.1s 824 
+1791.1s 825 /usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+1791.1s 826 torch._check_is_size(blocksize)
+1796.2s 827 Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.30s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.30s/it]
+1799.5s 828 Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.30s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.67s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.91s/it]
+1799.6s 829 GPU: Tesla T4 model: Qwen/Qwen2.5-3B revision: 3aab1f1954e9cc14eb9509a215f9e5ca08227a9b
+1799.6s 830 [06:37:47] INFO rta.utils — Environment configured for RTX 2050
+1799.6s 831 INFO:rta.utils:Environment configured for RTX 2050
+1799.7s 832 Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.67s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.91s/it]
+1799.7s 833 [06:37:47] INFO rta.utils — Environment configured for RTX 2050
+1799.7s 834 INFO:rta.utils:Environment configured for RTX 2050
+1799.7s 835 
+1799.7s 836 Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.67s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.91s/it]
+1799.7s 837 [06:37:47] INFO rta.utils — Environment configured for RTX 2050
+1799.7s 838 INFO:rta.utils:Environment configured for RTX 2050
+1799.8s 839 GPU: Tesla T4 model: Qwen/Qwen2.5-3B revision: 3aab1f1954e9cc14eb9509a215f9e5ca08227a9b
+1877.0s 840 Lens validation: 0.9807106598984772 True
+1877.2s 841 Lens validation: 0.9807106598984772 True
+1879.7s 842 validate exit code: 0
+1880.1s 843 {
+1880.1s 844 "passed": true,
+1880.1s 845 "agreement": 0.9807106598984772,
+1880.1s 846 "layer_accuracy": [
+1880.1s 847 0.18131932282545243,
+1880.1s 848 0.1848219497956801,
+1880.1s 849 0.1869235259778167,
+1880.1s 850 0.19252772913018096,
+1880.1s 851 0.196964389959136,
+1880.1s 852 0.19649737302977233,
+1880.1s 853 0.19206071220081727,
+1880.1s 854 0.19964973730297722,
+1880.1s 855 0.20280210157618214,
+1880.1s 856 0.20980735551663748,
+1880.1s 857 0.21120840630472854,
+1880.1s 858 0.22206654991243432,
+1880.1s 859 0.22486865148861646,
+1880.1s 860 0.22533566841798014,
+1880.1s 861 0.22802101576182138,
+1880.1s 862 0.23058960887332167,
+1880.1s 863 0.2354932866316404,
+1880.1s 864 0.23642732049036777,
+1880.1s 865 0.23946293053123174,
+1880.1s 866 0.2386456509048453,
+1880.1s 867 0.24740221833041448,
+1880.1s 868 0.24845300642148277,
+1880.1s 869 0.2521891418563923,
+1880.1s 870 0.2594279042615295,
+1880.1s 871 0.2591943957968476,
+1880.1s 872 0.2687682428488033,
+1880.1s 873 0.2750729713952131,
+1880.1s 874 0.2844133099824869,
+1880.1s 875 0.2928196147110333,
+1880.1s 876 0.3138353765323993,
+1880.1s 877 0.31617046117921777,
+1880.1s 878 0.33590192644483363,
+1880.1s 879 0.35656742556917687,
+1880.1s 880 0.37676590776415647,
+1880.1s 881 0.39556333917104497,
+1880.1s 882 0.41844716870986576
+1880.1s 883 ],
+1880.1s 884 "first_third": 0.19805409612765126,
+1880.1s 885 "last_third": 0.3244600116754232,
+1880.1s 886 "lens_sha256": "80cd16dae9460c93d798772e4cd5657502397bd4803975e7310e75759ee8fa5b"
+1880.1s 887 }
+1880.2s 888 Running: /usr/bin/python3 -u /kaggle/working/k13_source_qwen_v2/k13.py extract --model qwen --out /kaggle/working/k13_qwen
+1882.9s 889 [06:39:10] INFO rta.utils — Environment configured for RTX 2050
+1883.0s 890 /usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+1883.0s 891 warnings.warn(
+1883.1s 892 [06:39:10] INFO rta.utils — Environment configured for RTX 2050
+1883.1s 893 /usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+1883.1s 894 warnings.warn(
+1883.1s 895 
+1883.1s 896 [06:39:10] INFO rta.utils — Environment configured for RTX 2050
+1883.1s 897 /usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py:106: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+1883.1s 898 warnings.warn(
+1899.8s 899 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+1899.8s 900 I0000 00:00:1796971167.399306     209 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+1900.0s 901 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+1900.0s 902 I0000 00:00:1796971167.399306     209 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+1900.0s 903 
+1900.0s 904 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+1900.0s 905 I0000 00:00:1796971167.399306     209 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+1932.0s 906 Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+1932.2s 907 Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+1932.2s 908 
+1932.2s 909 Sliding Window Attention is enabled but not implemented for `sdpa`; unexpected results may be encountered.
+1932.5s 910 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+1933.6s 911 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+1933.6s 912 torch._check_is_size(blocksize)
+1933.8s 913 /usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+1933.8s 914 torch._check_is_size(blocksize)
+1933.8s 915 
+1933.8s 916 /usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:212: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+1933.8s 917 torch._check_is_size(blocksize)
+1939.3s 918 Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.85s/it]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.85s/it]
+1943.0s 919 Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.85s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  5.09s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  5.35s/it]
+1943.1s 920 GPU: Tesla T4 model: Qwen/Qwen2.5-3B revision: 3aab1f1954e9cc14eb9509a215f9e5ca08227a9b
+1943.2s 921 Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  5.09s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  5.35s/it]
+1943.2s 922 
+1943.2s 923 Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  5.09s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  5.35s/it]
+1943.3s 924 GPU: Tesla T4 model: Qwen/Qwen2.5-3B revision: 3aab1f1954e9cc14eb9509a215f9e5ca08227a9b
+1944.9s 925 /usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:464: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+1944.9s 926 torch._check_is_size(blocksize)
+1945.1s 927 /usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:464: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+1945.1s 928 torch._check_is_size(blocksize)
+1945.1s 929 
+1945.1s 930 /usr/local/lib/python3.13/dist-packages/bitsandbytes/backends/cuda/ops.py:464: FutureWarning: _check_is_size will be removed in a future PyTorch release along with guard_size_oblivious.     Use _check(i >= 0) instead.
+1945.1s 931 torch._check_is_size(blocksize)
+2004.6s 932 Processed 50 /4815
+2004.8s 933 Processed 50 /4815
+2063.3s 934 Processed 100 /4815
+2063.5s 935 Processed 100 /4815
+2123.9s 936 Processed 150 /4815
+2124.1s 937 Processed 150 /4815
+2182.3s 938 Processed 200 /4815
+2182.5s 939 Processed 200 /4815
+2245.2s 940 Processed 250 /4815
+2245.4s 941 Processed 250 /4815
+2298.1s 942 Processed 300 /4815
+2298.3s 943 Processed 300 /4815
+2356.4s 944 Processed 350 /4815
+2356.6s 945 Processed 350 /4815
+2416.8s 946 Processed 400 /4815
+2417.0s 947 Processed 400 /4815
+2451.7s 948 Processed 450 /4815
+2452.0s 949 Processed 450 /4815
+2481.0s 950 Processed 500 /4815
+2481.2s 951 Processed 500 /4815
+2511.6s 952 Processed 550 /4815
+2511.8s 953 Processed 550 /4815
+2545.8s 954 Processed 600 /4815
+2546.1s 955 Processed 600 /4815
+2576.3s 956 Processed 650 /4815
+2576.5s 957 Processed 650 /4815
+2605.5s 958 Processed 700 /4815
+2605.7s 959 Processed 700 /4815
+2638.1s 960 Processed 750 /4815
+2638.3s 961 Processed 750 /4815
+2668.4s 962 Processed 800 /4815
+2668.6s 963 Processed 800 /4815
+2700.9s 964 Processed 850 /4815
+2701.2s 965 Processed 850 /4815
+2737.5s 966 Processed 900 /4815
+2737.8s 967 Processed 900 /4815
+2787.7s 968 Processed 950 /4815
+2788.0s 969 Processed 950 /4815
+2835.9s 970 Processed 1000 /4815
+2836.1s 971 Processed 1000 /4815
+2886.4s 972 Processed 1050 /4815
+2886.6s 973 Processed 1050 /4815
+2934.1s 974 Processed 1100 /4815
+2934.3s 975 Processed 1100 /4815
+2984.0s 976 Processed 1150 /4815
+2984.2s 977 Processed 1150 /4815
+3038.1s 978 Processed 1200 /4815
+3038.3s 979 Processed 1200 /4815
+3093.5s 980 Processed 1250 /4815
+3093.8s 981 Processed 1250 /4815
+3146.5s 982 Processed 1300 /4815
+3146.7s 983 Processed 1300 /4815
+3199.2s 984 Processed 1350 /4815
+3199.4s 985 Processed 1350 /4815
+3246.1s 986 Processed 1400 /4815
+3246.3s 987 Processed 1400 /4815
+3297.4s 988 Processed 1450 /4815
+3297.6s 989 Processed 1450 /4815
+3347.5s 990 Processed 1500 /4815
+3347.7s 991 Processed 1500 /4815
+3403.4s 992 Processed 1550 /4815
+3403.6s 993 Processed 1550 /4815
+3451.0s 994 Processed 1600 /4815
+3451.2s 995 Processed 1600 /4815
+3502.5s 996 Processed 1650 /4815
+3502.7s 997 Processed 1650 /4815
+3556.2s 998 Processed 1700 /4815
+3556.4s 999 Processed 1700 /4815
+3606.0s 1000 Processed 1750 /4815
+3606.3s 1001 Processed 1750 /4815
+3652.4s 1002 Processed 1800 /4815
+3652.7s 1003 Processed 1800 /4815
+3702.4s 1004 Processed 1850 /4815
+3702.7s 1005 Processed 1850 /4815
+3748.2s 1006 Processed 1900 /4815
+3748.5s 1007 Processed 1900 /4815
+3796.3s 1008 Processed 1950 /4815
+3796.6s 1009 Processed 1950 /4815
+3849.3s 1010 Processed 2000 /4815
+3849.5s 1011 Processed 2000 /4815
+3901.4s 1012 Processed 2050 /4815
+3901.6s 1013 Processed 2050 /4815
+3954.1s 1014 Processed 2100 /4815
+3954.3s 1015 Processed 2100 /4815
+4004.2s 1016 Processed 2150 /4815
+4004.5s 1017 Processed 2150 /4815
+4055.1s 1018 Processed 2200 /4815
+4055.3s 1019 Processed 2200 /4815
+4107.2s 1020 Processed 2250 /4815
+4107.4s 1021 Processed 2250 /4815
+4162.4s 1022 Processed 2300 /4815
+4162.6s 1023 Processed 2300 /4815
+4215.1s 1024 Processed 2350 /4815
+4215.3s 1025 Processed 2350 /4815
+4267.9s 1026 Processed 2400 /4815
+4268.1s 1027 Processed 2400 /4815
+4316.5s 1028 Processed 2450 /4815
+4316.7s 1029 Processed 2450 /4815
+4362.0s 1030 Processed 2500 /4815
+4362.2s 1031 Processed 2500 /4815
+4404.7s 1032 Processed 2550 /4815
+4405.0s 1033 Processed 2550 /4815
+4445.3s 1034 Processed 2600 /4815
+4445.5s 1035 Processed 2600 /4815
+4497.0s 1036 Processed 2650 /4815
+4497.2s 1037 Processed 2650 /4815
+4547.7s 1038 Processed 2700 /4815
+4547.9s 1039 Processed 2700 /4815
+4597.6s 1040 Processed 2750 /4815
+4597.8s 1041 Processed 2750 /4815
+4640.1s 1042 Processed 2800 /4815
+4640.3s 1043 Processed 2800 /4815
+4685.2s 1044 Processed 2850 /4815
+4685.4s 1045 Processed 2850 /4815
+4729.0s 1046 Processed 2900 /4815
+4729.2s 1047 Processed 2900 /4815
+4775.9s 1048 Processed 2950 /4815
+4776.1s 1049 Processed 2950 /4815
+4818.5s 1050 Processed 3000 /4815
+4818.7s 1051 Processed 3000 /4815
+4864.6s 1052 Processed 3050 /4815
+4864.8s 1053 Processed 3050 /4815
+4903.4s 1054 Processed 3100 /4815
+4903.6s 1055 Processed 3100 /4815
+4943.8s 1056 Processed 3150 /4815
+4944.0s 1057 Processed 3150 /4815
+4989.3s 1058 Processed 3200 /4815
+4989.6s 1059 Processed 3200 /4815
+5033.3s 1060 Processed 3250 /4815
+5033.5s 1061 Processed 3250 /4815
+5080.5s 1062 Processed 3300 /4815
+5080.7s 1063 Processed 3300 /4815
+5129.9s 1064 Processed 3350 /4815
+5130.1s 1065 Processed 3350 /4815
+5170.5s 1066 Processed 3400 /4815
+5170.7s 1067 Processed 3400 /4815
+5211.8s 1068 Processed 3450 /4815
+5212.0s 1069 Processed 3450 /4815
+5253.5s 1070 Processed 3500 /4815
+5253.7s 1071 Processed 3500 /4815
+5297.7s 1072 Processed 3550 /4815
+5297.9s 1073 Processed 3550 /4815
+5337.6s 1074 Processed 3600 /4815
+5337.8s 1075 Processed 3600 /4815
+5380.0s 1076 Processed 3650 /4815
+5380.2s 1077 Processed 3650 /4815
+5424.0s 1078 Processed 3700 /4815
+5424.2s 1079 Processed 3700 /4815
+5469.6s 1080 Processed 3750 /4815
+5469.9s 1081 Processed 3750 /4815
+5505.8s 1082 Processed 3800 /4815
+5506.0s 1083 Processed 3800 /4815
+5548.1s 1084 Processed 3850 /4815
+5548.4s 1085 Processed 3850 /4815
+5588.2s 1086 Processed 3900 /4815
+5588.4s 1087 Processed 3900 /4815
+5634.8s 1088 Processed 3950 /4815
+5635.1s 1089 Processed 3950 /4815
+5683.3s 1090 Processed 4000 /4815
+5683.5s 1091 Processed 4000 /4815
+5725.9s 1092 Processed 4050 /4815
+5726.1s 1093 Processed 4050 /4815
+5768.9s 1094 Processed 4100 /4815
+5769.1s 1095 Processed 4100 /4815
+5813.2s 1096 Processed 4150 /4815
+5813.4s 1097 Processed 4150 /4815
+5855.4s 1098 Processed 4200 /4815
+5855.6s 1099 Processed 4200 /4815
+5895.9s 1100 Processed 4250 /4815
+5896.1s 1101 Processed 4250 /4815
+5939.1s 1102 Processed 4300 /4815
+5939.3s 1103 Processed 4300 /4815
+5982.2s 1104 Processed 4350 /4815
+5982.4s 1105 Processed 4350 /4815
+6021.9s 1106 Processed 4400 /4815
+6022.1s 1107 Processed 4400 /4815
+6063.9s 1108 Processed 4450 /4815
+6064.1s 1109 Processed 4450 /4815
+6104.9s 1110 Processed 4500 /4815
+6105.1s 1111 Processed 4500 /4815
+6143.1s 1112 Processed 4550 /4815
+6143.3s 1113 Processed 4550 /4815
+6181.0s 1114 Processed 4600 /4815
+6181.2s 1115 Processed 4600 /4815
+6220.5s 1116 Processed 4650 /4815
+6220.8s 1117 Processed 4650 /4815
+6257.6s 1118 Processed 4700 /4815
+6257.9s 1119 Processed 4700 /4815
+6294.6s 1120 Processed 4750 /4815
+6294.8s 1121 Processed 4750 /4815
+6333.3s 1122 Processed 4800 /4815
+6333.6s 1123 Processed 4800 /4815
+6345.1s 1124 Extraction complete
+6345.3s 1125 Extraction complete
+6347.6s 1126 extract exit code: 0
+6347.6s 1127 CPU stage: check
+6353.9s 1128 Verified 4815 records; evaluable: 4813 exclusions: {'empty_normalized': 1, 'refusal': 1}
+6354.0s 1129 Verified 4815 records; evaluable: 4813 exclusions: {'empty_normalized': 1, 'refusal': 1}
+6354.0s 1130 check exit code: 0
+6355.3s 1131 /kaggle/working/qwen_extraction_backup.zip (460.6 MiB)
+6355.3s 1132 Ready for CPU fitting; 4815 records accounted for.
+6355.3s 1133 CPU stage: fit
+6356.1s 1134 Running fit with Newton-CG / isolated CPU wheels: {'numpy': '2.2.6', 'scipy': '1.16.3', 'scikit-learn': '1.7.2', 'joblib': '1.5.2', 'threadpoolctl': '3.6.0'}
+6356.3s 1135 Running fit with Newton-CG / isolated CPU wheels: {'numpy': '2.2.6', 'scipy': '1.16.3', 'scikit-learn': '1.7.2', 'joblib': '1.5.2', 'threadpoolctl': '3.6.0'}
+6513.3s 1136 Outer fold 1 /5 completed
+6513.5s 1137 Outer fold 1 /5 completed
+6652.3s 1138 Outer fold 2 /5 completed
+6652.5s 1139 Outer fold 2 /5 completed
+6791.0s 1140 Outer fold 3 /5 completed
+6791.2s 1141 Outer fold 3 /5 completed
+6925.1s 1142 Outer fold 4 /5 completed
+6925.4s 1143 Outer fold 4 /5 completed
+7063.4s 1144 Outer fold 5 /5 completed
+7063.6s 1145 Outer fold 5 /5 completed
+7089.9s 1146 {
+7089.9s 1147 "full": {
+7089.9s 1148 "delta": 0.033601093893030454,
+7089.9s 1149 "ci95": [
+7089.9s 1150 0.025436308534064617,
+7089.9s 1151 0.04184108078712054
+7089.9s 1152 ],
+7089.9s 1153 "rank_delta": 0.03166150342393759,
+7089.9s 1154 "bootstrap_valid": 2000
+7089.9s 1155 },
+7089.9s 1156 "pca": {
+7089.9s 1157 "delta": 0.04063691537217462,
+7089.9s 1158 "ci95": [
+7089.9s 1159 0.033318070618822596,
+7089.9s 1160 0.04831117079122096
+7089.9s 1161 ],
+7089.9s 1162 "rank_delta": 0.03923365725284944,
+7089.9s 1163 "bootstrap_valid": 2000
+7089.9s 1164 },
+7089.9s 1165 "single": {
+7089.9s 1166 "delta": 0.05080156377947731,
+7089.9s 1167 "ci95": [
+7089.9s 1168 0.042811785454539134,
+7089.9s 1169 0.059004702599656664
+7089.9s 1170 ],
+7089.9s 1171 "rank_delta": 0.05072661018321811,
+7089.9s 1172 "bootstrap_valid": 2000
+7089.9s 1173 }
+7089.9s 1174 }
+7090.0s 1175 {
+7090.0s 1176 "full": {
+7090.0s 1177 "delta": 0.033601093893030454,
+7090.0s 1178 "ci95": [
+7090.0s 1179 0.025436308534064617,
+7090.0s 1180 0.04184108078712054
+7090.0s 1181 ],
+7090.0s 1182 "rank_delta": 0.03166150342393759,
+7090.0s 1183 "bootstrap_valid": 2000
+7090.0s 1184 },
+7090.0s 1185 "pca": {
+7090.0s 1186 "delta": 0.04063691537217462,
+7090.0s 1187 "ci95": [
+7090.0s 1188 0.033318070618822596,
+7090.0s 1189 0.04831117079122096
+7090.0s 1190 ],
+7090.0s 1191 "rank_delta": 0.03923365725284944,
+7090.0s 1192 "bootstrap_valid": 2000
+7090.0s 1193 },
+7090.0s 1194 "single": {
+7090.0s 1195 "delta": 0.05080156377947731,
+7090.0s 1196 "ci95": [
+7090.0s 1197 0.042811785454539134,
+7090.0s 1198 0.059004702599656664
+7090.0s 1199 ],
+7090.0s 1200 "rank_delta": 0.05072661018321811,
+7090.0s 1201 "bootstrap_valid": 2000
+7090.0s 1202 }
+7090.0s 1203 }
+7090.0s 1204 fit exit code: 0
+7090.0s 1205 Cross-validation complete.
+7090.0s 1206 CPU stage: verify
+7090.8s 1207 Running verify with Newton-CG / isolated CPU wheels: {'numpy': '2.2.6', 'scipy': '1.16.3', 'scikit-learn': '1.7.2', 'joblib': '1.5.2', 'threadpoolctl': '3.6.0'}
+7091.0s 1208 Running verify with Newton-CG / isolated CPU wheels: {'numpy': '2.2.6', 'scipy': '1.16.3', 'scikit-learn': '1.7.2', 'joblib': '1.5.2', 'threadpoolctl': '3.6.0'}
+7120.4s 1209 Verification passed; paired results and matched-question Phi-2 metrics available
+7120.5s 1210 Verification passed; paired results and matched-question Phi-2 metrics available
+7120.5s 1211 verify exit code: 0
+7120.5s 1212 Evaluable examples: 4813 groups: 4570
+7120.5s 1213 Primary and supporting comparisons:
+7120.5s 1214 {
+7120.5s 1215 "full": {
+7120.5s 1216 "delta": 0.033601093893030454,
+7120.5s 1217 "ci95": [
+7120.5s 1218 0.025436308534064617,
+7120.5s 1219 0.04184108078712054
+7120.5s 1220 ],
+7120.5s 1221 "rank_delta": 0.03166150342393759,
+7120.5s 1222 "bootstrap_valid": 2000
+7120.5s 1223 },
+7120.5s 1224 "pca": {
+7120.5s 1225 "delta": 0.04063691537217462,
+7120.5s 1226 "ci95": [
+7120.5s 1227 0.033318070618822596,
+7120.5s 1228 0.04831117079122096
+7120.5s 1229 ],
+7120.5s 1230 "rank_delta": 0.03923365725284944,
+7120.5s 1231 "bootstrap_valid": 2000
+7120.5s 1232 },
+7120.5s 1233 "single": {
+7120.5s 1234 "delta": 0.05080156377947731,
+7120.5s 1235 "ci95": [
+7120.5s 1236 0.042811785454539134,
+7120.5s 1237 0.059004702599656664
+7120.5s 1238 ],
+7120.5s 1239 "rank_delta": 0.05072661018321811,
+7120.5s 1240 "bootstrap_valid": 2000
+7120.5s 1241 }
+7120.5s 1242 }
+7120.5s 1243 Verification: {
+7120.5s 1244 "passed": true,
+7120.5s 1245 "n": 4813,
+7120.5s 1246 "phi2_matched_subset_auc": {
+7120.5s 1247 "rta": 0.7798034874065873,
+7120.5s 1248 "full": 0.810223959774887,
+7120.5s 1249 "pca": 0.8068149737060615,
+7120.5s 1250 "single": 0.7977576344681243,
+7120.5s 1251 "full_rta": 0.8212858658547836,
+7120.5s 1252 "pca_rta": 0.8183167266352984,
+7120.5s 1253 "single_rta": 0.8169934957099363
+7120.5s 1254 },
+7120.5s 1255 "note": "Metrics recomputed from predictions; does not independently retrain models. Phi-2 subset predictions were fitted on the full original development folds."
+7120.5s 1256 }
+7120.6s 1257 /kaggle/working/k13_qwen_results.zip (5.0 MiB)
+7120.6s 1258 Download k13_qwen_results.zip and retain qwen_extraction_backup.zip.
+7123.2s 1259 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+7123.2s 1260 cells[i][c] = re.sub('\\\\\|', '|', cell)
+7123.4s 1261 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+7123.4s 1262 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+7124.2s 1263 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+7124.3s 1264 [NbConvertApp] Writing 97073 bytes to __notebook__.ipynb
+7126.8s 1265 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+7127.4s 1266 [NbConvertApp] Writing 440909 bytes to __results__.html

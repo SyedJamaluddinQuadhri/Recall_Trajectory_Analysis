@@ -1,0 +1,31 @@
+\documentclass[10pt]{article}
+\usepackage{tmlr}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Anonymous},pdftitle={Tuned-Lens Trajectories Complement Linear Hidden-State Probes for Detecting Factual Answer Errors}}
+\title{Tuned-Lens Trajectories Complement Linear Hidden-State Probes for Detecting Factual Answer Errors}
+\author{Anonymous authors}
+\begin{document}
+\maketitle
+\begingroup\renewcommand{\thefootnote}{}\footnotetext{AI assistance: Claude assisted with project development and preliminary annotation drafts. OpenAI Codex assisted with artifact analysis, manuscript drafting, code for displays and editorial review.}\endgroup
+\begin{abstract}
+Can the layerwise evolution of a language model's support for its own answer help detect factual errors beyond what a linear hidden-state probe can read? We test this by adding tuned-lens probabilities, ranks, entropies and feed-forward output norms to the same class of probe. We evaluate greedy closed-book answers to PopQA and TriviaQA using automatic reference matching, five group-disjoint development folds and nested model selection. Adding trajectories raises pooled out-of-fold AUROC from 0.81028 to 0.82134 on Phi-2, from 0.82192 to 0.85552 on Qwen2.5-3B, and from 0.86529 to 0.90138 on Mistral-7B-v0.3. The respective gains are 0.01106, 0.03360 and 0.03609, with paired 95\% group-bootstrap intervals of [0.00442, 0.01728], [0.02544, 0.04184] and [0.02956, 0.04231]. Adding trajectories also improves the PCA-reduced and single-layer probes for each generator. The replications reuse the development questions with newly generated answers and model-specific lenses. Gains are larger on TriviaQA than PopQA for both replication models. In separate Phi-2 experiments, norm-matched noise disrupts the patching endpoint more often than a real MLP donor, and a compact trajectory reader ranks alternative answers within a question near chance. The evidence supports complementary prediction of reference mismatch across three model families while leaving factual mechanism, answer correction and external generalization open.
+\end{abstract}
+\input{sections/01_introduction}
+\input{sections/02_related_work}
+\input{sections/03_problem_and_protocol}
+\input{sections/04_methodology}
+\input{sections/05_results}
+\input{sections/06_causal_analysis}
+\input{sections/07_gated_correction}
+\input{sections/08_deployment}
+\input{sections/09_discussion}
+\input{sections/10_limitations}
+\input{sections/11_conclusion}
+\bibliographystyle{tmlr}
+\bibliography{references}
+\appendix
+\input{appendices/replication}
+\input{appendices/historical_results}
+\input{appendices/details}
+\end{document}

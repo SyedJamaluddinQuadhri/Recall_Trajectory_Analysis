@@ -1,0 +1,23 @@
+\begin{table}[htbp]\centering\small
+\caption{AUROC within source. Development scores were rank-normalized within fold before subsetting.}
+\label{tab:datasets}
+\begin{tabular}{lrrrr}
+\toprule
+Reader & Dev PopQA & Dev TriviaQA & Held PopQA & Held TriviaQA \\
+\midrule
+Peak probability & 0.6241 & 0.6283 & 0.6241 & 0.6484 \\
+Mean entropy & 0.5200 & 0.6113 & 0.5637 & 0.5922 \\
+Final token NLL & 0.6199 & 0.6288 & 0.6101 & 0.6492 \\
+Three scores & 0.6240 & 0.6211 & 0.6160 & 0.6481 \\
+Question & 0.5906 & 0.5655 & 0.6265 & 0.6373 \\
+Answer & 0.4858 & 0.7069 & 0.4798 & 0.7013 \\
+All surface & 0.5831 & 0.7156 & 0.6054 & 0.7295 \\
+Last layer & 0.6498 & 0.6709 & 0.6281 & 0.6837 \\
+RTA-6 & 0.6592 & 0.7214 & 0.6286 & 0.7402 \\
+Surface + RTA-6 & 0.6799 & 0.7939 & 0.7025 & 0.8359 \\
+RTA-128 & 0.7127 & 0.8061 & 0.7087 & 0.8327 \\
+Surface + RTA-128 & 0.7071 & 0.8112 & 0.6857 & 0.8382 \\
+Layer 31 probe & 0.7694 & 0.7908 & 0.7265 & 0.8367 \\
+PCA probe & 0.7662 & 0.8096 & 0.7555 & 0.8452 \\
+Full probe & 0.7748 & 0.8100 & 0.7610 & 0.8523 \\
+\bottomrule\end{tabular}\end{table}

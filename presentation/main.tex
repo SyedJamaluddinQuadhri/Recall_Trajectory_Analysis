@@ -1,0 +1,58 @@
+\documentclass[10pt,aspectratio=169]{beamer}
+\usetheme{CambridgeUS}
+\usecolortheme{dolphin}
+\usefonttheme{professionalfonts}
+\usepackage{booktabs,tabularx,amsmath,graphicx}
+\definecolor{crimson}{RGB}{158,27,50}
+\definecolor{ink}{RGB}{37,43,53}
+\definecolor{slate}{RGB}{73,83,99}
+\definecolor{palered}{RGB}{250,240,242}
+\definecolor{paleblue}{RGB}{239,243,247}
+\setbeamercolor{normal text}{fg=ink,bg=white}
+\setbeamercolor{palette primary}{bg=crimson,fg=white}
+\setbeamercolor{palette secondary}{bg=crimson!86!black,fg=white}
+\setbeamercolor{palette tertiary}{bg=crimson!72!black,fg=white}
+\setbeamercolor{title}{bg=crimson,fg=white}
+\setbeamercolor{frametitle}{fg=crimson,bg=paleblue}
+\setbeamercolor{structure}{fg=crimson}
+\setbeamercolor{block title}{bg=crimson,fg=white}
+\setbeamercolor{block body}{bg=palered,fg=ink}
+\setbeamercolor{alerted text}{fg=crimson}
+\setbeamercolor{source note}{fg=slate}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{blocks}[rounded][shadow=false]
+\setbeamertemplate{title page}[default][colsep=-4bp,rounded=true,shadow=false]
+\setbeamertemplate{itemize item}[circle]
+\setbeamersize{text margin left=8mm,text margin right=8mm}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamerfont{title}{size=\LARGE,series=\bfseries}
+\setbeamerfont{subtitle}{size=\normalsize}
+\setbeamerfont{block title}{series=\bfseries}
+\newcommand{\source}[1]{\par\vspace{1.5mm}{\usebeamercolor[fg]{source note}\scriptsize #1\par}}
+\newcommand{\eyebrow}[1]{{\color{crimson}\bfseries #1}\par\smallskip}
+\newcommand{\bigmetric}[1]{{\color{crimson}\Huge\bfseries #1}\par}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.24}
+
+\title[RTA]{Recall Trajectory Analysis}
+\subtitle{Do tuned-lens features improve factual-error detection beyond hidden-state probes?}
+\author[Research project]{Research project presentation}
+\institute[RTA]{Closed-book question answering with Phi-2, Qwen2.5-3B and Mistral-7B-v0.3}
+\date[December 2026]{December 2026}
+
+\begin{document}
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{Presentation outline}
+  \tableofcontents
+\end{frame}
+
+\input{sections/01_question}
+\input{sections/02_methods}
+\input{sections/03_results}
+\input{sections/04_replication}
+\end{document}
+

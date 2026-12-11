@@ -1,0 +1,14 @@
+\begin{table}[htbp]\centering\small
+\caption{Supporting paired contrasts on development folds. All intervals are marginal and unadjusted for multiple comparisons.}
+\label{tab:supporting}
+\begin{tabular}{lrrr}
+\toprule
+Generator & Hidden representation & $\Delta$AUROC & 95\% paired interval \\
+\midrule
+Phi-2 & PCA-256 & +0.01150 & [0.00516, 0.01746] \\
+Qwen2.5-3B & PCA-256 & +0.04064 & [0.03332, 0.04831] \\
+Mistral-7B-v0.3 & PCA-256 & +0.03590 & [0.02971, 0.04205] \\
+Phi-2 & Single layer & +0.01927 & [0.01114, 0.02653] \\
+Qwen2.5-3B & Single layer & +0.05080 & [0.04281, 0.05900] \\
+Mistral-7B-v0.3 & Single layer & +0.03631 & [0.02975, 0.04257] \\
+\bottomrule\end{tabular}\end{table}

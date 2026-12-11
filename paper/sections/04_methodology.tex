@@ -1,0 +1,34 @@
+\section{Trajectory and hidden-state readers}
+\paragraph{Model-specific vocabulary readouts.}
+For a generator of width $d$ and depth $L$, let $h_{\ell,t}\in\mathbb R^d$ denote the state at block $\ell\in\{0,\ldots,L-1\}$ and position $t$. Each block has its own low-rank residual translator. Given down and up matrices $D_\ell\in\mathbb R^{r\times d}$ and $U_\ell\in\mathbb R^{d\times r}$ and bias $b_\ell$, its vocabulary readout is
+\[
+ T_\ell(h)=h+U_\ell D_\ell h+b_\ell,\qquad
+ p_{\ell,t}=\operatorname{softmax}\!\left(\operatorname{Head}(\operatorname{Norm}_f(T_\ell(h_{\ell,t})))\right).
+\]
+The normalization and vocabulary head belong to the frozen generator. Initializing the up projection to zero makes the translator initially the identity. For a batch of $B$ texts the training loss sums $\mathrm{KL}(p_{*,it}\Vert p_{\ell,it})/(BL)$ over texts $i$, positions $t$ and layers, with $p_{*,it}$ the generator's final distribution. Phi-2 uses the hidden-state tuple at index $\ell+1$ and has no separate KL padding mask. The replications mask padding and capture the raw final block output so that the lens applies the final normalization exactly once. Appendix~\ref{app:replication} describes training and validation for each generator.
+
+\paragraph{Four measurements per layer.}
+The extractor tokenizes the generated answer with a leading space and teacher-forces its first $m\leq8$ tokens after a prompt of length $P$. The state at $t_j=P-1+j$ predicts answer token $a_j$ for $0\leq j<m$. With $u_{\ell,t}$ the MLP output and $H(p)=-\sum_v p(v)\log(p(v)+10^{-12})$ the numerically stabilized entropy in nats, the four channels are
+\begin{align}
+ P_\ell &= \exp\!\left[m^{-1}\sum_j\log\max\{p_{\ell,t_j}(a_j),10^{-12}\}\right],&
+ H_\ell &=m^{-1}\sum_j H(p_{\ell,t_j}),\\
+ M_\ell &=m^{-1}\sum_j\Vert u_{\ell,t_j}\Vert_2,&
+ R_\ell &=\max_j\sum_v{\bf 1}\{p_{\ell,t_j}(v)>p_{\ell,t_j}(a_j)\}.
+\end{align}
+The full trajectory concatenates the channels in the order $P,H,M,R/50000$. The probability channel measures geometric mean support across answer tokens. The rank channel records the worst-ranked token, with rank zero for a top prediction. There are $4L$ features: 128 for Phi-2 and Mistral, 144 for Qwen. The last-layer control uses the final value of each channel.
+
+\paragraph{Compact trajectory.}
+For $d_\ell=P_{\ell+1}-P_\ell$, the crystallization descriptor is the earliest $\ell/L$ from which $P_k\geq0.5$ at every remaining layer, with value one if no such layer exists. The smoothness descriptor is $\max_\ell|d_\ell|/\sum_\ell|d_\ell|$ (zero for total variation below $10^{-8}$). Large values correspond to concentrated changes. The third descriptor standardizes $M_{j^*}$ at $j^*=\arg\max_\ell d_\ell$, the lower index of the largest signed jump. The other three record whether the first answer token appears in the top ten in the first $\lfloor0.33L\rfloor$ blocks, final entropy and scaled final rank. The K13 compact reader estimates the layerwise MLP norm moments on training rows. The earlier Phi-2 compact experiment used moments pooled across the archived trajectories. The full trajectory requires no such moments.
+
+\paragraph{Static hidden features.}
+At each of eight sampled depths, the probe takes two vectors from the model's hidden-state tuple. The positions are $t_0-1$ (the penultimate prompt token) and $t_{m-1}$ (the position predicting the final tracked answer token). The single-layer reader takes the two vectors from the last block. The full reader concatenates all sixteen vectors, giving 40,960 coordinates for Phi-2, 32,768 for Qwen and 65,536 for Mistral. The Qwen and Mistral probes use the returned, normalized final hidden state at the last block. The lens uses the separately captured raw output there. The term \emph{full hidden} refers to the unreduced concatenation at these selected sites.
+
+\paragraph{Fitting the paired readers.}
+Within each training split, we center the hidden block and express it in the nonzero principal axes of its training Gram matrix. Keeping its entire numerical span preserves the training representation up to rotation and numerical tolerance. For PCA-256 we retain only the leading 256 axes. We project validation rows relative to the training mean and axes. Each hidden block is divided by the root mean squared training row norm. Each trajectory coordinate is standardized on training rows and the block is divided by $\sqrt{4L}$. Thus a block with many coordinates does not acquire a large total scale solely from its width. For transformed hidden and trajectory vectors $x$ and $z$, the combined decision score is
+\[
+ s(x,z)=\beta_0+\beta_h^\top x+\beta_t^\top z.
+\]
+The control omits $z$. Both readers minimize class-balanced logistic loss with an L2 penalty on the coefficients and an intercept. Equalizing block scales matters because the penalty depends on the coordinates in which the reader is fitted.
+
+For each reader and outer fold, three shuffled stratified group folds select $C\in\{0.01,0.1,1,10,100\}$ by mean inner AUROC (seed 1010, first maximum in ascending grid order). All transformations are fitted again on the outer training fold. Phi-2 used L-BFGS. Qwen and Mistral used Newton-CG with the same objective, tolerance $10^{-8}$ and limit of 3,000 iterations. The compact and last-layer K13 controls use the same classifier and search. The earlier Phi-2 studies used separate trajectory networks, hidden-state standardizers and grids, documented in Appendix~\ref{app:settings}.
+

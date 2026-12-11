@@ -1,0 +1,14 @@
+\begin{table}[htbp]\centering\small
+\caption{Development AUROC by answer length and under simulated audit-based target changes. The last three columns average draws with predictions fixed.}
+\label{tab:robustness}
+\begin{tabular}{lrrrrrr}
+\toprule
+Reader & All & At cap & Below cap & Strict & Lenient & Omit ambiguous \\
+\midrule
+All surface & 0.6981 & 0.5764 & 0.7229 & 0.6639 & 0.5894 & 0.6616 \\
+RTA-6 & 0.7164 & 0.6885 & 0.7387 & 0.6793 & 0.5970 & 0.6763 \\
+RTA-128 & 0.7858 & 0.7238 & 0.8044 & 0.7369 & 0.6278 & 0.7327 \\
+Layer 31 probe & 0.7963 & 0.7409 & 0.8103 & 0.7461 & 0.6333 & 0.7421 \\
+PCA probe & 0.8074 & 0.7416 & 0.8254 & 0.7549 & 0.6386 & 0.7508 \\
+Full probe & 0.8102 & 0.7535 & 0.8240 & 0.7572 & 0.6401 & 0.7533 \\
+\bottomrule\end{tabular}\end{table}

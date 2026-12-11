@@ -1,0 +1,258 @@
+{
+  "qwen": {
+    "protocol": {
+      "model": "Qwen/Qwen2.5-3B",
+      "revision": "3aab1f1954e9cc14eb9509a215f9e5ca08227a9b",
+      "corpus_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "layers": [
+        4,
+        8,
+        13,
+        17,
+        22,
+        26,
+        31,
+        35
+      ],
+      "n_layers": 36,
+      "hidden_dim": 2048,
+      "train_sentences": 2000,
+      "validation_sentences": 300,
+      "epochs": 2,
+      "rank": 256,
+      "batch": 2,
+      "max_length": 128,
+      "lr": 0.0001,
+      "seed": 1010,
+      "C": [
+        0.01,
+        0.1,
+        1,
+        10,
+        100
+      ],
+      "inner_folds": 3,
+      "bootstrap": 2000,
+      "components": 256,
+      "max_new_tokens": 12,
+      "max_answer_tokens": 8,
+      "quantization": "NF4 double quant fp16",
+      "label_rule": "historical symmetric normalized substring; exclude refusals and empty normalized predictions",
+      "lens_states": "raw post-block residual, final norm exactly once; last HF hidden state separately used for probe",
+      "rank_divisor": 50000,
+      "manifest_sha256": "815c448325dddd0ac00dc53db3c809bc3428175e5256c1c507674cbbcf9478e1",
+      "splits_sha256": "5457931b131e8162b7ce48d6e26eee77b63ccdf696d4c6b300c9ffd352fde0e5",
+      "implementation_sha256": "19af36c1f0f8dd77cd3b34ead0014910f6ab299f4f0114dfa6bd57053f1ecb5a",
+      "k10_sha256": "28a6d8bcce3a1e76d242ede44371a67d01e77e8227a686727d391dce8e200efe"
+    },
+    "software": {
+      "torch": "2.11.0+cu130",
+      "transformers": "4.49.0",
+      "bitsandbytes": "0.49.0",
+      "accelerate": "1.4.0",
+      "datasets": "3.6.0",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "huggingface-hub": "0.30.2"
+    },
+    "fit": {
+      "solver": "newton-cg",
+      "objective": "original K10 L2 logistic regression; balanced class weights; intercept",
+      "max_iter": 3000,
+      "tol": 1e-08,
+      "threads": 1,
+      "packages": {
+        "numpy": "2.2.6",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.7.2",
+        "joblib": "1.5.2",
+        "threadpoolctl": "3.6.0"
+      },
+      "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+      "worker_sha256": "a8fadd6335b42e013b382cba08c7312e955b0dac335bec06bdc644c13c5b13fd",
+      "runner_sha256": "19af36c1f0f8dd77cd3b34ead0014910f6ab299f4f0114dfa6bd57053f1ecb5a",
+      "k10_sha256": "28a6d8bcce3a1e76d242ede44371a67d01e77e8227a686727d391dce8e200efe",
+      "protocol_sha256": "c8ba42843676113e40df7f9a4cac5a8379961b7d16440f1e82dd920a054c029a",
+      "reason": "Match the successfully completed K13-B Mistral CPU fitting environment and solver; avoid the L-BFGS SIGSEGV and venv ensurepip failure observed there."
+    },
+    "lens": "80cd16dae9460c93d798772e4cd5657502397bd4803975e7310e75759ee8fa5b",
+    "gpu": "Tesla T4",
+    "exclusions": [
+      {
+        "example_idx": 3360,
+        "answer": "the",
+        "source": "triviaqa",
+        "status": "empty_normalized"
+      },
+      {
+        "example_idx": 3709,
+        "answer": "I'm going to come quietly, but I'm not sure",
+        "source": "triviaqa",
+        "status": "refusal"
+      }
+    ],
+    "hashes": {
+      "k13_qwen_results.zip": "2b6299371a7e3d072cb126e2b0d930c21b67f94d0ecae48a0f15ab935fb99c8a",
+      "K13A_Qwen2_5_3B_Kaggle_Recovery_Safe_v2.ipynb": "f1981b1cab9cc05f119b8b2c61d9132a8731cd5f67b3f49b831dded844cd8a3a",
+      "qwen-replication .log": "47edf13f56a3a3eaaf52d2d3e25160983ce5601678f707f82006a807d391252b"
+    },
+    "members": {
+      "assets.json": "55e9d1dee0a1c91678b7622929a399ddf60c58d2c6b1136e5a713fc11dab22a0",
+      "corpus.json": "3b7a66ca52dc821eaaef431e5de693bd06851a24f57dc098d94b404d8b7f4060",
+      "cpu_fit_provenance.json": "2f69db44e5bfe6552389d401f7becfaac5cd2ab1c6bdc8453a5d14270535fe0b",
+      "cpu_worker.py": "a8fadd6335b42e013b382cba08c7312e955b0dac335bec06bdc644c13c5b13fd",
+      "exclusions.json": "2da17ad9d7319c1b7fab46272d4875d4ab4285925a369350bd29fc328c16ace2",
+      "extraction_lock.json": "3489f931e101eb13855456ed136b9b620582e8a50995a8f3a6f6ebcb1ebedffc",
+      "fit_lock.json": "abe06ea825131f017b7286742bf091c51f12f25c4c01a8b9608582ce8310e4de",
+      "folds/fold_0.json": "bf62e7a6392e81b8a2371210fc7bdac9e6e063c16d53554f11a530ee76133123",
+      "folds/fold_1.json": "2157fd5518f3a0f27cf75562fa4a65fa0bc4d9708a1cc037a70e67b62f5696af",
+      "folds/fold_2.json": "0782f3b82155668cf061230aa09ae618784ee1b47b964a8109c27be3b221f79b",
+      "folds/fold_3.json": "d7cd6cd63dd53edfad8e17c452e38b03ed50a98963665ec3424010bdb79cb24c",
+      "folds/fold_4.json": "46511de156278e3422796b70bb9adf7bd2bb3732f70477c56c866ecb79af7010",
+      "lens_validation.json": "7fc64389bb305a2f06193f7a99ca94d477fb2a1261367874abf2a68ecf6e420a",
+      "manifest.json": "f3091325f3e9368acc5d6828c68817dff8534ea024c67ebf6054703a2ad77855",
+      "notebook_setup_patches.json": "2f6a4617674822ce3b0504ca26a2a59176dc785e8de61fe70581e5f6d4dcabe6",
+      "oof.csv": "3606e9d6c2dff76d6b345f6ddee04061ab1d894be19d7dcbca99bfa44d84a8ed",
+      "protocol.json": "c8ba42843676113e40df7f9a4cac5a8379961b7d16440f1e82dd920a054c029a",
+      "smoke.json": "50b8c1627a3c0e39c94202c94b3afdcfe33b9392ed20a7c6c4e6f342807c1849",
+      "software.json": "c75fead6c118bac99c5c4fa3dc493c630988309654da48094065ac43c4991879",
+      "summary.json": "e2083f784b9fe12f3823ec6c51587af5e8ea74ce99956f6dc666674dea8d7120",
+      "verification.json": "7f05d422269c2566bb28ba66ed9b229e759df32be3814167db77be6f4f4dee17"
+    }
+  },
+  "mistral": {
+    "protocol": {
+      "model": "mistralai/Mistral-7B-v0.3",
+      "revision": "caa1feb0e54d415e2df31207e5f4e273e33509b1",
+      "corpus_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "layers": [
+        3,
+        7,
+        11,
+        15,
+        19,
+        23,
+        27,
+        31
+      ],
+      "n_layers": 32,
+      "hidden_dim": 4096,
+      "train_sentences": 2000,
+      "validation_sentences": 300,
+      "epochs": 2,
+      "rank": 256,
+      "batch": 2,
+      "max_length": 128,
+      "lr": 0.0001,
+      "seed": 1010,
+      "C": [
+        0.01,
+        0.1,
+        1,
+        10,
+        100
+      ],
+      "inner_folds": 3,
+      "bootstrap": 2000,
+      "components": 256,
+      "max_new_tokens": 12,
+      "max_answer_tokens": 8,
+      "quantization": "NF4 double quant fp16",
+      "label_rule": "historical symmetric normalized substring; exclude refusals and empty normalized predictions",
+      "lens_states": "raw post-block residual, final norm exactly once; last HF hidden state separately used for probe",
+      "rank_divisor": 50000,
+      "manifest_sha256": "815c448325dddd0ac00dc53db3c809bc3428175e5256c1c507674cbbcf9478e1",
+      "splits_sha256": "5457931b131e8162b7ce48d6e26eee77b63ccdf696d4c6b300c9ffd352fde0e5",
+      "implementation_sha256": "19af36c1f0f8dd77cd3b34ead0014910f6ab299f4f0114dfa6bd57053f1ecb5a",
+      "k10_sha256": "28a6d8bcce3a1e76d242ede44371a67d01e77e8227a686727d391dce8e200efe"
+    },
+    "software": {
+      "torch": "2.11.0+cu130",
+      "transformers": "4.49.0",
+      "bitsandbytes": "0.49.0",
+      "accelerate": "1.4.0",
+      "datasets": "3.6.0",
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.7.2",
+      "huggingface-hub": "0.30.2"
+    },
+    "fit": {
+      "solver": "newton-cg",
+      "objective": "original K10 L2 logistic regression; balanced class weights; intercept",
+      "max_iter": 3000,
+      "tol": 1e-08,
+      "threads": 1,
+      "packages": {
+        "numpy": "2.2.6",
+        "scipy": "1.16.3",
+        "scikit-learn": "1.7.2",
+        "joblib": "1.5.2",
+        "threadpoolctl": "3.6.0"
+      },
+      "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+      "worker_sha256": "9ffa106f944c98819db52128ba76e83040156a80970a858b12489ae58b1c0a5f",
+      "runner_sha256": "19af36c1f0f8dd77cd3b34ead0014910f6ab299f4f0114dfa6bd57053f1ecb5a",
+      "k10_sha256": "28a6d8bcce3a1e76d242ede44371a67d01e77e8227a686727d391dce8e200efe",
+      "protocol_sha256": "17d2e0558f8faeb7b90c7457bccbbfdd8f0827b821d40e5696b3795bd4748c39",
+      "reason": "Previous L-BFGS SIGSEGV; latest recovery failed at venv ensurepip. Isolated wheel directory and Newton-CG avoid those code paths."
+    },
+    "lens": "efd2ada08adca60e2cc6599bb873f18e49bcb10d3657beb6d5768a9b9c74dd7b",
+    "gpu": "Tesla T4",
+    "exclusions": [
+      {
+        "example_idx": 3360,
+        "answer": "the",
+        "source": "triviaqa",
+        "status": "empty_normalized"
+      },
+      {
+        "example_idx": 3372,
+        "answer": "I'm not sure what you're asking.",
+        "source": "triviaqa",
+        "status": "refusal"
+      },
+      {
+        "example_idx": 3666,
+        "answer": "I don't know.",
+        "source": "triviaqa",
+        "status": "refusal"
+      },
+      {
+        "example_idx": 4981,
+        "answer": "",
+        "source": "triviaqa",
+        "status": "empty_normalized"
+      }
+    ],
+    "hashes": {
+      "k13_mistral_results.zip": "ffa3c891403e7990b800ef831506844284d7527d2983b55082e0c8a6e0358d48",
+      "K13B_Mistral_7B_Kaggle_Recovery_Safe_v2.ipynb": "4656a104ca4050e67adb7310218bf02eb2c132a6f44f03850759e0249c5e726f",
+      "mistral-replication (2).log": "758dab6981b1d67843279c8cf5aba7dc667e881e7b164ec9144f95dca7bdd0d6"
+    },
+    "members": {
+      "assets.json": "ca1563ece0918be708810e85a277ed3544d5916af6294debda57cc0f935a6220",
+      "corpus.json": "3b7a66ca52dc821eaaef431e5de693bd06851a24f57dc098d94b404d8b7f4060",
+      "cpu_fit_provenance.json": "a9145270c8e24cdac656e9aa25a9370bd799a8de4f0ca6cb6d040d0bc2047fc9",
+      "cpu_worker.py": "9ffa106f944c98819db52128ba76e83040156a80970a858b12489ae58b1c0a5f",
+      "exclusions.json": "d09eaf08d5a286a569e724ddf5dd6abf346f31193cc75f9f23bd08d64344d4ff",
+      "extraction_lock.json": "02091577de22c7dd8677952243803e40c8052376327e1112a7f3f245294fb1d0",
+      "fit_lock.json": "d47ec4feb40e219b39ba4c7247a520d2051c79ef729fe955fe405c0bb74be6cd",
+      "folds/fold_0.json": "a9adeb49e534bf4e678df58c00fd55e72bc14ce3fb4f2d46e9d0ff919532d5bb",
+      "folds/fold_1.json": "aa3459fe19ee87019c99d056c81216fee136bf6f7ef761ab2e5d11596588934b",
+      "folds/fold_2.json": "2606d39030f4eb3df0e6725287e5d544cec12558e129adcbc66967cf98fb8e15",
+      "folds/fold_3.json": "4ce52d9d89bbf86b530898ef2518c6af007cb9ef8e08dcc3345634659413a4eb",
+      "folds/fold_4.json": "844e5f0cbeb1d6373bc0e7e9ded8f177463dabecb39aae63ba730a3daca7f72c",
+      "lens_validation.json": "4a11fc88e092b11b42287d1a8c3b71753589c8045626cca12ca23de8186d3164",
+      "manifest.json": "f3091325f3e9368acc5d6828c68817dff8534ea024c67ebf6054703a2ad77855",
+      "notebook_setup_patches.json": "2f6a4617674822ce3b0504ca26a2a59176dc785e8de61fe70581e5f6d4dcabe6",
+      "oof.csv": "5d4436fb9bd36e14d0aba8b282d3dfdac9e2b0eeab3f23eeed0bb3ae947d3d6c",
+      "protocol.json": "17d2e0558f8faeb7b90c7457bccbbfdd8f0827b821d40e5696b3795bd4748c39",
+      "smoke.json": "f1d9a3eddd2d1a325944eacf628d9f8e3d4fe211073b357e4a13b0ceb25ca52b",
+      "software.json": "c75fead6c118bac99c5c4fa3dc493c630988309654da48094065ac43c4991879",
+      "summary.json": "330bbbb2e70bc6d232295f9f3ab2cebe1205799c16f886e8321e4b02c863ba99",
+      "verification.json": "fa4aa4be790a2c7edbb48916a24bf2f3e458198fccba47f1d6cc1ce857676f58"
+    }
+  }
+}
