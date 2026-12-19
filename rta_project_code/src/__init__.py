@@ -1,1 +1,0 @@
-# RTA source package

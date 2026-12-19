@@ -1,9 +1,0 @@
-{
-  "cpu_model_name": "AMD Ryzen 7 5800HS with Radeon Graphics",
-  "cpu_identifier": "AMD64 Family 25 Model 80 Stepping 0",
-  "cpu_logical_cores": 16,
-  "cpu_physical_cores": 8,
-  "ram_total_gb": 15.4,
-  "windows_power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
-  "os": "Windows-10-10.0.26200-SP0"
-}
