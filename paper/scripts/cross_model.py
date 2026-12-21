@@ -39,7 +39,7 @@ def table(name, caption, headers, rows):
 
 
 def load_archives():
-    subprocess.run([sys.executable, str(ROOT/"K10/verify.py"), str(PHI)], check=True)
+    subprocess.run([sys.executable, str(ROOT/"scripts/k10/verify.py"), str(PHI)], check=True)
     qa = json.loads((ROOT/"data/processed/labeled_qa.json").read_bytes())
     phi = pd.read_csv(PHI/"oof.csv")
     phi["source"] = [qa[i]["source"] for i in phi.example_idx]

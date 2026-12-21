@@ -145,7 +145,7 @@ The exact manuscript text is grouped by paragraph; each paragraph is followed by
 - **Status and limits:** Verified raw subgroup AUROCs; descriptive differences only. No source interaction interval.
 
 ### repdesign
-- **Source and field:** K10/config.json and K10/run.py: inputs, axes, designs, fit, run. evaluation/results/K13/K13_Replication_Bundle.zip!k13.py: prepare, forward, train, validate, extract, fit, summarize. Each export: protocol.json, manifest.json, corpus.json, notebook_setup_patches.json, cpu_worker.py, cpu_fit_provenance.json, software.json. Per-fold models[reader].{C,auc_grid}.
+- **Source and field:** scripts/k10/config.json and scripts/k10/run.py: inputs, axes, designs, fit, run. evaluation/results/K13/K13_Replication_Bundle.zip!k13.py: prepare, forward, train, validate, extract, fit, summarize. Each export: protocol.json, manifest.json, corpus.json, notebook_setup_patches.json, cpu_worker.py, cpu_fit_provenance.json, software.json. Per-fold models[reader].{C,auc_grid}.
 - **Population:** K10 seven readers; K13 nine per generator, three inner folds and five outer folds.
 - **Status and limits:** Verified code, notebook worker source, archived configs, fold memberships, selected settings and runtime provenance. No retraining.
 

@@ -56,7 +56,7 @@ index.update({
     "crosssource": ("Same indexed OOF rows, columns label, full, full_rta; K13 source column; Phi-2 source joined from data/processed/labeled_qa.json on example_idx. K13 summary.metrics[reader].by_source and tables/cross_source.tex.",
                     "2,397 PopQA each; TriviaQA 2,418 / 2,416 / 2,414 in model order above.",
                     "Verified raw subgroup AUROCs; descriptive differences only. No source interaction interval."),
-    "repdesign": ("K10/config.json and K10/run.py: inputs, axes, designs, fit, run. evaluation/results/K13/K13_Replication_Bundle.zip!k13.py: prepare, forward, train, validate, extract, fit, summarize. Each export: protocol.json, manifest.json, corpus.json, notebook_setup_patches.json, cpu_worker.py, cpu_fit_provenance.json, software.json. Per-fold models[reader].{C,auc_grid}.",
+    "repdesign": ("scripts/k10/config.json and scripts/k10/run.py: inputs, axes, designs, fit, run. evaluation/results/K13/K13_Replication_Bundle.zip!k13.py: prepare, forward, train, validate, extract, fit, summarize. Each export: protocol.json, manifest.json, corpus.json, notebook_setup_patches.json, cpu_worker.py, cpu_fit_provenance.json, software.json. Per-fold models[reader].{C,auc_grid}.",
                   "K10 seven readers; K13 nine per generator, three inner folds and five outer folds.",
                   "Verified code, notebook worker source, archived configs, fold memberships, selected settings and runtime provenance. No retraining."),
     "replens": ("Each K13 export: protocol.json, corpus.json train/validation, lens_validation.json agreement, layer_accuracy, lens_sha256; extraction_lock.json. k13.py: train, validate, extract.",

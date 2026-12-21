@@ -26,7 +26,7 @@ def verify(path, root):
     assert provenance["worker_sha256"] == digest(payload["cpu_worker.py"])
     assert provenance["protocol_sha256"] == assets["protocol_sha256"]
     assert provenance["runner_sha256"] == protocol["implementation_sha256"]
-    assert protocol["k10_sha256"] == digest((root/"K10/run.py").read_bytes())
+    assert protocol["k10_sha256"] == digest((root/"scripts/k10/run.py").read_bytes())
     qa_bytes = (root/"data/processed/labeled_qa.json").read_bytes()
     split_bytes = (root/"evaluation/results/splits.json").read_bytes()
     assert protocol["manifest_sha256"] == digest(qa_bytes)
