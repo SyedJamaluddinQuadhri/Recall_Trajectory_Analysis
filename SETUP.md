@@ -1,8 +1,6 @@
 # RTA (Recall Trajectory Analysis) v3 — Setup & Run Guide
 
-A complete, step-by-step walkthrough for the internal/white-box hallucination detection method — probing Phi-2's layer-by-layer confidence trajectory during factual recall, with a causal activation-patching validation stage.
-
-**This is a fundamentally different project from HalluDet-Lite.** HalluDet-Lite treats the LLM as a black box and checks its output against external evidence. RTA opens the model itself and watches its internal computation happen, layer by layer, during generation. If you haven't yet, it's worth re-reading the "brief summary about both methods" explanation from earlier before running this — the mental model matters for interpreting what each stage's output actually means.
+A complete, step-by-step walkthrough for **RTA (Recall Trajectory Analysis)** — probing Phi-2's layer-by-layer confidence trajectory during factual recall, with a causal activation-patching validation stage.
 
 ---
 
@@ -31,12 +29,12 @@ A complete, step-by-step walkthrough for the internal/white-box hallucination de
 | Requirement | Minimum | Notes |
 |---|---|---|
 | OS | Windows 10/11, Linux, or macOS | GPU steps assume NVIDIA |
-| Python | 3.10 or 3.11 | Same constraint as HalluDet-Lite |
+| Python | 3.10 or 3.11 | Tested on Python 3.10 / 3.11 |
 | GPU | NVIDIA, 4GB+ VRAM | Tested design target: RTX 2050. The v3 low-rank tuned lens fix specifically exists to make Phi-2 fit in 4GB |
 | Disk space | ~10GB free | Phi-2 weights (~1.5GB in 4-bit), PopQA/TriviaQA datasets, trajectory caches, checkpoints |
 | RAM | 16GB recommended | Trajectory extraction over thousands of examples keeps intermediate data in memory |
 
-**If you're setting this up alongside HalluDet-Lite,** use a **separate virtual environment** for each project — they have different (though overlapping) dependency sets, and keeping them isolated avoids version conflicts between the two.
+Use a dedicated virtual environment so dependency versions stay isolated cleanly.
 
 ---
 
@@ -74,7 +72,7 @@ Confirm `(venv)` appears in your prompt before continuing.
 
 ## 3. Installing Dependencies
 
-**Step 1 — PyTorch with CUDA** (same as HalluDet-Lite — check `nvidia-smi` for your CUDA version first):
+**Step 1 — PyTorch with CUDA** (check `nvidia-smi` for your CUDA version first):
 ```bash
 pip install torch==2.2.0 --index-url https://download.pytorch.org/whl/cu121
 ```
@@ -84,22 +82,22 @@ pip install torch==2.2.0 --index-url https://download.pytorch.org/whl/cu121
 pip install -r requirements.txt
 ```
 
-This is a **lighter dependency set than HalluDet-Lite** — RTA doesn't need FAISS, sentence-transformers, or Gradio, since it has no retrieval step and no demo app. It does need `bitsandbytes` for Phi-2's 4-bit quantization.
+RTA has a lightweight dependency set — it needs `bitsandbytes` for Phi-2's 4-bit quantization and does not require retrieval or web UI packages.
 
-**No spaCy download needed for RTA** — unlike HalluDet-Lite, claim splitting isn't part of this pipeline; RTA operates directly on (prompt, answer) pairs from PopQA/TriviaQA.
+**No spaCy download needed** — RTA operates directly on `(prompt, answer)` pairs from PopQA/TriviaQA.
 
 ---
 
 ## 4. Verifying Your GPU Setup
 
-Identical check to HalluDet-Lite:
+Verify CUDA and GPU visibility:
 ```bash
 python -c "import torch; print('CUDA available:', torch.cuda.is_available()); print('Device:', torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU only')"
 ```
 
-**This matters more here than for HalluDet-Lite.** RTA's whole hardware feasibility rests on the v3 low-rank tuned lens redesign — the original full-rank design was calculated to need ~4.62GB for the lens alone (before even loading Phi-2), which would not fit on a 4GB card at all. The low-rank fix brings this down to an estimated ~2.5GB peak. If your GPU has less than 4GB, or if you see out-of-memory errors specifically during Stage 1, see Section 14.
+**4 GB GPU fit:** RTA's hardware feasibility rests on the v3 low-rank tuned lens redesign — the original full-rank design was calculated to need ~4.62GB for the lens alone (before even loading Phi-2), which would not fit on a 4GB card at all. The low-rank fix brings this down to an estimated ~2.5GB peak. If your GPU has less than 4GB, or if you see out-of-memory errors specifically during Stage 1, see Section 14.
 
-**Set the same memory fragmentation variable as HalluDet-Lite** (also auto-applied by `src/utils.py` on import, but worth setting explicitly):
+**Memory fragmentation setting** (also auto-applied by `src/utils.py` on import, but worth setting explicitly):
 ```bash
 export PYTORCH_CUDA_ALLOC_CONF=max_split_size_mb:128    # Linux/Mac
 set PYTORCH_CUDA_ALLOC_CONF=max_split_size_mb:128       # Windows CMD
@@ -188,7 +186,7 @@ python scripts/run_stage2_build_dataset.py
 python scripts/run_stage2_build_dataset.py --samples 500
 ```
 
-**What happens under the hood:** for each example, Phi-2 generates a closed-book answer (no retrieved context — this is the key difference from HalluDet-Lite's RAV step, which explicitly fetches Wikipedia evidence). The answer is compared against the gold answer via normalized exact-match. Then the **full** answer span (not just its first token — this was a specific correctness fix made during development) is teacher-forced through the model, and a joint trajectory is computed across every layer.
+**What happens under the hood:** for each example, Phi-2 generates a closed-book answer with no retrieved context. The answer is compared against the gold answer via normalized exact-match. Then the **full** answer span (not just its first token — this was a specific correctness fix made during development) is teacher-forced through the model, and a joint trajectory is computed across every layer.
 
 **Output:** `data/processed/labeled_qa.json`, `data/trajectories/all_trajectories.pkl`, `data/trajectories/baseline_norms.json` (the last one holds the empirically-measured mean/std MLP-write norms per layer, needed by the MLP-alignment feature in Stage 3).
 
@@ -345,7 +343,7 @@ This is the most important "stop and think" moment in the whole project. It coul
 This is a real, informative result, not necessarily a bug — report it honestly rather than tuning until it flips in your favor. It may mean the additional shape descriptors aren't adding as much as hoped for this particular model/dataset combination; that's worth investigating and discussing directly rather than hiding.
 
 **A stage says a required file from a previous stage is missing**
-Stages are strictly sequential — run them in the Section 13 order. There's no equivalent of HalluDet-Lite's `--train-only` shortcut for most RTA stages, since each one's output is a hard dependency for the next.
+Stages are strictly sequential — run them in the Section 13 order, since each stage's output is a hard dependency for the next.
 
 ---
 
@@ -353,7 +351,7 @@ Stages are strictly sequential — run them in the Section 13 order. There's no 
 
 A few things worth knowing before you commit the ~10 hours this full pipeline takes:
 
-**This has more inherent scientific risk than HalluDet-Lite.** HalluDet-Lite's core techniques (NLI, retrieval) are well-established — you can be fairly confident they'll produce *some* reasonable signal. RTA's central bet — that trajectory shape and MLP-write alignment are genuinely diagnostic of confabulation — is an open empirical question being tested, not a guaranteed result. A weak or ambiguous Stage 4 pilot result is a real, valid scientific outcome, not necessarily something you did wrong.
+**Scientific hypothesis:** RTA's central bet — that trajectory shape and MLP-write alignment are genuinely diagnostic of confabulation — is an open empirical question being tested rather than a guaranteed black-box baseline. A weak or ambiguous Stage 4 pilot result is a real, valid scientific outcome, not necessarily something you did wrong.
 
 **Budget real time for the Stage 4 pilot checkpoint specifically.** It's the single most informative moment in the whole pipeline — cheap to run (~20 minutes), and its result should genuinely influence whether you proceed to the expensive full run or go back to reconsider the target-layer selection or matched-pair construction first.
 

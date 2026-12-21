@@ -45,7 +45,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(PROJECT_ROOT))
 
 DEPLOY_DIR = PROJECT_ROOT / "models" / "deployment"
-HS_DIR     = PROJECT_ROOT / "evaluation" / "kaggle results" / "hidden_states" / "hidden-states"
+HS_DIR     = PROJECT_ROOT / "evaluation" / "kaggle results" / "K1_hidden_states" / "hidden-states"
 K5B_DIR    = PROJECT_ROOT / "evaluation" / "kaggle results" / "K5b"
 
 LAYERS          = [3, 7, 11, 15, 19, 23, 27, 31]

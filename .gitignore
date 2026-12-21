@@ -22,6 +22,7 @@ offload/
 # Logs and local run artifacts
 logs/
 *.log
+!evaluation/results/K13/*/*.log
 
 # Large generated datasets and model artifacts
 data/trajectories/*.pkl
@@ -36,8 +37,9 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Local presentation draft (kept local-only)
+# Local presentation draft & archive (kept local-only)
 paper/presentation/
+_local_archive/
 
 # Heavy remote-run blobs, on-hold phases, scratch, and duplicate export bundles
 evaluation/kaggle results/
